@@ -40,6 +40,7 @@ x-fields: &fields
       - { label: "OxPOS", value: oxpos }
       - { label: "ZainaApp", value: zainaapp }
       - { label: "TexPOS", value: texpos }
+      - { label: "MarkZone Manager", value: markzone-manager }
       - { label: "Websites", value: websites }
       - { label: "Custom software", value: custom-software }
   - { label: "Cover image (1200×630, optional — leave empty to use the default cover)", name: cover, widget: image, required: false }

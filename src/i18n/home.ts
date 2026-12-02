@@ -19,6 +19,11 @@ export interface HomeCopy {
   aed: string;
 }
 
+export const MANAGER_CARD = {
+  en: { label: 'New · Available now', text: 'Accounting and business management for UAE companies: sales, purchases, bank, stock, VAT, payroll and contracts, in Arabic and English.', price: '2,000 AED first time, including the first year, then 500 AED / year', btn: 'Explore MarkZone Manager' },
+  ar: { label: 'جديد · متوفر الحين', text: 'محاسبة وإدارة أعمال لشركات الإمارات: المبيعات والمشتريات والبنك والمخزون والضريبة والرواتب والعقود، بالعربي والإنجليزي.', price: '2,000 درهم أول مرة مع السنة الأولى، وبعدها 500 درهم في السنة', btn: 'اعرف أكثر عن MarkZone Manager' },
+};
+
 export const EN: HomeCopy = {
   title: 'MarkZone Technology | Business Apps, POS & Websites in Dubai, UAE',
   description: 'Dubai software company helping UAE SMEs get organized: OxPOS for retail, ZainaApp for salons, TexPOS for tailors, and websites in 2 weeks.',
@@ -39,7 +44,7 @@ export const EN: HomeCopy = {
   appsEyebrow: 'Our apps', appsH2: 'One app for your industry. Not a generic system.',
   appsP: 'Each app is built around one type of business, in Arabic and English, with VAT-ready reports in AED.',
   explore: 'Explore {name}',
-  hwLine: 'Compatible hardware available.', hwRest: 'Accounting is covered too, through our integrated accounting solution.',
+  hwLine: 'Compatible hardware available.', hwRest: 'Need accounting too? See MarkZone Manager below.',
   soonLabel: 'Coming Soon', soon: ['MadaPOS · Restaurants & cafés', 'AqarOS · Real estate agencies'],
   statsLabel: 'MarkZone in numbers',
   stats: [['400+', 'businesses have trusted MarkZone since 2019'], ['15+', 'businesses on our new-generation apps in their first months'], ['7', 'emirates served, including Al Ain'], ['< 2 hrs', 'typical setup, often as quick as 45 minutes']],
@@ -110,7 +115,7 @@ export const AR: HomeCopy = {
   appsEyebrow: 'تطبيقاتنا', appsH2: 'تطبيق لمجال شغلك.. مب نظام عام.',
   appsP: 'كل تطبيق مبني لنوع واحد من الشغل، بالعربي والإنجليزي، وتقاريره جاهزة للضريبة وبالدرهم.',
   explore: 'تعرّف على {name}',
-  hwLine: 'الأجهزة المتوافقة متوفرة.', hwRest: 'والمحاسبة بعد مغطاة، عن طريق حل المحاسبة المتكامل.',
+  hwLine: 'الأجهزة المتوافقة متوفرة.', hwRest: 'تحتاج محاسبة بعد؟ شوف MarkZone Manager تحت.',
   soonLabel: 'قريباً', soon: ['MadaPOS · مطاعم وكافيهات', 'AqarOS · مكاتب العقارات'],
   statsLabel: 'ماركزون بالأرقام',
   stats: [['+400', 'شركة وثقت في ماركزون من 2019'], ['+15', 'شركة على تطبيقاتنا الجديدة من أول شهورها'], ['7', 'إمارات نخدمها، ومنها العين'], ['أقل من ساعتين', 'وقت التشغيل عادةً، وأحياناً 45 دقيقة بس']],

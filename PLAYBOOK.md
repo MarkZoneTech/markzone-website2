@@ -71,6 +71,7 @@ The single reference for updating markzonetech.com: adding a product or service,
   - Google Maps: https://maps.app.goo.gl/su4aQJoSjxrueqig9
 - **Support hours:** WhatsApp daily 10 AM – 10 PM, Sunday off. Never say "24/7".
 - **Pricing:**
+  - MarkZone Manager (page `/markzone-manager`, approved Dec 2026): 2,000 AED first time including the first year, then 500 AED/year. Copy in `src/data/manager.ts`.
   - OxPOS and ZainaApp: 1,500 AED including first-year maintenance, then 500 AED/year.
   - TexPOS: 1,000 AED first year, then 500 AED/year.
   - Websites: "From 1,000 AED" / «من 1,000 درهم» (approved 11 Oct 2026). Prices are not standard: the final price depends on requirements and website type, quoted on WhatsApp. A .com domain is included at normal domain rates (3 suggested names; custom domains extra). Yearly fee 500 AED covers hosting and maintenance; domain renewal is separate. Free consultation before building.
@@ -81,7 +82,7 @@ The single reference for updating markzonetech.com: adding a product or service,
 - **Timelines:** setup 45 min – 2 hrs, websites within 2 weeks, custom software from about 2 months, mobile apps = the web app build time plus 1 extra month.
 - **Numbers:** 400+ businesses since 2019; 15+ on the new-generation apps; all 7 emirates, including Al Ain; Google rating 4.5★ from 27 reviews (set in `src/data/site.ts`).
 - **Never publish:**
-  - e-invoicing, Track A/B/C/D, or MarkZone Manager by name (say only "integrated accounting solution").
+  - Track A/B/C/D. E-invoicing is mentioned only for MarkZone Manager, labelled "Coming soon" until it is live.
   - Rent-a-Wheel, Vela, Jusoor, or competitor names.
   - The tools or platforms behind the apps (say "proprietary cloud platform, 100% developed in-house").
   - Ownership structure, offline mode, app-store apps, or online card payments for ZainaApp.

@@ -1,0 +1,256 @@
+---
+import Base from '../layouts/Base.astro';
+import Faq from './Faq.astro';
+import Cta from './Cta.astro';
+import { SITE } from '../data/site';
+import { MANAGER } from '../data/manager';
+import logoEn from '../assets/manager/logo-en-reversed.svg?raw';
+
+const icons = import.meta.glob('../assets/manager/*.svg', { query: '?raw', import: 'default', eager: true }) as Record<string, string>;
+const ICONS = ['dashboard', 'sales', 'customers', 'purchases', 'banking', 'inventory', 'tax-codes', 'payroll', 'quote', 'reports', 'settings', 'lock'].map((n) => icons[`../assets/manager/${n}.svg`]);
+
+interface Props { lang: 'en' | 'ar' }
+const { lang } = Astro.props;
+const t = MANAGER[lang];
+const pre = lang === 'ar' ? '/ar' : '';
+const url = `${SITE.url}${pre}/markzone-manager`;
+const waHref = `${SITE.whatsapp}?text=${encodeURIComponent(t.wa)}`;
+const logo = logoEn.replace(/<\?xml.*?\?>/, '');
+const kpiValues = ['97,650.00', '18,300.00', '11,720.00', '3,240.00'];
+const income = [52, 64, 70, 66, 40, 58, 55, 61, 48, 72, 80, 76];
+const expense = [34, 41, 38, 45, 30, 39, 36, 40, 33, 44, 50, 47];
+const ogImage = `/img/og-manager-${lang}.jpg`;
+
+const schema = [
+  {
+    '@context': 'https://schema.org', '@type': 'SoftwareApplication', name: 'MarkZone Manager', applicationCategory: 'BusinessApplication',
+    operatingSystem: 'Web', description: t.seoDesc, url, inLanguage: lang === 'ar' ? 'ar-AE' : 'en-AE', image: `${SITE.url}${ogImage}`,
+    offers: { '@type': 'Offer', price: '2000', priceCurrency: 'AED', description: `${t.priceNote}, ${t.renewal}` },
+    publisher: { '@id': `${SITE.url}/#business` },
+  },
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: t.home, item: `${SITE.url}${pre || '/'}` },
+    { '@type': 'ListItem', position: 2, name: 'MarkZone Manager', item: url } ] },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: t.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
+];
+---
+<Base title={t.seoTitle} description={t.seoDesc} lang={lang} alternate={{ en: '/markzone-manager', ar: '/ar/markzone-manager' }} schema={schema} ogImage={ogImage}>
+  <section class="mhero">
+    <div class="wrap mhero__grid">
+      <div class="mhero__copy">
+        <nav class="crumb" aria-label="Breadcrumb"><a href={pre || '/'}>{t.home}</a><span>/</span><span aria-current="page">MarkZone Manager</span></nav>
+        <div class="mlogo" dir="ltr" set:html={logo} />
+        <p class="badge">{t.badge}</p>
+        <h1>MarkZone Manager<span>{t.sub}</span></h1>
+        <p class="mhero__lead">{t.lead}</p>
+        <div class="mhero__ctas">
+          <a class="btn btn--cta" href={waHref} rel="noopener">{t.cta}</a>
+          <a class="btn btn--ghost" href="#price">{t.price_link}</a>
+        </div>
+      </div>
+      <figure class="mock">
+        <div class="win">
+          <div class="bar"><i></i><i></i><i></i><span>{t.dash}</span></div>
+          <div class="body">
+            <div class="kpis">{t.k.map((n, i) => <div class="kpi"><small>{n}</small><b><bdi dir="ltr">{t.aed} {kpiValues[i]}</bdi></b></div>)}</div>
+            <small>{t.ch} · <em class="dot teal"></em>{t.inc} <em class="dot navy"></em>{t.exp}</small>
+            <svg viewBox="0 0 480 102" width="100%" aria-hidden="true">{income.map((v, i) => (<><rect x={i * 40 + 6} y={100 - v} width="12" height={v} rx="2" fill="#00A5A5" /><rect x={i * 40 + 20} y={100 - expense[i]} width="12" height={expense[i]} rx="2" fill="#003C87" /></>))}<path d="M0 101h480" stroke="#ccd" /></svg>
+          </div>
+        </div>
+        <figcaption>{t.note}</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head"><span class="eyebrow">{t.prob_e}</span><h2>{t.prob_h}</h2></div>
+      <ul class="pains">{t.probs.map((p) => <li>{p}</li>)}</ul>
+    </div>
+  </section>
+
+  <section class="section section--muted" id="features">
+    <div class="wrap">
+      <div class="section-head"><span class="eyebrow">{t.mod_e}</span><h2>{t.mod_h}</h2></div>
+      <div class="mods">{t.modules.map(([h, d], i) => <article><span class="ic" aria-hidden="true" set:html={ICONS[i]} /><h3>{h}</h3><p>{d}</p></article>)}</div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head"><span class="eyebrow">{t.flow_e}</span><h2>{t.fh}</h2></div>
+      <ol class="flow">{t.flow.map((f, i) => <li><b>{i + 1}</b><span>{f}</span></li>)}</ol>
+    </div>
+  </section>
+
+  <section class="section section--muted">
+    <div class="wrap">
+      <div class="section-head"><span class="eyebrow">{t.vis_e}</span><h2>{t.g2}</h2></div>
+      <figure class="mock">
+        <div class="paper" dir="ltr">
+          <div class="row"><b>Al Noor Trading LLC</b><b dir="rtl">شركة النور للتجارة</b></div>
+          <p class="paper__title">Tax Invoice | فاتورة ضريبية</p>
+          <div class="row"><span>TRN: XXXXXXXXXXXXXXX (sample)</span></div>
+          <div class="row"><span>Bill to: Sample Customer LLC</span><span>INV-0001</span></div>
+          <table>
+            <tr><th>Description<br />الوصف</th><th>Qty<br />الكمية</th><th>VAT 5%<br />الضريبة</th><th>Total<br />الإجمالي</th></tr>
+            <tr><td>Laser printer · طابعة ليزر</td><td>2</td><td>70.00</td><td>1,470.00</td></tr>
+            <tr><td>USB hub · موزع USB</td><td>10</td><td>15.00</td><td>315.00</td></tr>
+          </table>
+          <div class="tot"><span>Total · الإجمالي</span><b>AED 1,785.00</b></div>
+        </div>
+        <figcaption>{t.note}</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head"><span class="eyebrow">{t.vis_e}</span><h2>{t.g3}</h2></div>
+      <figure class="mock">
+        <div class="two">
+          <div class="win">
+            <div class="bar"><i></i><i></i><i></i><span>{t.bankTitle}</span></div>
+            <div class="body">{t.bank.map(([n, v]) => <div class="kpi kpi--row"><small>{n}</small><b><bdi dir="ltr">{t.aed} {v}</bdi></b></div>)}</div>
+          </div>
+          <div class="win">
+            <div class="bar"><i></i><i></i><i></i><span>{t.stock}</span></div>
+            <div class="body">
+              <table>
+                <tr>{t.sh.map((h) => <th>{h}</th>)}</tr>
+                {t.items.map(([a, q, v]) => <tr><td>{a}</td><td>{q}{q === '3' && <u>{t.low}</u>}</td><td><bdi dir="ltr">{v}</bdi></td></tr>)}
+              </table>
+            </div>
+          </div>
+        </div>
+        <figcaption>{t.note}</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section section--muted">
+    <div class="wrap">
+      <div class="section-head"><span class="eyebrow">{t.vis_e}</span><h2>{t.g4}</h2></div>
+      <figure class="mock">
+        <div class="phones">
+          <div class="ph">{t.k.map((n, i) => <div class="kpi"><small>{n}</small><b><bdi dir="ltr">{t.aed} {kpiValues[i]}</bdi></b></div>)}</div>
+          <div class="ph">{t.bank.map(([n, v]) => <div class="kpi"><small>{n}</small><b><bdi dir="ltr">{t.aed} {v}</bdi></b></div>)}{t.items.slice(0, 2).map(([a, q]) => <div class="kpi"><small>{a}</small><b>{q}</b></div>)}</div>
+        </div>
+        <figcaption>{t.note}</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap cols">
+      <div>
+        <span class="eyebrow">{t.who_e}</span><h2>{t.who_h}</h2>
+        <ul class="list">{t.who.map((w) => <li>{w}</li>)}</ul>
+      </div>
+      <div>
+        <span class="eyebrow">{t.mig_e}</span><h2>{t.mig_h}</h2>
+        <p>{t.mig}</p>
+        <ol class="list list--num">{t.steps.map((s) => <li>{s}</li>)}</ol>
+        <p class="small">{t.mig_note}</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--muted">
+    <div class="wrap">
+      <div class="soonbox"><span class="soonbox__label">{t.einv_e}</span><h2>{t.einv_h}</h2><p>{t.einv}</p></div>
+    </div>
+  </section>
+
+  <section class="section" id="price">
+    <div class="wrap">
+      <div class="pricebox">
+        <span class="eyebrow">{t.price_e}</span><h2>{t.price_h}</h2>
+        <p class="amount">{t.price} <small>{t.aed}</small></p>
+        <p>{t.priceNote}<br /><strong>{t.renewal}</strong></p>
+        <a class="btn btn--cta" href={waHref} rel="noopener">{t.cta}</a>
+        <p class="small">{t.support}</p>
+      </div>
+    </div>
+  </section>
+
+  <Faq items={t.faq as [string, string][]} title={t.faq_h} lang={lang} />
+  <Cta lang={lang} title={t.end_h} text={t.support} />
+</Base>
+
+<style>
+  .mhero { background: radial-gradient(120% 90% at 85% 10%, var(--navy-lift) 0%, var(--navy) 45%, var(--navy-deep) 100%); color: #fff; padding-block: 40px 72px; }
+  .mhero__grid { display: grid; grid-template-columns: 1fr 1.05fr; gap: 48px; align-items: center; }
+  .mhero__grid > * { min-width: 0; }
+  .crumb { display: flex; gap: 8px; font-size: 14px; margin-bottom: 28px; }
+  .crumb a { color: #fff; }
+  .mlogo :global(svg) { height: 48px; width: auto; max-width: 240px; display: block; margin-bottom: 22px; }
+  .badge { display: inline-block; font-weight: 700; font-size: 14px; background: var(--teal); color: #1a1a1a; border-radius: 999px; padding: 4px 14px; }
+  .mhero h1 { color: #fff; font-size: clamp(34px, 4.6vw, 54px); line-height: 1.12; }
+  .mhero h1 span { display: block; font-size: clamp(19px, 2.2vw, 24px); font-weight: 600; color: var(--teal-on-dark); margin-top: 10px; line-height: 1.4; }
+  .mhero__lead { font-size: 18px; max-width: 560px; }
+  .mhero__ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+
+  .mock { margin: 0; min-width: 0; }
+  figcaption { text-align: center; font-size: 13px; margin-top: 12px; }
+  .win { background: #fff; color: var(--ink); border-radius: 14px; box-shadow: var(--shadow-lg); overflow: hidden; min-width: 0; }
+  .bar { background: #e9edf3; padding: 8px 12px; display: flex; gap: 6px; align-items: center; }
+  .bar i { width: 10px; height: 10px; border-radius: 50%; background: #b8c0cc; }
+  .bar span { margin-inline-start: 10px; font-size: 12px; font-weight: 700; color: var(--primary); }
+  .body { padding: 14px; }
+  .kpis { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 12px; }
+  .kpi { border: 1px solid var(--border); border-radius: 10px; padding: 8px 10px; background: #fff; color: var(--ink); margin-bottom: 8px; }
+  .kpis .kpi { margin: 0; }
+  .kpi small { display: block; color: #4b5563; }
+  .kpi b { color: var(--primary); }
+  .kpi--row { display: flex; justify-content: space-between; gap: 12px; align-items: center; }
+  .dot { display: inline-block; width: 9px; height: 9px; border-radius: 2px; margin-inline: 4px; }
+  .dot.teal { background: var(--teal); } .dot.navy { background: var(--primary); }
+
+  .pains { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .pains li { border-inline-start: 4px solid var(--teal); background: var(--surface-muted); padding: 18px 22px; border-radius: var(--r-sm); }
+  .mods { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .mods article { background: #fff; border: 1px solid var(--border); border-top: 4px solid var(--teal); border-radius: var(--r-card); padding: 22px; }
+  .mods h3 { color: var(--primary); font-size: 19px; }
+  .mods p { margin: 0; font-size: 15px; }
+  .ic { display: inline-grid; place-items: center; width: 48px; height: 48px; border-radius: 12px; background: var(--teal-tint); color: var(--primary); margin-bottom: 12px; }
+  .ic :global(svg) { width: 26px; height: 26px; }
+  .flow { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 12px; }
+  .flow li { flex: 1; min-width: 130px; text-align: center; background: var(--surface-muted); border-radius: 14px; padding: 18px 8px; border-bottom: 4px solid var(--teal); }
+  .flow b { display: block; font-size: 28px; color: var(--primary); }
+
+  .paper { max-width: 640px; margin-inline: auto; background: #fff; border-radius: 8px; box-shadow: var(--shadow-lg); padding: 22px; font-size: 13px; }
+  .row { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+  .paper__title { text-align: center; color: var(--primary); font-weight: 700; font-size: 18px; margin: 14px 0; border-top: 3px solid var(--primary); padding-top: 10px; }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; margin-top: 8px; }
+  th { background: var(--primary); color: #fff; }
+  th, td { padding: 7px 6px; text-align: start; border-bottom: 1px solid var(--border); }
+  .tot { display: flex; justify-content: space-between; margin-top: 12px; font-size: 16px; }
+  u { text-decoration: none; background: var(--orange); border-radius: 6px; padding: 0 6px; font-size: 11px; margin-inline-start: 6px; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; align-items: start; }
+  .two > * { min-width: 0; }
+  .phones { display: flex; justify-content: center; flex-wrap: wrap; gap: 24px; }
+  .ph { width: 240px; height: 440px; overflow: hidden; border: 9px solid #10182b; border-radius: 34px; background: var(--surface-muted); padding: 26px 10px 10px; font-size: 13px; }
+
+  .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; }
+  .cols h2, .soonbox h2, .pricebox h2 { color: var(--primary); font-size: clamp(24px, 3vw, 32px); }
+  .list { padding-inline-start: 22px; display: grid; gap: 8px; }
+  .small { font-size: 14px; margin-top: 14px; }
+  .soonbox { max-width: 760px; margin-inline: auto; background: #fff; border-radius: var(--r-card); border-inline-start: 5px solid var(--teal); padding: 28px; box-shadow: var(--shadow); }
+  .soonbox p { margin: 0; }
+  .soonbox__label { font-weight: 700; color: var(--teal-text); }
+  .pricebox { max-width: 560px; margin-inline: auto; text-align: center; border: 1px solid var(--border); border-top: 5px solid var(--primary); border-radius: 20px; padding: 36px 24px; box-shadow: var(--shadow); }
+  .amount { font: 800 52px/1.2 var(--f-head); color: var(--price); margin: 0 0 8px; }
+  .amount small { font-size: 20px; }
+  :global([dir="rtl"]) .amount { font-family: var(--f-ar-head); }
+
+  @media (max-width: 1020px) {
+    .mhero__grid, .cols, .two { grid-template-columns: 1fr; gap: 32px; }
+    .mods { grid-template-columns: 1fr 1fr; }
+  }
+  @media (max-width: 600px) {
+    .mods, .pains { grid-template-columns: 1fr; }
+    .mhero__ctas .btn { width: 100%; }
+    .paper { padding: 14px; font-size: 12px; } .paper table { font-size: 12px; }
+  }
+</style>

@@ -2,10 +2,11 @@
 import Base from '../layouts/Base.astro';
 import { SITE, APPS } from '../data/site';
 import Img from './Img.astro';
-import type { HomeCopy } from '../i18n/home';
+import { MANAGER_CARD, type HomeCopy } from '../i18n/home';
 interface Props { t: HomeCopy; lang: 'en' | 'ar' }
 const { t, lang } = Astro.props;
 const p = lang === 'ar' ? '/ar' : '';
+const mm = MANAGER_CARD[lang];
 const schema = [{
   '@context': 'https://schema.org', '@type': 'FAQPage', inLanguage: lang === 'ar' ? 'ar-AE' : 'en-AE',
   mainEntity: t.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
@@ -82,6 +83,15 @@ const tick = '<svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" /></svg>
           </article>
         ); })}
       </div>
+      <article class="mm">
+        <div>
+          <p class="mm__label">{mm.label}</p>
+          <h3 dir="ltr">MarkZone Manager</h3>
+          <p>{mm.text}</p>
+          <p class="mm__price">{mm.price}</p>
+        </div>
+        <a class="btn btn--outline" href={`${p}/markzone-manager`}>{mm.btn}</a>
+      </article>
       <div class="apps__foot">
         <p><strong>{t.hwLine}</strong> {t.hwRest}</p>
         <p class="soon"><span class="soon__label">{t.soonLabel}</span>{t.soon.map((s) => <span class="soon__chip">{s}</span>)}</p>
@@ -216,6 +226,13 @@ const tick = '<svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" /></svg>
   .app__amount small { font-size: 16px; font-weight: 700; }
   .app__note { font-size: 13px; line-height: 1.4; color: var(--ink-muted); }
   .app__link { width: 100%; }
+  .mm { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px 40px; margin-top: 24px; background: #fff; border-radius: 20px; padding: 28px; box-shadow: var(--shadow); border-top: 5px solid var(--primary); }
+  .mm > div { flex: 1 1 460px; }
+  .mm h3 { font-size: 26px; color: var(--primary); }
+  :global([dir="rtl"]) .mm h3 { text-align: right; }
+  .mm p { margin: 0 0 8px; }
+  .mm__label { font-weight: 700; font-size: 14px; color: var(--teal-text); }
+  .mm__price { font-weight: 700; color: var(--price); }
   .apps__foot { margin-top: 36px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px 32px; }
   .apps__foot p { margin: 0; color: var(--ink-muted); }
   .apps__foot strong { color: var(--ink); }
