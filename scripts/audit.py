@@ -23,7 +23,7 @@ for f in sorted(glob.glob(f'{D}/**/*.html', recursive=True)):
     if any(not re.search(r'\salt(=|[\s>])', i) for i in re.findall(r'<img [^>]*>', h)): issues.append(f'{p}: image without alt')
     for l in re.findall(r'href="(/[^"#?]*)', h):
         l = l.rstrip('/') or '/'
-        if l.startswith(('/_astro', '/img', '/favicon', '/apple', '/rss', '/admin', '/sitemap')): continue
+        if l.startswith(('/_astro', '/img', '/favicon', '/apple', '/rss', '/admin', '/sitemap')) or (l.startswith('/downloads/') and os.path.isfile(D + l)): continue
         if l not in pages and l not in redir: issues.append(f'{p}: broken link {l}')
 print(f'{len(pages)} pages checked')
 print('\n'.join(sorted(set(issues))) or 'No issues')

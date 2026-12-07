@@ -8,10 +8,20 @@ export const MANAGER_DESKTOP = {
   releases: 'https://github.com/MarkZoneTech/markzone-manager-releases/releases/latest',
 };
 
+/** Printer drivers hosted on the site (public/downloads). */
+export const DRIVERS = [
+  { id: 'e-pos-printer-driver', file: 'E-POS-Printer-Driver.exe', url: '/downloads/E-POS-Printer-Driver.exe', size: '3 MB', sha256: '30ea08cbd905d031925cd16815fa22f630503860f06b4d6992ee40009cd359f7', name: 'E-POS Printer Driver', type: 'EXE',
+    en: 'Windows installer for the E-POS printer driver. Open the file and follow the steps on screen.',
+    ar: 'ملف تثبيت تعريف طابعة E-POS لويندوز. افتح الملف وكمّل الخطوات اللي تظهر لك.' },
+  { id: 'easypos-printer-driver', file: 'EasyPOS-Printer-Driver.daa', url: '/downloads/EasyPOS-Printer-Driver.daa', size: '21 MB', sha256: 'a3131b2f6241460e37d406bd601e751113e142668966a1c7cd776bfed84fdc9d', name: 'EasyPOS Printer Driver', type: 'DAA',
+    en: 'EasyPOS printer driver as a DAA disc image (PowerISO format). Open it with PowerISO or a similar tool, then run the installer inside.',
+    ar: 'تعريف طابعة EasyPOS بصيغة DAA (صورة قرص من PowerISO). افتحه ببرنامج PowerISO أو برنامج مشابه، وبعدها شغّل ملف التثبيت اللي داخله.' },
+];
+
 export const DOWNLOADS = {
   en: {
     title: 'Downloads | MarkZone Technology',
-    description: 'Download MarkZone apps for your computer. MarkZone Manager desktop app for Windows is ready: free installer, UAE accounting in Arabic and English.',
+    description: 'Download MarkZone Manager for Windows and printer drivers (E-POS, EasyPOS). Direct links, no form, no sign-up.',
     crumb: 'Downloads', eyebrow: 'Downloads',
     h1: 'Download MarkZone apps',
     lead: 'Everything you can download from MarkZone, in one place. Direct links, no form and no sign-up.',
@@ -28,8 +38,9 @@ export const DOWNLOADS = {
     noAcct: "Don't have an account yet? MarkZone creates it for you and sends an invitation. Message us on WhatsApp to start, or book a free 1-hour trial on Zoom.",
     wa: "Hi MarkZone, I'd like to get MarkZone Manager",
     waBtn: 'Message us on WhatsApp',
+    drvH: 'Printer drivers', drvLead: 'Drivers for receipt printers used with MarkZone POS apps. Direct download, no form.', dlBtn: 'Download', sizeL: 'Size', fileL: 'File',
     moreH: 'Looking for another file?',
-    more: 'Product catalogues, brochures and device drivers will be added to this page. If you need something now, message us and we will send it.',
+    more: 'Product catalogues and brochures will be added to this page. If you need something now, message us and we will send it.',
     faqH: 'Common questions',
     faq: [
       ['Which computers does the desktop app run on?', 'The current version is for Windows 64-bit. Other systems are not available yet. MarkZone Manager also runs in the browser on computer, tablet and phone.'],
@@ -40,7 +51,7 @@ export const DOWNLOADS = {
   },
   ar: {
     title: 'التحميلات | ماركزون تكنولوجي',
-    description: 'حمّل تطبيقات ماركزون لجهازك. تطبيق MarkZone Manager لويندوز جاهز للتحميل: محاسبة لشركات الإمارات بالعربي والإنجليزي.',
+    description: 'حمّل MarkZone Manager لويندوز وتعريفات الطابعات (E-POS وEasyPOS). روابط مباشرة بدون نموذج ولا تسجيل.',
     crumb: 'التحميلات', eyebrow: 'التحميلات',
     h1: 'حمّل تطبيقات ماركزون',
     lead: 'كل اللي تقدر تحمّله من ماركزون في مكان واحد. روابط مباشرة، بدون تعبئة نموذج ولا تسجيل.',
@@ -57,8 +68,9 @@ export const DOWNLOADS = {
     noAcct: 'ما عندك حساب للحين؟ ماركزون تسوي لك الحساب وتطرش لك دعوة. راسلنا على الواتساب عشان تبدأ، أو احجز تجربة مجانية ساعة على Zoom.',
     wa: 'هلا ماركزون، أبا MarkZone Manager',
     waBtn: 'راسلنا على الواتساب',
+    drvH: 'تعريفات الطابعات', drvLead: 'تعريفات طابعات الإيصالات اللي تشتغل مع تطبيقات ماركزون للكاشير. تحميل مباشر بدون نموذج.', dlBtn: 'تحميل', sizeL: 'الحجم', fileL: 'الملف',
     moreH: 'تدور على ملف ثاني؟',
-    more: 'بنضيف في هالصفحة كتالوجات المنتجات والبروشورات وتعريفات الأجهزة. وإذا تحتاج شي الحين راسلنا ونطرشه لك.',
+    more: 'بنضيف في هالصفحة كتالوجات المنتجات والبروشورات. وإذا تحتاج شي الحين راسلنا ونطرشه لك.',
     faqH: 'أسئلة شائعة',
     faq: [
       ['على أي جهاز يشتغل تطبيق سطح المكتب؟', 'الإصدار الحالي لويندوز 64-bit. الأنظمة الثانية مب متوفرة للحين. وMarkZone Manager يشتغل بعد من المتصفح على الكمبيوتر والتابلت والتلفون.'],

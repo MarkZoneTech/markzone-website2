@@ -3,7 +3,7 @@ import Base from '../layouts/Base.astro';
 import PageHero from './PageHero.astro';
 import Faq from './Faq.astro';
 import { SITE } from '../data/site';
-import { DOWNLOADS, MANAGER_DESKTOP as M } from '../data/downloads';
+import { DOWNLOADS, DRIVERS, MANAGER_DESKTOP as M } from '../data/downloads';
 interface Props { lang: 'en' | 'ar' }
 const { lang } = Astro.props;
 const c = DOWNLOADS[lang];
@@ -48,6 +48,22 @@ const schema = [
         <p><a class="btn btn--cta" href={waHref} rel="noopener">{c.waBtn}</a></p>
       </div>
 
+      <div class="drv" id="printer-drivers">
+        <h2>{c.drvH}</h2>
+        <p>{c.drvLead}</p>
+        {DRIVERS.map((d) => (
+          <article class="card card--sm" id={d.id}>
+            <h3>{d.name}</h3>
+            <p>{d[lang]}</p>
+            <ul class="meta">
+              <li><span>{c.fileL}</span><b dir="ltr">{d.file}</b></li>
+              <li><span>{c.sizeL}</span><b dir="ltr">{d.size}</b></li>
+            </ul>
+            <p class="card__btns"><a class="btn btn--cta" href={d.url} download>{c.dlBtn} .{d.type.toLowerCase()}</a></p>
+          </article>
+        ))}
+      </div>
+
       <div class="more"><h2>{c.moreH}</h2><p>{c.more}</p></div>
     </div>
   </section>
@@ -65,6 +81,10 @@ const schema = [
   .meta b { font-size: 16px; color: var(--ink); }
   .card__btns { display: flex; flex-wrap: wrap; gap: 12px; margin: 8px 0 0; }
   .small { font-size: 15px; margin-top: 14px; }
+  .drv h2 { color: var(--primary); font-size: 26px; margin: 40px 0 10px; }
+  .drv > p { font-size: 18px; line-height: 1.8; }
+  .card--sm { margin-top: 18px; padding: 22px; box-shadow: none; }
+  .card--sm h3 { color: var(--primary); font-size: 22px; margin: 0 0 8px; }
   .how h2, .more h2 { color: var(--primary); font-size: 26px; margin: 40px 0 10px; }
   .how p, .more p, .how li { font-size: 18px; line-height: 1.8; }
   .how ol { padding-inline-start: 24px; }
