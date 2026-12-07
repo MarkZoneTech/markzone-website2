@@ -16,6 +16,9 @@ export const DRIVERS = [
   { id: 'easypos-printer-driver', file: 'EasyPOS-Printer-Driver.daa', url: '/downloads/EasyPOS-Printer-Driver.daa', size: '21 MB', sha256: 'a3131b2f6241460e37d406bd601e751113e142668966a1c7cd776bfed84fdc9d', name: 'EasyPOS Printer Driver', type: 'DAA',
     en: 'EasyPOS printer driver as a DAA disc image (PowerISO format). Open it with PowerISO or a similar tool, then run the installer inside.',
     ar: 'تعريف طابعة EasyPOS بصيغة DAA (صورة قرص من PowerISO). افتحه ببرنامج PowerISO أو برنامج مشابه، وبعدها شغّل ملف التثبيت اللي داخله.' },
+  { id: 'pos80-printer-driver', file: 'POS80-Printer-Driver.exe', url: '/downloads/POS80-Printer-Driver.exe', size: '3 MB', sha256: '94c7e79dcbbe75aff4638363546ed01cc124ecf04e9ebfa0ff6956b3ac21f5a1', name: 'POS80 Printer Driver', type: 'EXE',
+    en: 'Windows installer for the POS80 printer driver (English setup, 2019 release). Open the file and follow the steps on screen.',
+    ar: 'ملف تثبيت تعريف طابعة POS80 لويندوز (إعداد بالإنجليزي، إصدار 2019). افتح الملف وكمّل الخطوات اللي تظهر لك.' },
 ];
 
 export const DOWNLOADS = {
