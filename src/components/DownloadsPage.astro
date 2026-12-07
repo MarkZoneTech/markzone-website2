@@ -1,0 +1,71 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHero from './PageHero.astro';
+import Faq from './Faq.astro';
+import { SITE } from '../data/site';
+import { DOWNLOADS, MANAGER_DESKTOP as M } from '../data/downloads';
+interface Props { lang: 'en' | 'ar' }
+const { lang } = Astro.props;
+const c = DOWNLOADS[lang];
+const pre = lang === 'ar' ? '/ar' : '';
+const url = `${SITE.url}${pre}/downloads`;
+const item = c.items[0];
+const waHref = `${SITE.whatsapp}?text=${encodeURIComponent(c.wa)}`;
+const schema = [
+  { '@context': 'https://schema.org', '@type': 'WebPage', name: c.h1, description: c.description, url, inLanguage: lang === 'ar' ? 'ar-AE' : 'en-AE', publisher: { '@id': `${SITE.url}/#business` } },
+  { '@context': 'https://schema.org', '@type': 'SoftwareApplication', name: 'MarkZone Manager', applicationCategory: 'BusinessApplication', operatingSystem: 'Windows', softwareVersion: M.version, downloadUrl: M.url, fileSize: M.size, url: `${SITE.url}${pre}/markzone-manager`, publisher: { '@id': `${SITE.url}/#business` } },
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: lang === 'ar' ? 'الرئيسية' : 'Home', item: lang === 'ar' ? `${SITE.url}/ar` : SITE.url },
+    { '@type': 'ListItem', position: 2, name: c.crumb, item: url },
+  ] },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: c.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
+];
+---
+<Base title={c.title} description={c.description} lang={lang} alternate={{ en: '/downloads', ar: '/ar/downloads' }} schema={schema}>
+  <PageHero lang={lang} eyebrow={c.eyebrow} title={c.h1} lead={c.lead} crumb={[{ href: `${pre}/downloads`, label: c.crumb }]} />
+  <section class="section">
+    <div class="wrap dl">
+      <article class="card" id={item.id}>
+        <p class="card__kind">{item.kind}</p>
+        <h2>{item.name}</h2>
+        <p>{item.desc}</p>
+        <ul class="meta">
+          <li><span>{item.meta[0]}</span><b dir="ltr">{M.version}</b></li>
+          <li><span>OS</span><b dir="ltr">{item.meta[1]}</b></li>
+          <li><span>{item.meta[2]}</span><b dir="ltr">{M.size}</b></li>
+        </ul>
+        <p class="card__btns">
+          <a class="btn btn--cta" href={M.url} rel="noopener" download>{item.btn}</a>
+          <a class="btn btn--primary" href={`${pre}/markzone-manager`}>{item.page}</a>
+        </p>
+        <p class="small"><a href={M.releases} rel="noopener">{item.all}</a></p>
+      </article>
+
+      <div class="how">
+        <h2>{c.stepsH}</h2>
+        <ol>{c.steps.map((s) => <li>{s}</li>)}</ol>
+        <p>{c.noAcct}</p>
+        <p><a class="btn btn--cta" href={waHref} rel="noopener">{c.waBtn}</a></p>
+      </div>
+
+      <div class="more"><h2>{c.moreH}</h2><p>{c.more}</p></div>
+    </div>
+  </section>
+  <Faq lang={lang} items={c.faq} title={c.faqH} />
+</Base>
+<style>
+  .dl { max-width: 800px; }
+  .card { border: 1px solid var(--line, #d9e0ea); border-radius: 16px; padding: 28px; box-shadow: var(--shadow-lg); background: #fff; }
+  .card__kind { font-weight: 700; font-size: 14px; color: var(--teal-deep, var(--primary)); margin: 0 0 6px; }
+  .card h2 { color: var(--primary); font-size: 30px; margin: 0 0 10px; }
+  .card p { font-size: 17px; line-height: 1.7; }
+  .meta { list-style: none; display: flex; flex-wrap: wrap; gap: 10px 28px; padding: 0; margin: 18px 0; }
+  .meta li { display: flex; flex-direction: column; font-size: 14px; }
+  .meta span { color: var(--ink-muted); }
+  .meta b { font-size: 16px; color: var(--ink); }
+  .card__btns { display: flex; flex-wrap: wrap; gap: 12px; margin: 8px 0 0; }
+  .small { font-size: 15px; margin-top: 14px; }
+  .how h2, .more h2 { color: var(--primary); font-size: 26px; margin: 40px 0 10px; }
+  .how p, .more p, .how li { font-size: 18px; line-height: 1.8; }
+  .how ol { padding-inline-start: 24px; }
+</style>

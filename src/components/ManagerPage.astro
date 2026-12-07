@@ -4,6 +4,7 @@ import Faq from './Faq.astro';
 import Cta from './Cta.astro';
 import { SITE } from '../data/site';
 import { MANAGER } from '../data/manager';
+import { MANAGER_DESKTOP as DL } from '../data/downloads';
 import logoEn from '../assets/manager/logo-en-reversed.svg?raw';
 
 const icons = import.meta.glob('../assets/manager/*.svg', { query: '?raw', import: 'default', eager: true }) as Record<string, string>;
@@ -24,7 +25,7 @@ const ogImage = `/img/og-manager-${lang}.jpg`;
 const schema = [
   {
     '@context': 'https://schema.org', '@type': 'SoftwareApplication', name: 'MarkZone Manager', applicationCategory: 'BusinessApplication',
-    operatingSystem: 'Web', description: t.seoDesc, url, inLanguage: lang === 'ar' ? 'ar-AE' : 'en-AE', image: `${SITE.url}${ogImage}`,
+    operatingSystem: 'Web, Windows', downloadUrl: DL.url, description: t.seoDesc, url, inLanguage: lang === 'ar' ? 'ar-AE' : 'en-AE', image: `${SITE.url}${ogImage}`,
     offers: { '@type': 'Offer', price: '2000', priceCurrency: 'AED', description: `${t.priceNote}, ${t.renewal}` },
     publisher: { '@id': `${SITE.url}/#business` },
   },
@@ -46,6 +47,7 @@ const schema = [
         <div class="mhero__ctas">
           <a class="btn btn--cta" href={waHref} rel="noopener">{t.cta}</a>
           <a class="btn btn--ghost" href="#price">{t.price_link}</a>
+          <a class="btn btn--ghost" href="#desktop-app">{t.dl_btn}</a>
         </div>
       </div>
       <figure class="mock">
@@ -162,6 +164,20 @@ const schema = [
     </div>
   </section>
 
+  <section class="section section--muted" id="desktop-app">
+    <div class="wrap">
+      <div class="dlbox">
+        <span class="eyebrow">{t.dl_e}</span><h2>{t.dl_h}</h2>
+        <p>{t.dl_p}</p>
+        <p class="dlbox__meta" dir="ltr">v{DL.version} · Windows 64-bit · {DL.size}</p>
+        <p class="dlbox__btns">
+          <a class="btn btn--cta" href={DL.url} rel="noopener" download>{t.dl_get}</a>
+          <a class="btn btn--primary" href={`${pre}/downloads`}>{t.dl_all}</a>
+        </p>
+      </div>
+    </div>
+  </section>
+
   <section class="section" id="price">
     <div class="wrap">
       <div class="pricebox">
@@ -179,6 +195,10 @@ const schema = [
 </Base>
 
 <style>
+  .dlbox { max-width: 760px; margin-inline: auto; text-align: center; }
+  .dlbox p { font-size: 18px; line-height: 1.8; }
+  .dlbox__meta { color: var(--ink-muted); font-size: 15px !important; }
+  .dlbox__btns { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
   .mhero { background: radial-gradient(120% 90% at 85% 10%, var(--navy-lift) 0%, var(--navy) 45%, var(--navy-deep) 100%); color: #fff; padding-block: 40px 72px; }
   .mhero__grid { display: grid; grid-template-columns: 1fr 1.05fr; gap: 48px; align-items: center; }
   .mhero__grid > * { min-width: 0; }

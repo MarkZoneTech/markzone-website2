@@ -6,6 +6,12 @@ export const MANAGER = {
     "sub": "Cloud accounting and business management for UAE companies.",
     "lead": "Sales, purchases, banking, stock, VAT, payroll and contracts in one system. Arabic and English, the new Dirham symbol, and it runs in the browser on computer, tablet and phone.",
     "cta": "Book a free 1-hour trial on Zoom",
+    "dl_btn": "Download desktop app",
+    "dl_e": "Desktop app",
+    "dl_h": "MarkZone Manager for Windows",
+    "dl_p": "The desktop app is ready. Download the installer, sign in with your MarkZone Manager account and work from your computer. It also runs in the browser on computer, tablet and phone.",
+    "dl_get": "Download for Windows",
+    "dl_all": "All downloads",
     "price_link": "See the price",
     "prob_h": "Does this sound familiar?",
     "probs": [
@@ -38,7 +44,7 @@ export const MANAGER = {
     "faq": [
       [
         "Do I need to install anything?",
-        "No. It runs in the browser on computer, tablet and phone."
+        "No. It runs in the browser on computer, tablet and phone. A Windows desktop app is also available to download if you prefer it."
       ],
       [
         "Is it in Arabic?",
@@ -198,6 +204,12 @@ export const MANAGER = {
     "sub": "محاسبة وإدارة أعمال سحابية لشركات الإمارات.",
     "lead": "المبيعات والمشتريات والبنك والمخزون والضريبة والرواتب والعقود في نظام واحد. بالعربي والإنجليزي، وبرمز الدرهم الجديد، ويشتغل من المتصفح على الكمبيوتر والتابلت والتلفون.",
     "cta": "احجز تجربة مجانية ساعة على Zoom",
+    "dl_btn": "حمّل تطبيق سطح المكتب",
+    "dl_e": "تطبيق سطح المكتب",
+    "dl_h": "MarkZone Manager لويندوز",
+    "dl_p": "تطبيق سطح المكتب جاهز. حمّل ملف التثبيت وسجّل دخولك بحساب MarkZone Manager واشتغل من الكمبيوتر. وبعده يشتغل من المتصفح على الكمبيوتر والتابلت والتلفون.",
+    "dl_get": "حمّل لويندوز",
+    "dl_all": "كل التحميلات",
     "price_link": "شوف السعر",
     "prob_h": "تواجه هالمشاكل؟",
     "probs": [
@@ -230,7 +242,7 @@ export const MANAGER = {
     "faq": [
       [
         "أحتاج أنزّل شي؟",
-        "لا. يشتغل من المتصفح على الكمبيوتر والتابلت والتلفون."
+        "لا. يشتغل من المتصفح على الكمبيوتر والتابلت والتلفون. وفيه بعد تطبيق سطح المكتب لويندوز تقدر تنزّله إذا تفضّله."
       ],
       [
         "فيه عربي؟",
