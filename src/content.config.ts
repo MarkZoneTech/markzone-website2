@@ -8,6 +8,7 @@ export const CATEGORIES = {
   'technology': 'Technology',
   'markzone-news': 'MarkZone news',
   'tutorials': 'Video tutorials',
+  'e-invoicing-in-emirates': 'E-Invoicing in Emirates',
 } as const;
 
 const post = z.object({

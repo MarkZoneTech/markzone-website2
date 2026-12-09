@@ -2,7 +2,8 @@
 title: "UAE E-Invoicing: What Shop Owners Need to Know (2027 Guide)"
 description: "Simple guide to UAE e-invoicing: who must join, the 2027 dates, who is excluded, and the fines for missing it."
 date: 2026-12-06
-category: business-growth
+updated: 2026-12-09
+category: e-invoicing-in-emirates
 product: markzone-manager
 coverAlt: "Shop owner reviewing a digital invoice on a tablet"
 faq:
@@ -64,6 +65,6 @@ Failing to implement the system or appoint an ASP costs AED 5,000, plus AED 5,00
 
 ## Get your invoicing organized
 
-[MarkZone Manager](/markzone-manager) is built for UAE businesses, and e-invoicing is coming soon, before the mandatory start date. [Message us on WhatsApp](https://wa.me/971506552181) and tell us what you sell.
+[MarkZone Manager](/markzone-manager) is built for UAE businesses and supports UAE e-invoicing (PINT-AE) through an accredited service provider. [Message us on WhatsApp](https://wa.me/971506552181) and tell us what you sell. Next in this series: [every date to know](/blog/uae-e-invoicing-timeline-every-date).
 
 *General information only. Please confirm your case with your accountant or the Federal Tax Authority.*

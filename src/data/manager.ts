@@ -1,5 +1,5 @@
 // MarkZone Manager page copy (EN + AR, Emirati dialect). Facts: approved Master File and the app's own documents.
-// E-invoicing stays 'Coming soon' until it is live. Pictures on the page are drawn with made-up data.
+// E-invoicing: available (confirmed by Fadi, 9 Dec 2026). Pictures on the page are drawn with made-up data.
 export const MANAGER = {
   "en": {
     "badge": "Available now",
@@ -38,7 +38,7 @@ export const MANAGER = {
     ],
     "mig_note": "MarkZone Manager is MarkZone's own product and is not affiliated with Manager.io.",
     "einv_h": "E-invoicing (PINT-AE)",
-    "einv": "Coming soon, before your mandatory start date. It is not part of the app yet.",
+    "einv": "Send e-invoices in the UAE PINT-AE format through an accredited service provider, follow their status and receive e-invoices from your suppliers. See our guides in the E-Invoicing in Emirates section of the blog.",
     "price_h": "One price, all features",
     "faq_h": "Common questions",
     "faq": [
@@ -60,7 +60,7 @@ export const MANAGER = {
       ],
       [
         "Is e-invoicing ready?",
-        "Not yet. It is coming soon."
+        "Yes. MarkZone Manager supports UAE e-invoicing (PINT-AE) through an accredited service provider: sending, status tracking and receiving supplier e-invoices."
       ]
     ],
     "end_h": "See it working on your business",
@@ -80,7 +80,7 @@ export const MANAGER = {
     "vis_e": "Inside the app",
     "who_e": "Who it's for",
     "mig_e": "Switching",
-    "einv_e": "Coming soon",
+    "einv_e": "Available now",
     "price_e": "Price",
     "note": "Illustration with made-up sample data",
     "dash": "Dashboard",
@@ -236,7 +236,7 @@ export const MANAGER = {
     ],
     "mig_note": "MarkZone Manager منتج خاص بـMarkZone وما له علاقة بشركة Manager.io.",
     "einv_h": "الفوترة الإلكترونية (PINT-AE)",
-    "einv": "قريباً، قبل موعد التطبيق الإلزامي عليك. للحين مب موجودة في التطبيق.",
+    "einv": "أرسل فواتيرك الإلكترونية بصيغة PINT-AE الإماراتية عن طريق مزوّد خدمة معتمد، وتابع حالتها، واستقبل الفواتير الإلكترونية من مورّديك. شوف شروحاتنا في قسم الفوترة الإلكترونية في الإمارات بالمدونة.",
     "price_h": "سعر واحد وكل المزايا",
     "faq_h": "أسئلة تتكرر",
     "faq": [
@@ -258,7 +258,7 @@ export const MANAGER = {
       ],
       [
         "الفوترة الإلكترونية جاهزة؟",
-        "للحين لا. بتتوفر قريباً."
+        "إي. MarkZone Manager يدعم الفوترة الإلكترونية في الإمارات (PINT-AE) عن طريق مزوّد خدمة معتمد: الإرسال، ومتابعة الحالة، واستقبال فواتير الموردين."
       ]
     ],
     "end_h": "شوفه وهو يشتغل على شغلك",
@@ -278,7 +278,7 @@ export const MANAGER = {
     "vis_e": "من داخل التطبيق",
     "who_e": "حق منو",
     "mig_e": "الانتقال",
-    "einv_e": "قريباً",
+    "einv_e": "متوفرة الحين",
     "price_e": "السعر",
     "note": "رسم توضيحي ببيانات افتراضية",
     "dash": "لوحة التحكم",

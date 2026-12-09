@@ -6,8 +6,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FONT = os.path.join(ROOT, 'node_modules/@fontsource/montserrat/files/montserrat-latin-700-normal.woff')
 FONT2 = os.path.join(ROOT, 'node_modules/@fontsource/montserrat/files/montserrat-latin-600-normal.woff')
 LOGO = os.path.join(ROOT, 'public/img/mz-logo-rev.webp')
-CATS = {'retail-tips': 'RETAIL TIPS', 'salon-business': 'SALON BUSINESS', 'business-growth': 'BUSINESS GROWTH', 'technology': 'TECHNOLOGY', 'markzone-news': 'MARKZONE NEWS'}
-ACCENT = {'retail-tips': '#f07800', 'salon-business': '#00a5a5', 'business-growth': '#00a5a5', 'technology': '#00a5a5', 'markzone-news': '#f07800'}  # kit Orange/Teal only (gold is not a MarkZone colour)
+CATS = {'retail-tips': 'RETAIL TIPS', 'salon-business': 'SALON BUSINESS', 'business-growth': 'BUSINESS GROWTH', 'technology': 'TECHNOLOGY', 'markzone-news': 'MARKZONE NEWS', 'e-invoicing-in-emirates': 'E-INVOICING IN EMIRATES'}
+ACCENT = {'retail-tips': '#f07800', 'salon-business': '#00a5a5', 'business-growth': '#00a5a5', 'technology': '#00a5a5', 'markzone-news': '#f07800', 'e-invoicing-in-emirates': '#00a5a5'}  # kit Orange/Teal only (gold is not a MarkZone colour)
 def fm(path):
     t = open(path, encoding='utf-8').read()
     m = re.search(r'^---\n(.*?)\n---', t, re.S); y = m.group(1)

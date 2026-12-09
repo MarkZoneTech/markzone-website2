@@ -5,8 +5,8 @@ from PIL import Image, ImageDraw, ImageFont
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FONTS = {'Regular': 'Almarai_400Regular.ttf', 'SemiBold': 'Almarai_700Bold.ttf', 'Bold': 'Almarai_800ExtraBold.ttf'}  # kit: ExtraBold headlines, Bold headings
 LOGO = os.path.join(ROOT, 'public/img/mz-logo-rev.webp')
-CATS = {'retail-tips': 'نصائح للمحلات', 'salon-business': 'شغل الصالونات', 'business-growth': 'نمو الشغل', 'technology': 'التقنية', 'markzone-news': 'أخبار ماركزون'}
-ACCENT = {'retail-tips': '#f07800', 'salon-business': '#00a5a5', 'business-growth': '#00a5a5', 'technology': '#00a5a5', 'markzone-news': '#f07800'}
+CATS = {'retail-tips': 'نصائح للمحلات', 'salon-business': 'شغل الصالونات', 'business-growth': 'نمو الشغل', 'technology': 'التقنية', 'markzone-news': 'أخبار ماركزون', 'e-invoicing-in-emirates': 'الفوترة الإلكترونية في الإمارات'}
+ACCENT = {'retail-tips': '#f07800', 'salon-business': '#00a5a5', 'business-growth': '#00a5a5', 'technology': '#00a5a5', 'markzone-news': '#f07800', 'e-invoicing-in-emirates': '#00a5a5'}
 def font(size, weight='Bold'):
     return ImageFont.truetype(os.path.join(ROOT, 'scripts/fonts', FONTS[weight]), size)
 def fm(path):
