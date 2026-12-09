@@ -31,6 +31,7 @@ x-fields: &fields
       - { label: "Technology", value: technology }
       - { label: "MarkZone news", value: markzone-news }
       - { label: "Video tutorials (fill in the Video section below)", value: tutorials }
+      - { label: "E-Invoicing in Emirates", value: e-invoicing-in-emirates }
   - label: "Product box shown beside the article"
     name: product
     widget: select

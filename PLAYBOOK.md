@@ -82,7 +82,7 @@ The single reference for updating markzonetech.com: adding a product or service,
 - **Timelines:** setup 45 min – 2 hrs, websites within 2 weeks, custom software from about 2 months, mobile apps = the web app build time plus 1 extra month.
 - **Numbers:** 400+ businesses since 2019; 15+ on the new-generation apps; all 7 emirates, including Al Ain; Google rating 4.5★ from 27 reviews (set in `src/data/site.ts`).
 - **Never publish:**
-  - Track A/B/C/D. E-invoicing is mentioned only for MarkZone Manager, labelled "Coming soon" until it is live.
+  - Track A/B/C/D. E-invoicing is mentioned only for MarkZone Manager, where it is available (confirmed by Fadi, 9 Dec 2026): sent through an accredited service provider. Never claim it for another app before it is implemented there.
   - Rent-a-Wheel, Vela, Jusoor, or competitor names.
   - The tools or platforms behind the apps (say "proprietary cloud platform, 100% developed in-house").
   - Ownership structure, offline mode, app-store apps, or online card payments for ZainaApp.
@@ -140,7 +140,7 @@ Create `src/pages/<service>.astro` and `src/pages/ar/<service>.astro` from the W
 - **Front-matter fields:**
   - Required: `title`, `description` (70–160 characters), `date`, `category`, `product`.
   - Optional: `updated`, `cover`, `coverAlt`, `faq[]` and `draft`.
-  - Categories: `retail-tips`, `salon-business`, `business-growth`, `technology`, `markzone-news`.
+  - Categories: `retail-tips`, `salon-business`, `business-growth`, `technology`, `markzone-news`, `tutorials`, `e-invoicing-in-emirates` (the E-Invoicing in Emirates series: facts only from Ministry of Finance / FTA sources, a Sources list at the end of each post, short sections so each post can become a video).
   - The `product` field sets the side box: `oxpos`, `zainaapp`, `texpos`, `websites`, `custom-software` or `none`.
 - **Writing standard:**
   - 600–1,000 words, with `##` section headings and practical, non-salesy advice.
