@@ -5,6 +5,12 @@ date: 2026-12-09
 category: e-invoicing-in-emirates
 product: markzone-manager
 coverAlt: "Calendar showing the UAE e-invoicing start dates in 2027"
+updated: 2026-12-10
+video:
+  id: QRY51AYOX1Y
+  duration: 59
+  uploaded: "2026-12-10T11:47:00+04:00"
+  vertical: true
 faq:
   - q: "Which date applies to my business?"
     a: "It depends on revenue. AED 50 million or more starts on 1 January 2027. Under AED 50 million starts on 1 July 2027. Government entities start on 1 October 2027."
