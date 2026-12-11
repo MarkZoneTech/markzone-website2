@@ -165,8 +165,8 @@ export interface AddOn { id: string; price: string; image?: string; businessOnly
 export const ADDONS: AddOn[] = [
   { id: 'scanner', price: '250', image: '/img/addons/barcode-scanner.webp', en: ['Barcode scanner with stand', 'Pro1 PR-3206: wired, reads barcodes and QR codes.'], ar: ['ماسح باركود مع ستاند', 'Pro1 PR-3206: بسلك، ويقرا الباركود ورمز QR.'] },
   { id: 'printer', price: '500', image: '/img/addons/receipt-printer.webp', en: ['Extra printer', 'E-PoS TEP-300, 80mm. Works with all package models.'], ar: ['طابعة إضافية', 'E-PoS TEP-300، مقاس 80 ملم. تشتغل مع كل أجهزة الباقات.'] },
-  // Not shown on the Mobile Package until Fadi confirms a drawer works with the handheld.
-  { id: 'drawer', price: '200', image: '/img/addons/cash-drawer.webp', hideOn: ['mobile'], en: ['Cash drawer', 'E-PoS ECH-410: steel, 41 × 42 × 10 cm.'], ar: ['درج نقود', 'E-PoS ECH-410: حديد، 41 × 42 × 10 سم.'] },
+  // The drawer does not work with the Mobile Package handheld (Fadi, 11 Dec 2026).
+  { id: 'drawer', price: '200', image: '/img/addons/cash-drawer.webp', hideOn: ['mobile'], en: ['Cash drawer', 'E-PoS ECH-410: steel, 41 × 42 × 10 cm. Does not work with the Mobile package.'], ar: ['درج نقود', 'E-PoS ECH-410: حديد، 41 × 42 × 10 سم. ما يشتغل مع باقة الموبايل.'] },
   { id: 'tablet', price: '600', image: '/img/addons/tablet.webp', en: ['Extra tablet', 'Samsung Galaxy Tab A11+.'], ar: ['تابلت إضافي', 'سامسونج Galaxy Tab A11+.'] },
   // Confirmed with OxPOS only, so it is not offered on the starter pages.
   { id: 'label', price: '850', image: '/img/addons/label-printer.webp', businessOnly: true, en: ['Barcode label printer', 'GoDEX EZ120: up to 108mm wide, USB. Works with OxPOS only.'], ar: ['طابعة ملصقات الباركود', 'GoDEX EZ120: عرض الطباعة لين 108 ملم، وتتوصل USB. تشتغل مع OxPOS بس.'] },
