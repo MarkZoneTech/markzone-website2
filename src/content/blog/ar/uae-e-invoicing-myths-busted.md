@@ -5,6 +5,12 @@ date: 2026-12-09
 category: e-invoicing-in-emirates
 product: markzone-manager
 coverAlt: "سبع بطاقات خرافات انقلبت لتكشف الحقائق عن الفوترة الإلكترونية في الإمارات"
+updated: 2026-12-11
+video:
+  id: "-gidVngoegc"
+  duration: 159
+  uploaded: "2026-12-11T13:00:00+04:00"
+  vertical: true
 faq:
   - q: "لازم يكون على الفاتورة الإلكترونية رمز QR؟"
     a: "لا. الهيئة الاتحادية للضرائب تذكر إن رمز QR مب مطلوب."

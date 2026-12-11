@@ -5,6 +5,12 @@ date: 2026-12-09
 category: e-invoicing-in-emirates
 product: markzone-manager
 coverAlt: "Seven myth cards turned over to show the facts about UAE e-invoicing"
+updated: 2026-12-11
+video:
+  id: "-gidVngoegc"
+  duration: 159
+  uploaded: "2026-12-11T13:00:00+04:00"
+  vertical: true
 faq:
   - q: "Does a QR code have to be on an e-invoice?"
     a: "No. The Federal Tax Authority states that QR codes are not required."
