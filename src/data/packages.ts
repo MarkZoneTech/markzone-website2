@@ -12,9 +12,9 @@ export interface Pack { slug: string; group: 'business' | 'starter'; price: stri
 // ---- Shared Starter Package wording ----
 const S = {
   en: {
-    includes: ['Free subscription POS app (third-party)', 'Follow your sales online, as the owner', 'VAT support in the app', 'First installation and training, up to 2 hours, in all 7 emirates', 'Free phone and WhatsApp support for as long as you need it, daily 10 AM – 10 PM, Sunday off', 'One-year dealer warranty on the hardware'],
+    includes: ['Free subscription POS app (third-party)', 'Follow your sales online, as the owner', 'VAT support in the app', 'First installation and training, up to 2 hours, in all 7 emirates', 'Data migration from Excel (where available)', 'Free phone and WhatsApp support for as long as you need it, daily 10 AM – 10 PM, Sunday off', 'One-year dealer warranty on the hardware'],
     limits: ['1 user', '1 month of sales history', 'No purchases', 'No user management'],
-    excluded: ['Paper rolls (you can get them from book shops)', 'On-site visits after the first installation', 'Moving data from Excel'],
+    excluded: ['Paper rolls (you can get them from book shops)', 'On-site visits after the first installation'],
     note: 'Support covers the package devices and app use. The third-party app’s features and terms may change.',
     priceNote: 'One-time price. No yearly renewal.',
     faq: [
@@ -24,9 +24,9 @@ const S = {
     ] as [string, string][],
   },
   ar: {
-    includes: ['تطبيق كاشير باشتراك مجاني (من طرف ثالث)', 'تتابع مبيعاتك أونلاين وانت صاحب المحل', 'التطبيق يدعم ضريبة القيمة المضافة', 'أول تركيب وتدريب، لين ساعتين، في الإمارات السبع', 'دعم مجاني بالتلفون والواتساب طول ما تحتاجه، يومياً من 10 الصبح لين 10 الليل، والأحد إجازة', 'ضمان سنة من الموزّع على الأجهزة'],
+    includes: ['تطبيق كاشير باشتراك مجاني (من طرف ثالث)', 'تتابع مبيعاتك أونلاين وانت صاحب المحل', 'التطبيق يدعم ضريبة القيمة المضافة', 'أول تركيب وتدريب، لين ساعتين، في الإمارات السبع', 'نقل البيانات من Excel (إذا متوفر)', 'دعم مجاني بالتلفون والواتساب طول ما تحتاجه، يومياً من 10 الصبح لين 10 الليل، والأحد إجازة', 'ضمان سنة من الموزّع على الأجهزة'],
     limits: ['مستخدم واحد', 'سجل مبيعات لشهر واحد', 'ما فيه مشتريات', 'ما فيه إدارة مستخدمين'],
-    excluded: ['رولات الورق (تحصلها في المكتبات)', 'الزيارات للمحل بعد أول تركيب', 'نقل البيانات من Excel'],
+    excluded: ['رولات الورق (تحصلها في المكتبات)', 'الزيارات للمحل بعد أول تركيب'],
     note: 'الدعم يشمل أجهزة الباقة واستخدام التطبيق. ومزايا وشروط تطبيق الطرف الثالث ممكن تتغيّر.',
     priceNote: 'تدفع مرة وحدة، وما فيه تجديد سنوي.',
     faq: [
