@@ -472,5 +472,20 @@
    400,
    413
   ]
+ },
+ "/img/addons/tablet.webp": {
+  "w": 600,
+  "h": 559,
+  "stem": "img-addons-tablet",
+  "variants": [
+   80,
+   120,
+   160,
+   240,
+   320,
+   400,
+   480,
+   600
+  ]
  }
 }
