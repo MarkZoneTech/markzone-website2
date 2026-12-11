@@ -458,5 +458,19 @@
    480,
    600
   ]
+ },
+ "/img/addons/receipt-printer.webp": {
+  "w": 413,
+  "h": 273,
+  "stem": "img-addons-receipt-printer",
+  "variants": [
+   80,
+   120,
+   160,
+   240,
+   320,
+   400,
+   413
+  ]
  }
 }
