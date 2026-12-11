@@ -60,7 +60,7 @@ export const EN: HomeCopy = {
   inclP: 'Whether you choose a ready-made app or a custom system, every client gets the same support from day one.', inclCta: 'Talk to us',
   included: [
     ['Onboarding & setup', 'We install, configure and train your team.'],
-    ['Data migration from Excel', 'Bring your existing items and customers with you, where available.'],
+    ['Data migration from Excel', 'Bring your existing items and customers with you, where available. A very big menu should be sent to us in Excel.'],
     ['Full WhatsApp support', 'Real people in the UAE, daily 10 AM – 10 PM. Sunday off.'],
     ['On-site visits', 'When the situation needs someone at your shop, we come.'],
   ],
@@ -132,7 +132,7 @@ export const AR: HomeCopy = {
   inclP: 'سواء اخترت تطبيق جاهز أو نظام خاص، كل عميل ياخذ نفس الدعم من أول يوم.', inclCta: 'تكلّم ويانا',
   included: [
     ['التجهيز والتركيب', 'نركّب النظام ونجهزه وندرّب فريقك.'],
-    ['نقل البيانات من الإكسل', 'جيب أصنافك وعملاءك وياك، إذا كانت موجودة.'],
+    ['نقل البيانات من الإكسل', 'جيب أصنافك وعملاءك وياك، إذا كانت موجودة. إذا المنيو كبير وايد، لازم ترسله لنا في ملف Excel.'],
     ['دعم كامل على الواتساب', 'ناس حقيقيين في الإمارات، يومياً من 10 الصبح لين 10 الليل. الأحد إجازة.'],
     ['زيارات للموقع', 'إذا احتاج الموضوع حد يجيك المحل، نجيك.'],
   ],

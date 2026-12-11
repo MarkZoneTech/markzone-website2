@@ -27,7 +27,7 @@ Free trial: a free 1-hour trial of any ready-made app on a Zoom call. Websites, 
 - [Compact Package](https://markzonetech.com/packages/compact): starter package with Sunmi D3 Mini, cash drawer and a free subscription POS app (third-party). 2,500 AED one-time.
 - [Mobile Package](https://markzonetech.com/packages/mobile): starter package with Sunmi V3 Mix handheld and a free subscription POS app (third-party). 2,500 AED one-time.
 - Starter package app limits: 1 user, 1 month of sales history, no purchases, no user management.
-- All packages include setup of the app and the shop menu, and data migration from Excel where available.
+- All packages include setup of the app and the shop menu, and data migration from Excel where available. A very big menu should be sent to us in Excel.
 
 ## Free subscription POS app (تطبيق كاشير باشتراك مجاني)
 
@@ -51,7 +51,7 @@ Free trial: a free 1-hour trial of any ready-made app on a Zoom call. Websites, 
 ## Support
 
 - The following applies to MarkZone's apps and the Business Package, not the starter packages (see their pages).
-- Onboarding and setup (typically 45 minutes to 2 hours), data migration from Excel where available, and on-site visits when needed.
+- Onboarding and setup (typically 45 minutes to 2 hours), data migration from Excel where available, and on-site visits when needed. A very big menu should be sent to us in Excel.
 - WhatsApp support daily 10 AM to 10 PM, Sunday off: +971 50 655 2181.
 
 ## Company

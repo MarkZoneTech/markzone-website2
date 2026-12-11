@@ -19,13 +19,13 @@ const L = lang === 'ar' ? {
   home: 'الرئيسية', aed: 'درهم', ask: `اسأل عن ${p.name} على الواتساب`, see: 'شوف المميزات', whoE: 'لمين التطبيق؟', made: 'يناسب',
   probE: 'المشكلة اللي يحلها', featE: 'المميزات', featH: `كل شي يسويه ${p.name} عنك`, scrE: 'الشاشات', scrH: `شوف ${p.name} وهو يشتغل`,
   get: `احصل على ${p.name}`, hw: 'الأجهزة المتوافقة متوفرة.', priceE: 'أسعار واضحة وعادلة', priceH: 'سعر واحد.. وكل اللي تحتاجه عشان تبدا مشمول.',
-  incl: ['التجهيز والتركيب وتدريب فريقك', 'نقل البيانات من الإكسل إذا كانت موجودة', 'دعم كامل على الواتساب يومياً من 10 الصبح لين 10 الليل (الأحد إجازة)', 'زيارات للموقع إذا احتاج الأمر', 'بدون تكاليف مخفية'],
+  incl: ['التجهيز والتركيب وتدريب فريقك', 'نقل البيانات من الإكسل إذا كانت موجودة', 'إذا المنيو كبير وايد، لازم ترسله لنا في ملف Excel', 'دعم كامل على الواتساب يومياً من 10 الصبح لين 10 الليل (الأحد إجازة)', 'زيارات للموقع إذا احتاج الأمر', 'بدون تكاليف مخفية'],
   faqT: `أسئلة عن ${p.name}`, moreE: 'من ماركزون بعد', moreH: 'تطبيقاتنا الثانية', wa: `مرحبا ماركزون، أبا أعرف عن ${p.name}`,
 } : {
   home: 'Home', aed: 'AED', ask: `Ask about ${p.name} on WhatsApp`, see: 'See features', whoE: 'Who it’s for', made: 'Made for',
   probE: 'The problem it solves', featE: 'Features', featH: `Everything ${p.name} does for you`, scrE: 'Screens', scrH: `See ${p.name} in action`,
   get: `Get ${p.name}`, hw: 'Compatible hardware available.', priceE: 'Fair, clear pricing', priceH: 'One price. Everything included to get you started.',
-  incl: ['Onboarding and setup, with your team trained', 'Data migration from Excel, where available', 'Full WhatsApp support daily, 10 AM – 10 PM (Sunday off)', 'On-site visits when the situation requires', 'No hidden costs'],
+  incl: ['Onboarding and setup, with your team trained', 'Data migration from Excel, where available', 'A very big menu should be sent to us in Excel', 'Full WhatsApp support daily, 10 AM – 10 PM (Sunday off)', 'On-site visits when the situation requires', 'No hidden costs'],
   faqT: `${p.name} questions`, moreE: 'More from MarkZone', moreH: 'Our other apps', wa: `Hi MarkZone, I'm interested in ${p.name}`,
 };
 const tuts = (p.slug === 'oxpos' || p.slug === 'texpos' || p.slug === 'zainaapp') ? await getTutorials(lang, p.slug) : [];

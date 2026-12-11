@@ -12,7 +12,7 @@ export interface Pack { slug: string; group: 'business' | 'starter'; price: stri
 // ---- Shared Starter Package wording ----
 const S = {
   en: {
-    includes: ['Free subscription POS app (third-party)', 'Follow your sales online, as the owner', 'VAT support in the app', 'First installation and training, up to 2 hours, in all 7 emirates', 'Setup of the app and your shop menu', 'Data migration from Excel (where available)', 'Free phone and WhatsApp support for as long as you need it, daily 10 AM – 10 PM, Sunday off', 'One-year dealer warranty on the hardware'],
+    includes: ['Free subscription POS app (third-party)', 'Follow your sales online, as the owner', 'VAT support in the app', 'First installation and training, up to 2 hours, in all 7 emirates', 'Setup of the app and your shop menu', 'A very big menu should be sent to us in Excel', 'Data migration from Excel (where available)', 'Free phone and WhatsApp support for as long as you need it, daily 10 AM – 10 PM, Sunday off', 'One-year dealer warranty on the hardware'],
     limits: ['1 user', '1 month of sales history', 'No purchases', 'No user management'],
     excluded: ['Paper rolls (you can get them from book shops)', 'On-site visits after the first installation'],
     note: 'Support covers the package devices and app use. The third-party app’s features and terms may change.',
@@ -24,7 +24,7 @@ const S = {
     ] as [string, string][],
   },
   ar: {
-    includes: ['تطبيق كاشير باشتراك مجاني (من طرف ثالث)', 'تتابع مبيعاتك أونلاين وانت صاحب المحل', 'التطبيق يدعم ضريبة القيمة المضافة', 'أول تركيب وتدريب، لين ساعتين، في الإمارات السبع', 'إعداد التطبيق ومنيو المحل', 'نقل البيانات من Excel (إذا متوفر)', 'دعم مجاني بالتلفون والواتساب طول ما تحتاجه، يومياً من 10 الصبح لين 10 الليل، والأحد إجازة', 'ضمان سنة من الموزّع على الأجهزة'],
+    includes: ['تطبيق كاشير باشتراك مجاني (من طرف ثالث)', 'تتابع مبيعاتك أونلاين وانت صاحب المحل', 'التطبيق يدعم ضريبة القيمة المضافة', 'أول تركيب وتدريب، لين ساعتين، في الإمارات السبع', 'إعداد التطبيق ومنيو المحل', 'إذا المنيو كبير وايد، لازم ترسله لنا في ملف Excel', 'نقل البيانات من Excel (إذا متوفر)', 'دعم مجاني بالتلفون والواتساب طول ما تحتاجه، يومياً من 10 الصبح لين 10 الليل، والأحد إجازة', 'ضمان سنة من الموزّع على الأجهزة'],
     limits: ['مستخدم واحد', 'سجل مبيعات لشهر واحد', 'ما فيه مشتريات', 'ما فيه إدارة مستخدمين'],
     excluded: ['رولات الورق (تحصلها في المكتبات)', 'الزيارات للمحل بعد أول تركيب'],
     note: 'الدعم يشمل أجهزة الباقة واستخدام التطبيق. ومزايا وشروط تطبيق الطرف الثالث ممكن تتغيّر.',
@@ -52,7 +52,7 @@ export const PACKS: Pack[] = [
       card: 'POS terminal, receipt printer and cash drawer with the first year of OxPOS or ZainaApp.',
       priceNote: 'Hardware and the first year of one app. Then 500 AED a year.',
       hardware: [['Pro1 PT-45 POS terminal', '15.6" touch screen, Intel Core i5 (6th generation), 8GB RAM, 256GB SSD, metal housing'], ['E-PoS TEP-300 receipt printer', '80mm, auto cutter, prints Arabic'], ['E-PoS ECH-410 cash drawer', 'Steel, 41 × 42 × 10 cm']],
-      includes: ['The first year of OxPOS or ZainaApp', 'Onboarding and setup', 'Setup of the app and your shop menu', 'Data migration from Excel (where available)', 'WhatsApp support daily 10 AM – 10 PM, Sunday off', 'On-site visits when the situation requires', 'One-year dealer warranty on the hardware'],
+      includes: ['The first year of OxPOS or ZainaApp', 'Onboarding and setup', 'Setup of the app and your shop menu', 'A very big menu should be sent to us in Excel', 'Data migration from Excel (where available)', 'WhatsApp support daily 10 AM – 10 PM, Sunday off', 'On-site visits when the situation requires', 'One-year dealer warranty on the hardware'],
       faq: [
         ['Which apps come with the Business Package?', 'You choose one: OxPOS for retail shops, or ZainaApp for salons, barbershops and spas.'],
         ['What do I pay after the first year?', '500 AED a year.'],
@@ -71,7 +71,7 @@ export const PACKS: Pack[] = [
       card: 'جهاز كاشير وطابعة فواتير ودرج نقود، مع أول سنة من OxPOS أو ZainaApp.',
       priceNote: 'الأجهزة وأول سنة من تطبيق واحد. وبعدها 500 درهم بالسنة.',
       hardware: [['جهاز الكاشير Pro1 PT-45', 'شاشة لمس 15.6 إنش، معالج Intel Core i5 (الجيل السادس)، رام 8GB، تخزين SSD 256GB، هيكل معدني'], ['طابعة الفواتير E-PoS TEP-300', 'مقاس 80mm، تقص الورق تلقائي، وتطبع عربي'], ['درج النقود E-PoS ECH-410', 'حديد، 41 × 42 × 10 سم']],
-      includes: ['أول سنة من OxPOS أو ZainaApp', 'التجهيز والإعداد', 'إعداد التطبيق ومنيو المحل', 'نقل البيانات من Excel (إذا متوفر)', 'دعم واتساب يومياً من 10 الصبح لين 10 الليل، والأحد إجازة', 'زيارة للمحل إذا الوضع يحتاج', 'ضمان سنة من الموزّع على الأجهزة'],
+      includes: ['أول سنة من OxPOS أو ZainaApp', 'التجهيز والإعداد', 'إعداد التطبيق ومنيو المحل', 'إذا المنيو كبير وايد، لازم ترسله لنا في ملف Excel', 'نقل البيانات من Excel (إذا متوفر)', 'دعم واتساب يومياً من 10 الصبح لين 10 الليل، والأحد إجازة', 'زيارة للمحل إذا الوضع يحتاج', 'ضمان سنة من الموزّع على الأجهزة'],
       faq: [
         ['أي تطبيق ييني مع باقة الأعمال؟', 'تختار واحد: OxPOS لمحلات التجزئة، أو ZainaApp للصالونات والحلاقين والسبا.'],
         ['كم أدفع بعد السنة الأولى؟', '500 درهم بالسنة.'],
