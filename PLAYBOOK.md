@@ -171,3 +171,8 @@ Create `src/pages/<service>.astro` and `src/pages/ar/<service>.astro` from the W
 - The metadata audit is clean: titles ≤65, descriptions 70–160, one H1, and valid structured data.
 - The Arabic versions are updated along with the English ones.
 - Fadi has approved the change (every deliverable is a draft until then).
+
+## IndexNow (added 11 Dec 2026)
+- `.github/workflows/indexnow.yml` runs after every push to main, waits 5 minutes for Cloudflare, then sends only new, changed or removed pages to IndexNow (Bing and others; not Google) using `scripts/indexnow.mjs`.
+- The key is `public/d0608fa02212b52d9afcbef2128b5bf6.txt`; do not delete it.
+- To send every page again, run the "IndexNow" workflow by hand in GitHub Actions.

@@ -1,0 +1,39 @@
+name: IndexNow
+# After each push to main, tell Bing which pages changed.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch: # run by hand to send every page
+
+permissions:
+  contents: read
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - name: Build this version
+        run: npm ci && npm run build
+      - name: Build the previous version
+        id: prev
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          # The first run (and a manual run) has nothing to compare with, so it sends every page.
+          if [ -n "$BEFORE" ] && git cat-file -e "$BEFORE:scripts/indexnow.mjs" 2>/dev/null; then
+            git worktree add /tmp/prev "$BEFORE"
+            (cd /tmp/prev && npm ci && npm run build)
+            echo "dist=/tmp/prev/dist" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Wait for Cloudflare to publish
+        run: sleep 300
+      - name: Send pages to IndexNow
+        run: node scripts/indexnow.mjs dist ${{ steps.prev.outputs.dist }}
