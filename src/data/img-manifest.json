@@ -413,5 +413,35 @@
    1000,
    1200
   ]
+ },
+ "/img/addons/barcode-scanner.webp": {
+  "w": 600,
+  "h": 600,
+  "stem": "img-addons-barcode-scanner",
+  "variants": [
+   80,
+   120,
+   160,
+   240,
+   320,
+   400,
+   480,
+   600
+  ]
+ },
+ "/img/addons/label-printer.webp": {
+  "w": 600,
+  "h": 600,
+  "stem": "img-addons-label-printer",
+  "variants": [
+   80,
+   120,
+   160,
+   240,
+   320,
+   400,
+   480,
+   600
+  ]
  }
 }

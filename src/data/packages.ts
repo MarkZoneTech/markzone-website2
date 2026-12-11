@@ -160,6 +160,16 @@ export const PACKS: Pack[] = [
   },
 ];
 
+// ---- Optional add-on devices (prices public since 11 Dec 2026) ----
+export interface AddOn { id: string; price: string; image?: string; businessOnly?: boolean; en: [string, string]; ar: [string, string] }
+export const ADDONS: AddOn[] = [
+  { id: 'scanner', price: '250', image: '/img/addons/barcode-scanner.webp', en: ['Barcode scanner with stand', 'Pro1 PR-3206: wired, reads barcodes and QR codes.'], ar: ['ماسح باركود مع ستاند', 'Pro1 PR-3206: بسلك، ويقرا الباركود ورمز QR.'] },
+  { id: 'printer', price: '500', en: ['Extra printer', ''], ar: ['طابعة إضافية', ''] },
+  { id: 'tablet', price: '600', en: ['Extra tablet', ''], ar: ['تابلت إضافي', ''] },
+  // Confirmed with OxPOS only, so it is not offered on the starter pages.
+  { id: 'label', price: '850', image: '/img/addons/label-printer.webp', businessOnly: true, en: ['Barcode label printer', 'GoDEX EZ120: up to 108mm wide, USB. Works with OxPOS.'], ar: ['طابعة ملصقات الباركود', 'GoDEX EZ120: عرض الطباعة لين 108 ملم، وتتوصل USB. تشتغل مع OxPOS.'] },
+];
+
 export const PACK_UI = {
   en: {
     nav: 'Packages', aed: 'AED', see: 'See the package', ask: 'Ask on WhatsApp',
@@ -168,7 +178,7 @@ export const PACK_UI = {
     bizH: 'With our apps', bizP: 'For shops and salons that want the full system: stock, staff, reports and more.',
     startH: 'Small Shop Starter Packages', startP: 'For new shops on a low budget. A simple free subscription POS app (third-party) with limits: 1 user, 1 month of sales history, no purchases, no user management.',
     hw: 'What’s in the box', incl: 'What’s included', limits: 'App limits, please read', excl: 'Not included', ctaT: 'Not sure which package fits?', ctaP: 'Tell us what you sell and the size of your counter, and we’ll suggest one on WhatsApp.',
-    more: 'Compare all packages', appH: 'Need the hardware too?', appP: 'Get the POS terminal, receipt printer and cash drawer with the first year of this app: 3,500 AED.',
+    more: 'Compare all packages', addH: 'Add-on devices', addP: 'Optional extras. They are not included in the package price.', appH: 'Need the hardware too?', appP: 'Get the POS terminal, receipt printer and cash drawer with the first year of this app: 3,500 AED.',
   },
   ar: {
     nav: 'الباقات', aed: 'درهم', see: 'شوف الباقة', ask: 'اسأل على الواتساب',
@@ -177,7 +187,7 @@ export const PACK_UI = {
     bizH: 'مع تطبيقاتنا', bizP: 'للمحلات والصالونات اللي تبا النظام كامل: المخزون والموظفين والتقارير وغيرها.',
     startH: 'باقات البداية للمحلات الصغيرة', startP: 'للمحلات اليديدة اللي ميزانيتها محدودة. تطبيق كاشير باشتراك مجاني بسيط (من طرف ثالث) وله حدود: مستخدم واحد، سجل مبيعات شهر واحد، بدون مشتريات وبدون إدارة مستخدمين.',
     hw: 'شو في الباقة', incl: 'شو مشمول', limits: 'حدود التطبيق، اقراها', excl: 'مب مشمول', ctaT: 'مب متأكد أي باقة تناسبك؟', ctaP: 'قول لنا شو تبيع وكم حجم الكاونتر، ونقترح لك على الواتساب.',
-    more: 'قارن كل الباقات', appH: 'تحتاج الأجهزة بعد؟', appP: 'خذ جهاز الكاشير وطابعة الفواتير ودرج النقود مع أول سنة من هالتطبيق: 3,500 درهم.',
+    more: 'قارن كل الباقات', addH: 'أجهزة إضافية', addP: 'إضافات اختيارية، ومب داخلة في سعر الباقة.', appH: 'تحتاج الأجهزة بعد؟', appP: 'خذ جهاز الكاشير وطابعة الفواتير ودرج النقود مع أول سنة من هالتطبيق: 3,500 درهم.',
   },
 };
 

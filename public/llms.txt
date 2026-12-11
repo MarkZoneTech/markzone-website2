@@ -26,6 +26,7 @@ Free trial: a free 1-hour trial of any ready-made app on a Zoom call. Websites, 
 - [Counter Package](https://markzonetech.com/packages/counter): starter package with 15.6" screen, receipt printer, cash drawer and a free subscription POS app (third-party). 3,000 AED one-time.
 - [Compact Package](https://markzonetech.com/packages/compact): starter package with Sunmi D3 Mini, cash drawer and a free subscription POS app (third-party). 2,500 AED one-time.
 - [Mobile Package](https://markzonetech.com/packages/mobile): starter package with Sunmi V3 Mix handheld and a free subscription POS app (third-party). 2,500 AED one-time.
+- Optional add-on devices (not included in package prices): barcode scanner with stand 250 AED, extra printer 500 AED, extra tablet 600 AED, GoDEX EZ120 barcode label printer 850 AED (works with OxPOS).
 - Starter package app limits: 1 user, 1 month of sales history, no purchases, no user management.
 - All packages include setup of the app and the shop menu, and data migration from Excel where available. A very big menu should be sent to us in Excel.
 

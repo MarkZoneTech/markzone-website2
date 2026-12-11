@@ -3,6 +3,7 @@ import Base from '../layouts/Base.astro';
 import PageHero from './PageHero.astro';
 import PackCards from './PackCards.astro';
 import Cta from './Cta.astro';
+import AddOns from './AddOns.astro';
 import { SITE } from '../data/site';
 import { PACKS, PACK_UI, FREE_APP } from '../data/packages';
 interface Props { lang: 'en' | 'ar' }
@@ -28,5 +29,6 @@ const schema = [
       <PackCards lang={lang} packs={PACKS.filter((p) => p.group === 'starter')} />
     </div>
   </section>
+  <AddOns lang={lang} />
   <Cta lang={lang} title={u.ctaT} text={u.ctaP} />
 </Base>
