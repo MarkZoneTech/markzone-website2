@@ -50,7 +50,7 @@ const schema = [
     </div>
     {c.note && <p class="wrap note">{c.note} <a href={`${pre}/${FREE_APP.slug}`}>{FREE_APP[lang].more}</a></p>}
   </section>
-  <AddOns lang={lang} starter={pack.group === 'starter'} />
+  <AddOns lang={lang} starter={pack.group === 'starter'} pack={pack.slug} />
   <Faq lang={lang} items={c.faq} />
   <Cta lang={lang} title={u.ctaT} text={u.ctaP} />
 </Base>

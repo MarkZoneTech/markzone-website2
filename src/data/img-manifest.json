@@ -429,6 +429,21 @@
    600
   ]
  },
+ "/img/addons/cash-drawer.webp": {
+  "w": 600,
+  "h": 600,
+  "stem": "img-addons-cash-drawer",
+  "variants": [
+   80,
+   120,
+   160,
+   240,
+   320,
+   400,
+   480,
+   600
+  ]
+ },
  "/img/addons/label-printer.webp": {
   "w": 600,
   "h": 600,
