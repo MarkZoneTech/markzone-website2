@@ -1,4 +1,5 @@
 ---
+import { PACK_UI } from '../data/packages';
 import Base from '../layouts/Base.astro';
 import Cta from './Cta.astro';
 import Faq from './Faq.astro';
@@ -161,7 +162,9 @@ const heroPhone = p.mobile[0];
         <p class="pcard__amount">{p.price} <small>{L.aed}</small></p>
         <p class="pcard__note">{p.priceNote} · {p.renewal}</p>
         <a class="btn btn--cta" href={waHref} rel="noopener">{L.get}</a>
-        {p.slug !== 'texpos' && <p class="pcard__hw">{L.hw}</p>}
+        {(p.slug === 'oxpos' || p.slug === 'zainaapp') ? (
+          <p class="pcard__hw"><strong>{PACK_UI[lang].appH}</strong> {PACK_UI[lang].appP} <a href={`${lang === 'ar' ? '/ar' : ''}/packages/business`}>{PACK_UI[lang].see}</a></p>
+        ) : p.slug !== 'texpos' && <p class="pcard__hw">{L.hw}</p>}
       </div>
       <div>
         <span class="eyebrow eyebrow--light">{L.priceE}</span>

@@ -1,0 +1,7 @@
+---
+import PackPage from '../../components/PackPage.astro';
+import { PACKS } from '../../data/packages';
+export const getStaticPaths = () => PACKS.map((pack) => ({ params: { slug: pack.slug }, props: { pack } }));
+const { pack } = Astro.props;
+---
+<PackPage pack={pack} lang="en" />

@@ -1,0 +1,73 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHero from './PageHero.astro';
+import Img from './Img.astro';
+import Faq from './Faq.astro';
+import Cta from './Cta.astro';
+import { SITE } from '../data/site';
+import { PACK_UI, FREE_APP, type Pack } from '../data/packages';
+interface Props { pack: Pack; lang: 'en' | 'ar' }
+const { pack, lang } = Astro.props;
+const c = pack[lang];
+const u = PACK_UI[lang];
+const pre = lang === 'ar' ? '/ar' : '';
+const path = `packages/${pack.slug}`;
+const url = `${SITE.url}${pre}/${path}`;
+const wa = `${SITE.whatsapp}?text=${encodeURIComponent(c.waText)}`;
+const schema = [
+  { '@context': 'https://schema.org', '@type': 'Product', name: c.name, description: c.desc, image: `${SITE.url}${pack.image}`, url, brand: { '@type': 'Brand', name: SITE.name }, offers: { '@type': 'Offer', price: String(pack.priceValue), priceCurrency: 'AED', url, seller: { '@id': `${SITE.url}/#business` } } },
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ name: lang === 'ar' ? 'الرئيسية' : 'Home', item: `${SITE.url}${pre || '/'}` }, { name: u.nav, item: `${SITE.url}${pre}/packages` }, { name: c.name, item: url }].map((x, i) => ({ '@type': 'ListItem', position: i + 1, ...x })) },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: c.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
+];
+---
+<Base title={c.title} description={c.desc} lang={lang} alternate={{ en: `/${path}`, ar: `/ar/${path}` }} ogImage={`/img/og-${pack.slug}.jpg`} schema={schema}>
+  <PageHero lang={lang} eyebrow={c.tag} title={c.name} lead={c.lead} crumb={[{ href: `${pre}/packages`, label: u.nav }, { href: `${pre}/${path}`, label: c.name }]} />
+  <section class="section">
+    <div class="wrap top">
+      <div class="top__img"><Img src={pack.image} alt={c.alt} sizes="(max-width: 900px) 90vw, 640px" loading="eager" /></div>
+      <aside class="buy">
+        <p class="buy__price">{pack.price} <small>{u.aed}</small></p>
+        <p>{c.priceNote}</p>
+        <a class="btn btn--cta" href={wa} rel="noopener">{u.ask}</a>
+        <a class="buy__more" href={`${pre}/packages`}>{u.more}</a>
+        {pack.group === 'business' && <p class="buy__apps"><a href={`${pre}/oxpos`}>OxPOS</a> · <a href={`${pre}/zainaapp`}>ZainaApp</a></p>}
+      </aside>
+    </div>
+  </section>
+  <section class="section section--muted">
+    <div class="wrap cols">
+      <div class="box">
+        <h2>{u.hw}</h2>
+        <dl>{c.hardware.map(([n, s]) => <><dt>{n}</dt><dd>{s}</dd></>)}</dl>
+      </div>
+      <div class="box">
+        <h2>{u.incl}</h2>
+        <ul class="ticks">{c.includes.map((x) => <li>{x}</li>)}</ul>
+      </div>
+      {c.limits && <div class="box box--warn"><h2>{u.limits}</h2><ul>{c.limits.map((x) => <li>{x}</li>)}</ul></div>}
+      {c.excluded && <div class="box"><h2>{u.excl}</h2><ul>{c.excluded.map((x) => <li>{x}</li>)}</ul></div>}
+    </div>
+    {c.note && <p class="wrap note">{c.note} <a href={`${pre}/${FREE_APP.slug}`}>{FREE_APP[lang].more}</a></p>}
+  </section>
+  <Faq lang={lang} items={c.faq} />
+  <Cta lang={lang} title={u.ctaT} text={u.ctaP} />
+</Base>
+<style>
+  .top { display: grid; grid-template-columns: 1.5fr 1fr; gap: 48px; align-items: center; }
+  .top__img :global(img) { width: 100%; }
+  .buy { border: 1px solid var(--border); border-radius: 20px; box-shadow: var(--shadow); padding: 32px; display: flex; flex-direction: column; }
+  .buy__price { font: 800 46px/1 var(--f-head); color: var(--price); margin-bottom: 12px; }
+  .buy__price small { font-size: 20px; }
+  :global([dir="rtl"]) .buy__price { font-family: var(--f-ar-head); }
+  .buy__more { margin-top: 16px; text-align: center; font-weight: 600; }
+  .buy__apps { margin: 14px 0 0; text-align: center; }
+  .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+  .box { background: #fff; border: 1px solid var(--border); border-radius: 20px; padding: 28px; }
+  .box--warn { border: 2px solid var(--orange); }
+  .box h2 { font-size: 22px; color: var(--primary); }
+  .box dt { font-weight: 700; margin-top: 14px; }
+  .box dd { margin: 0; }
+  .box ul { margin: 0; padding-inline-start: 20px; display: grid; gap: 8px; }
+  .note { margin-top: 24px; margin-bottom: 0; font-size: 14px; }
+  @media (max-width: 900px) { .top, .cols { grid-template-columns: 1fr; gap: 24px; } }
+</style>

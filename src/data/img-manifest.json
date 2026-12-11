@@ -341,5 +341,77 @@
    800,
    1000
   ]
+ },
+ "/img/packages/business.webp": {
+  "w": 1200,
+  "h": 820,
+  "stem": "img-packages-business",
+  "variants": [
+   80,
+   120,
+   160,
+   240,
+   320,
+   400,
+   480,
+   640,
+   800,
+   1000,
+   1200
+  ]
+ },
+ "/img/packages/compact.webp": {
+  "w": 1200,
+  "h": 820,
+  "stem": "img-packages-compact",
+  "variants": [
+   80,
+   120,
+   160,
+   240,
+   320,
+   400,
+   480,
+   640,
+   800,
+   1000,
+   1200
+  ]
+ },
+ "/img/packages/counter.webp": {
+  "w": 1200,
+  "h": 820,
+  "stem": "img-packages-counter",
+  "variants": [
+   80,
+   120,
+   160,
+   240,
+   320,
+   400,
+   480,
+   640,
+   800,
+   1000,
+   1200
+  ]
+ },
+ "/img/packages/mobile.webp": {
+  "w": 1200,
+  "h": 820,
+  "stem": "img-packages-mobile",
+  "variants": [
+   80,
+   120,
+   160,
+   240,
+   320,
+   400,
+   480,
+   640,
+   800,
+   1000,
+   1200
+  ]
  }
 }

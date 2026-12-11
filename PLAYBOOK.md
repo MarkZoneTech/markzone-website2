@@ -87,7 +87,7 @@ The single reference for updating markzonetech.com: adding a product or service,
   - The tools or platforms behind the apps (say "proprietary cloud platform, 100% developed in-house").
   - Ownership structure, offline mode, app-store apps, or online card payments for ZainaApp.
   - Invented statistics, clients or testimonials, and fake ratings in structured data.
-- **Hardware** appears only as "Compatible hardware available." Tamara appears only on hardware packages (none are currently shown).
+- **Hardware** appears only as "Compatible hardware available", except in the POS packages (`src/data/packages.ts`, pages under `/packages`, approved 11 Dec 2026), which name the devices and prices. Never mention Tamara. Starter packages: never name the third-party app or call it ours, no card payment claims, no accessory prices. Approved search phrase (11 Dec 2026): "free subscription app" / «تطبيق باشتراك مجاني», always with "third-party" and the app limits nearby; main page `/free-subscription-pos-app` (EN + AR).
 - **Coming Soon** (exact label, «قريباً» in Arabic): MadaPOS (restaurants & cafés) and AqarOS (real estate agencies).
 - **Growth Partner:** the reward amount stays hidden ("we'll share the current partner terms").
 - **Product track-record numbers** stay off the product pages.

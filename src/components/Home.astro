@@ -2,6 +2,8 @@
 import Base from '../layouts/Base.astro';
 import { SITE, APPS } from '../data/site';
 import Img from './Img.astro';
+import PackCards from './PackCards.astro';
+import { PACKS, PACK_UI, FREE_APP } from '../data/packages';
 import { MANAGER_CARD, type HomeCopy } from '../i18n/home';
 interface Props { t: HomeCopy; lang: 'en' | 'ar' }
 const { t, lang } = Astro.props;
@@ -96,6 +98,14 @@ const tick = '<svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" /></svg>
         <p><strong>{t.hwLine}</strong> {t.hwRest}</p>
         <p class="soon"><span class="soon__label">{t.soonLabel}</span>{t.soon.map((s) => <span class="soon__chip">{s}</span>)}</p>
       </div>
+    </div>
+  </section>
+
+  <section class="section" id="packages">
+    <div class="wrap">
+      <div class="section-head"><span class="eyebrow">{PACK_UI[lang].eyebrow}</span><h2>{PACK_UI[lang].homeH2}</h2><p>{PACK_UI[lang].homeP}</p></div>
+      <PackCards lang={lang} packs={PACKS} />
+      <p><a href={`${p}/${FREE_APP.slug}`}>{FREE_APP[lang].more}</a></p>
     </div>
   </section>
 

@@ -1,0 +1,32 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHero from './PageHero.astro';
+import PackCards from './PackCards.astro';
+import Cta from './Cta.astro';
+import { SITE } from '../data/site';
+import { PACKS, PACK_UI, FREE_APP } from '../data/packages';
+interface Props { lang: 'en' | 'ar' }
+const { lang } = Astro.props;
+const u = PACK_UI[lang];
+const pre = lang === 'ar' ? '/ar' : '';
+const schema = [
+  { '@context': 'https://schema.org', '@type': 'ItemList', itemListElement: PACKS.map((p, i) => ({ '@type': 'ListItem', position: i + 1, name: p[lang].name, url: `${SITE.url}${pre}/packages/${p.slug}` })) },
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: lang === 'ar' ? 'الرئيسية' : 'Home', item: `${SITE.url}${pre || '/'}` }, { '@type': 'ListItem', position: 2, name: u.nav, item: `${SITE.url}${pre}/packages` }] },
+];
+---
+<Base title={u.title} description={u.desc} lang={lang} alternate={{ en: '/packages', ar: '/ar/packages' }} ogImage="/img/og-packages.jpg" schema={schema}>
+  <PageHero lang={lang} eyebrow={u.eyebrow} title={u.h1} lead={u.lead} crumb={[{ href: `${pre}/packages`, label: u.nav }]} />
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head"><h2>{u.bizH}</h2><p>{u.bizP}</p></div>
+      <PackCards lang={lang} packs={PACKS.filter((p) => p.group === 'business')} />
+    </div>
+  </section>
+  <section class="section section--muted">
+    <div class="wrap">
+      <div class="section-head"><h2>{u.startH}</h2><p>{u.startP}</p><p><a href={`${pre}/${FREE_APP.slug}`}>{FREE_APP[lang].more}</a></p></div>
+      <PackCards lang={lang} packs={PACKS.filter((p) => p.group === 'starter')} />
+    </div>
+  </section>
+  <Cta lang={lang} title={u.ctaT} text={u.ctaP} />
+</Base>

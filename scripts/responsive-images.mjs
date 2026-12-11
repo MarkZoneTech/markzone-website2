@@ -11,7 +11,7 @@ import { fileURLToPath } from 'node:url';
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const PUB = join(ROOT, 'public');
 const OUT = join(PUB, 'img', 'r');
-const DIRS = ['img', 'img/screens'];
+const DIRS = ['img', 'img/screens', 'img/packages'];
 const LADDER = [80, 120, 160, 240, 320, 400, 480, 640, 800, 1000, 1200];
 
 mkdirSync(OUT, { recursive: true });

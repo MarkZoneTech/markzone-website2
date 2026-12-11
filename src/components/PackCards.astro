@@ -1,0 +1,38 @@
+---
+import Img from './Img.astro';
+import { PACK_UI, type Pack } from '../data/packages';
+interface Props { packs: Pack[]; lang: 'en' | 'ar' }
+const { packs, lang } = Astro.props;
+const u = PACK_UI[lang];
+const pre = lang === 'ar' ? '/ar' : '';
+---
+<div class={`pk pk--${packs.length}`}>
+  {packs.map((p) => { const c = p[lang]; return (
+    <article class="pk__card">
+      <div class="pk__img"><Img src={p.image} alt={c.alt} sizes="(max-width: 600px) 90vw, 380px" /></div>
+      <p class="pk__tag">{c.tag}</p>
+      <h3>{c.name}</h3>
+      <p class="pk__text">{c.card}</p>
+      <p class="pk__price">{p.price} <small>{u.aed}</small></p>
+      <p class="pk__note">{c.priceNote}</p>
+      <a class="btn btn--outline" href={`${pre}/packages/${p.slug}`} aria-label={`${u.see}: ${c.name}`}>{u.see}</a>
+    </article>
+  ); })}
+</div>
+<style>
+  .pk { display: grid; gap: 24px; grid-template-columns: repeat(3, 1fr); }
+  .pk--4 { grid-template-columns: repeat(4, 1fr); }
+  .pk--1 { grid-template-columns: minmax(0, 460px); }
+  .pk__card { display: flex; flex-direction: column; background: #fff; border: 1px solid var(--border); border-top: 5px solid var(--teal); border-radius: 20px; padding: 24px; box-shadow: var(--shadow); }
+  .pk__img { aspect-ratio: 1200 / 820; margin-bottom: 18px; }
+  .pk__img :global(img) { width: 100%; height: 100%; object-fit: contain; }
+  .pk__tag { font: 600 13px/1.3 var(--f-head); color: var(--teal-text); margin-bottom: 6px; }
+  .pk h3 { font-size: 21px; color: var(--primary); }
+  .pk__text { flex: 1; font-size: 15px; }
+  .pk__price { font: 800 32px/1 var(--f-head); color: var(--price); margin: 0 0 6px; }
+  .pk__price small { font-size: 16px; }
+  .pk__note { font-size: 13px; line-height: 1.5; min-height: 3em; }
+  :global([dir="rtl"]) .pk__tag, :global([dir="rtl"]) .pk__price { font-family: var(--f-ar-head); }
+  @media (max-width: 1100px) { .pk, .pk--4 { grid-template-columns: 1fr 1fr; } .pk--1 { grid-template-columns: minmax(0, 460px); } }
+  @media (max-width: 640px) { .pk, .pk--4, .pk--1 { grid-template-columns: 1fr; } }
+</style>

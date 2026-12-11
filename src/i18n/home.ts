@@ -81,6 +81,7 @@ export const EN: HomeCopy = {
   faq: [
     ['How much does OxPOS cost?', 'OxPOS is 1,500 AED including the first year of maintenance, then 500 AED per year. ZainaApp is priced the same. TexPOS is 1,000 AED for the first year, then 500 AED per year.'],
     ['How long does setup take?', 'Most businesses are up and running the same day. Setup usually takes between 45 minutes and 2 hours.'],
+    ['Do you have a free subscription POS app?', 'Yes, for new small shops: a free subscription POS app (third-party) inside our Starter Packages, from 2,500 AED one-time with the hardware. It is limited to 1 user and 1 month of sales history, with no purchases or user management.'],
     ['Do I need to buy new hardware?', 'Not necessarily. All our apps work on any device. Compatible hardware is available if you need it.'],
     ['Which emirates do you serve?', 'We are based in Dubai and serve businesses in all 7 emirates, including Al Ain.'],
     ['What support do I get?', 'Full WhatsApp support daily from 10 AM to 10 PM (Sunday off), plus on-site visits when needed.'],
@@ -152,6 +153,7 @@ export const AR: HomeCopy = {
   faq: [
     ['بكم OxPOS؟', 'OxPOS بـ 1,500 درهم وتشمل صيانة السنة الأولى، وبعدها 500 درهم بالسنة. ZainaApp بنفس السعر. TexPOS بـ 1,000 درهم للسنة الأولى، وبعدها 500 درهم بالسنة.'],
     ['التركيب ياخذ كم وقت؟', 'أغلب الشركات تشتغل من نفس اليوم. التجهيز عادةً ياخذ من 45 دقيقة لين ساعتين.'],
+    ['عندكم تطبيق كاشير باشتراك مجاني؟', 'هيه، للمحلات الصغيرة اليديدة: تطبيق كاشير باشتراك مجاني (من طرف ثالث) ضمن باقات البداية، من 2,500 درهم مرة وحدة مع الأجهزة. وله حدود: مستخدم واحد وسجل مبيعات شهر واحد، بدون مشتريات أو إدارة مستخدمين.'],
     ['لازم أشتري أجهزة جديدة؟', 'مب شرط. كل تطبيقاتنا تشتغل على أي جهاز. وإذا تحتاج أجهزة، الأجهزة المتوافقة متوفرة.'],
     ['أي إمارات تخدمون؟', 'مقرنا في دبي ونخدم الشركات في كل الإمارات السبع، ومنها العين.'],
     ['شو الدعم اللي بحصّله؟', 'دعم كامل على الواتساب يومياً من 10 الصبح لين 10 الليل (الأحد إجازة)، وزيارات للموقع إذا احتاج الأمر.'],
