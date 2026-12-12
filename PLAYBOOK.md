@@ -190,6 +190,21 @@ Are we named when a buyer asks an AI assistant? Ask the same questions each mont
 - **Keep the results out of this repository** (it is public). Store them in the claude.ai Project.
 - Keep the questions unchanged so months can be compared. Answers vary between runs, so read the trend, not one result.
 
+## 8e. Motion graphics and video styles (approved 12 Dec 2026)
+
+Two open-source Claude skills are approved. They are added inside Claude from their `.skill` files; their code is not stored in this repository.
+
+| Skill | Use it for | Source |
+|---|---|---|
+| `animation-styles` | Choosing a look: 39 code-drawn styles, picked by number | https://github.com/deenukhan/animation-styles |
+| `motion-design` (LottieFiles) | How things move: timing, easing, choreography | https://github.com/LottieFiles/motion-design-skill |
+
+- **This playbook wins** over a skill's defaults: colours, fonts and logos from section 3, content rules from section 4.
+- **Arabic:** on-screen text in Emirati dialect, right-to-left, animated by word or line and never letter by letter.
+- **Limits of `animation-styles`:** its ready-made story is a 5-second, silent, 4:5 clip. Anything longer or in another format has to be built and checked frame by frame. Arabic is untested.
+- **Licence:** the style library runs on Remotion (free for individuals and companies of up to 3 employees; check the current terms before relying on this).
+- **Release:** every video is a draft until Fadi approves it.
+
 ## 9. Before every release
 
 - `npm run build` passes.
