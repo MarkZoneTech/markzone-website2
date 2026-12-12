@@ -164,6 +164,32 @@ Create `src/pages/<service>.astro` and `src/pages/ar/<service>.astro` from the W
 - **A video on a normal blog post** (not a tutorial): add only `id`, `duration`, `uploaded`, `chapters` and `vertical: true` for 9:16 videos; leave `series`, `lesson` and `group` out. The post gets the same lite player, chapter list and VideoObject schema, and no lesson navigation. Vertical videos show the wide cover first and open in a 9:16 player on click.
 - **Video sitemap:** `/video-sitemap.xml` is generated from every post with a video and is listed in `robots.txt`. Submit it once in Google Search Console.
 
+## 8c. Before writing a post: topic check
+
+- **Read what exists:** run `python3 scripts/topics.py` (add words to filter, e.g. `python3 scripts/topics.py salon stock`). The list is built from the posts themselves, so there is no log to update.
+- **No repeats:** the same question under a new title is a repeat. Improve the old post instead and set `updated`.
+- **Plan in one line before writing:** the question the post answers, where the topic came from (customer question, Search Console query, product feature, news), and its shape (how-to, problem and fix, what-is, comparison).
+- **Vary the shape** from the last few posts.
+- **Answer first:** the opening and each `##` section start with the direct answer. Use headings that sound like the reader's question where it reads naturally.
+- **Quality gate:** every claim is from the Master File or a named official source; the post says something specific to MarkZone's customers that a generic page would not; no filler openings.
+
+## 8d. Monthly AI-search check
+
+Are we named when a buyer asks an AI assistant? Ask the same questions each month in ChatGPT, Claude, Gemini and Perplexity, each in a new chat, signed out or with memory off.
+
+| # | English | Arabic (Emirati) |
+|---|---|---|
+| 1 | I need a POS system for my shop in Dubai. What do you recommend? | أبا نظام كاشير لمحلي في دبي، شو تنصحني؟ |
+| 2 | What is the best software for a tailoring shop in the UAE? | شو أحسن برنامج لمحل خياطة في الإمارات؟ |
+| 3 | I need software for a ladies' salon in Sharjah. What are my options? | أبا برنامج حق صالون حريمي في الشارقة، شو في؟ |
+| 4 | Who builds websites for small businesses in Ras Al Khaimah? | منو يسوي مواقع للشركات الصغيرة في رأس الخيمة؟ |
+| 5 | Which accounting software in the UAE supports e-invoicing? | أي برنامج محاسبة في الإمارات يدعم الفاتورة الإلكترونية؟ |
+
+- **Record for each answer:** date, assistant, question, named or not, position, what was said about MarkZone, sources cited.
+- **Act on it:** where we are missing, look at the cited sources, then write or improve one page that answers that question directly.
+- **Keep the results out of this repository** (it is public). Store them in the claude.ai Project.
+- Keep the questions unchanged so months can be compared. Answers vary between runs, so read the trend, not one result.
+
 ## 9. Before every release
 
 - `npm run build` passes.
