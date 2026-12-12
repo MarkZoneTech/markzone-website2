@@ -145,7 +145,7 @@ const heroPhone = p.mobile[0];
         <div class="tut">
           {tuts.slice(0, 3).map((t) => (
             <a class="tut__c" href={`${pre}/blog/${t.id}`}>
-              <span class="tut__img"><img src={coverFor(t, lang)} alt="" width="1200" height="630" loading="lazy" /><span class="tut__d">▶ {mmss(t.data.video!.duration)}</span></span>
+              <span class="tut__img"><img src={coverFor(t, lang)} alt={t.data.coverAlt ?? t.data.title} width="1200" height="630" loading="lazy" /><span class="tut__d">▶ {mmss(t.data.video!.duration)}</span></span>
               <span class="tut__t">{t.data.title}</span>
             </a>
           ))}
@@ -158,7 +158,7 @@ const heroPhone = p.mobile[0];
   <section class="section pricing">
     <div class="wrap pricing__grid">
       <div class="pcard" style={`--accent:${p.accent}`}>
-        <Img src={p.logo} alt="" sizes={p.slug === 'texpos' ? '240px' : '70px'} />
+        <Img src={p.logo} alt={p.name} sizes={p.slug === 'texpos' ? '240px' : '70px'} />
         <p class="pcard__amount">{p.price} <small>{L.aed}</small></p>
         <p class="pcard__note">{p.priceNote} · {p.renewal}</p>
         <a class="btn btn--cta" href={waHref} rel="noopener">{L.get}</a>

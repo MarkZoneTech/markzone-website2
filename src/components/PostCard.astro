@@ -8,7 +8,7 @@ const mins = readingTime(post.body);
 ---
 <article class="pc">
   <a href={`${base}/${post.id}`} class="pc__img" tabindex="-1" aria-hidden="true">
-    <img src={coverFor(post, lang)} alt="" width="1200" height="630" loading="lazy" />
+    <img src={coverFor(post, lang)} alt={d.coverAlt ?? d.title} width="1200" height="630" loading="lazy" />
   </a>
   <div class="pc__body">
     <p class="pc__meta"><a href={d.category === 'tutorials' ? `${base}/tutorials` : `${base}/category/${d.category}`}>{CAT_LABELS[lang][d.category]}</a> · {d.video ? (lang === 'ar' ? `فيديو ${Math.round(d.video.duration / 60)} دقائق` : `${Math.round(d.video.duration / 60)} min video`) : lang === 'ar' ? `${mins} دقائق قراءة` : `${mins} min read`}</p>

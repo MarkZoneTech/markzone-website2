@@ -58,7 +58,7 @@ const schema = [
 <Base lang={lang} title={L.title} description={L.desc} alternate={{ en: '/blog/tutorials', ar: '/ar/blog/tutorials' }} schema={schema}>
   <PageHero lang={lang} eyebrow={L.eyebrow} title={L.h1} lead={L.lead} crumb={[{ href: base, label: L.blog }, { href: `${base}/tutorials`, label: L.eyebrow }]}>
     <nav class="jump" aria-label={L.jump}>
-      {series.map(({ k, s, posts }) => <a href={`#${k}`} style={`--c:${s.accent}`}><img src={s.logo} alt="" width="28" height="28" />{s.name}<small>{L.lessons(posts.length)}</small></a>)}
+      {series.map(({ k, s, posts }) => <a href={`#${k}`} style={`--c:${s.accent}`}><img src={s.logo} alt={s.name} width="28" height="28" />{s.name}<small>{L.lessons(posts.length)}</small></a>)}
     </nav>
   </PageHero>
 
@@ -85,7 +85,7 @@ const schema = [
                 {posts.filter((p) => p.data.video!.group === g).map((p) => (
                   <li class="card">
                     <a href={`${base}/${p.id}`} class="card__img" tabindex="-1" aria-hidden="true">
-                      <img src={coverFor(p, lang)} alt="" width="1200" height="630" loading="lazy" />
+                      <img src={coverFor(p, lang)} alt={p.data.coverAlt ?? p.data.title} width="1200" height="630" loading="lazy" />
                       <span class="card__dur">{mmss(p.data.video!.duration)}</span>
                     </a>
                     <div class="card__b">
