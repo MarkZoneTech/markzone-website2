@@ -194,12 +194,13 @@ Are we named when a buyer asks an AI assistant? Ask the same questions each mont
 
 ## 8e. Motion graphics and video styles (approved 12 Dec 2026)
 
-Two open-source Claude skills are approved. They are added inside Claude from their `.skill` files; their code is not stored in this repository.
+Three open-source Claude skills are approved. They are added inside Claude from their `.skill` files; their code is not stored in this repository.
 
 | Skill | Use it for | Source |
 |---|---|---|
 | `animation-styles` | Choosing a look: 39 code-drawn styles, picked by number | https://github.com/deenukhan/animation-styles |
 | `motion-design` (LottieFiles) | How things move: timing, easing, choreography | https://github.com/LottieFiles/motion-design-skill |
+| `arabic-motion-graphics` | Arabic right-to-left reels, explainers and logo reveals | https://github.com/sudadom/arabic-motion-graphics-skill |
 
 **This playbook wins wherever a skill says otherwise.** Sections 3 and 4 apply to every video in full.
 
@@ -211,6 +212,10 @@ Two open-source Claude skills are approved. They are added inside Claude from th
 | Styles 51, 52, 64, 70, 71, 84 and 85 show sample words or figures | Replace all of them. Show only Master File facts, and no made-up numbers, gauges or percentages |
 | Its artwork is drawn from code | For product videos the main visual is still a real app screenshot, with names and numbers blurred |
 | `motion-design` suggests connecting LottieFiles Creator MCP for file exports | Do not connect a new tool without Fadi's approval |
+| `arabic-motion-graphics` allows MSA or any dialect, and its sample lines are not Emirati | Emirati dialect only; write new lines and reuse none of the samples, including their claims (such as paying online) |
+| Its templates use Cairo / Lalezar and sample colour palettes | Almarai for Arabic, Montserrat for English, and the colours in section 3 |
+| It offers Arabic-Indic digits | Western digits; app names in Latin letters; phone numbers, prices and the licence line left-to-right |
+| Its logo reveal can morph the logo | Fade or scale the official logo evenly; never morph, stretch or redraw it |
 
 - **Limits of `animation-styles`:** its ready-made story is a 5-second, silent, 4:5 clip. Anything longer or in another format has to be built and checked frame by frame. Arabic is untested.
 - **Licence:** the style library runs on Remotion (free for individuals and companies of up to 3 employees; check the current terms before relying on this).
