@@ -164,6 +164,8 @@ Create `src/pages/<service>.astro` and `src/pages/ar/<service>.astro` from the W
 - **A video on a normal blog post** (not a tutorial): add only `id`, `duration`, `uploaded`, `chapters` and `vertical: true` for 9:16 videos; leave `series`, `lesson` and `group` out. The post gets the same lite player, chapter list and VideoObject schema, and no lesson navigation. Vertical videos show the wide cover first and open in a 9:16 player on click.
 - **Video sitemap:** `/video-sitemap.xml` is generated from every post with a video and is listed in `robots.txt`. Submit it once in Google Search Console.
 
+- **Motion graphics:** videos made with the approved styles follow section 8e.
+
 ## 8c. Before writing a post: topic check
 
 - **Read what exists:** run `python3 scripts/topics.py` (add words to filter, e.g. `python3 scripts/topics.py salon stock`). The list is built from the posts themselves, so there is no log to update.
@@ -190,12 +192,38 @@ Are we named when a buyer asks an AI assistant? Ask the same questions each mont
 - **Keep the results out of this repository** (it is public). Store them in the claude.ai Project.
 - Keep the questions unchanged so months can be compared. Answers vary between runs, so read the trend, not one result.
 
+## 8e. Motion graphics and video styles (approved 12 Dec 2026)
+
+Two open-source Claude skills are approved. They are added inside Claude from their `.skill` files; their code is not stored in this repository.
+
+| Skill | Use it for | Source |
+|---|---|---|
+| `animation-styles` | Choosing a look: 39 code-drawn styles, picked by number | https://github.com/deenukhan/animation-styles |
+| `motion-design` (LottieFiles) | How things move: timing, easing, choreography | https://github.com/LottieFiles/motion-design-skill |
+
+**This playbook wins wherever a skill says otherwise.** Sections 3 and 4 apply to every video in full.
+
+| The skill says or does | Do this instead |
+|---|---|
+| `animation-styles` writes on-screen words in English | Arabic videos use Emirati dialect, right-to-left, animated by word or line and never letter by letter |
+| It bans real brands and logos | MarkZone and product logos are used, from the official files only, never redrawn or restyled into the artwork |
+| Each style brings its own colours and Google fonts | Titles, captions and calls to action use Montserrat / Almarai and the colours in section 3; product sub-brands keep their own. Orange stays one accent moment |
+| Styles 51, 52, 64, 70, 71, 84 and 85 show sample words or figures | Replace all of them. Show only Master File facts, and no made-up numbers, gauges or percentages |
+| Its artwork is drawn from code | For product videos the main visual is still a real app screenshot, with names and numbers blurred |
+| `motion-design` suggests connecting LottieFiles Creator MCP for file exports | Do not connect a new tool without Fadi's approval |
+
+- **Limits of `animation-styles`:** its ready-made story is a 5-second, silent, 4:5 clip. Anything longer or in another format has to be built and checked frame by frame. Arabic is untested.
+- **Licence:** the style library runs on Remotion (free for individuals and companies of up to 3 employees; check the current terms before relying on this).
+- **Publishing:** videos that go on the website follow section 8b.
+- **Release:** every video is a draft until Fadi approves it.
+
 ## 9. Before every release
 
 - `npm run build` passes.
 - There are no broken internal links.
 - The metadata audit is clean: titles ≤65, descriptions 70–160, one H1, and valid structured data.
 - The Arabic versions are updated along with the English ones.
+- Videos pass section 8e.
 - Fadi has approved the change (every deliverable is a draft until then).
 
 ## IndexNow (added 11 Dec 2026)
