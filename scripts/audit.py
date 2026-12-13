@@ -4,11 +4,11 @@ import re, glob, os, html, json, sys
 D = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'dist')
 pages = {'/'}
 for f in glob.glob(f'{D}/**/*.html', recursive=True):
-    pages.add('/' + os.path.relpath(f, D).replace('index.html', '').rstrip('/') or '/')
+    pages.add('/' + os.path.relpath(f, D).replace(os.sep, '/').replace('index.html', '').rstrip('/') or '/')
 redir = [l.split()[0] for l in open(f'{D}/_redirects') if l.startswith('/')]
 issues = []
 for f in sorted(glob.glob(f'{D}/**/*.html', recursive=True)):
-    p = '/' + os.path.relpath(f, D).replace('index.html', '').rstrip('/')
+    p = '/' + os.path.relpath(f, D).replace(os.sep, '/').replace('index.html', '').rstrip('/')
     if p.startswith('/admin'): continue
     h = open(f, encoding='utf-8').read()
     t = html.unescape((re.search(r'<title>(.*?)</title>', h, re.S) or [None, ''])[1])
