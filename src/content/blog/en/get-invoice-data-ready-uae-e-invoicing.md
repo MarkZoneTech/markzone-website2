@@ -2,9 +2,15 @@
 title: "Get Your Invoice Data Ready for UAE E-Invoicing"
 description: "A practical clean-up list for UAE e-invoicing: tax IDs, customer details, due dates, branches, credit notes and more, based on the Ministry's guidelines."
 date: 2026-12-09
+updated: 2026-12-13
 category: e-invoicing-in-emirates
 product: markzone-manager
 coverAlt: "Customer and item records being tidied before e-invoicing starts"
+video:
+  id: lIsq4uludZo
+  duration: 141
+  uploaded: "2026-12-12T13:00:00+04:00"
+  vertical: true
 faq:
   - q: "What is the difference between a TIN and a TRN?"
     a: "The TRN is your 15-digit VAT registration number. The TIN is its first 10 digits, and it is the ID used for e-invoicing."
