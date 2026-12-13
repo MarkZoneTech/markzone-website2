@@ -2,9 +2,15 @@
 title: "E-Invoicing Fines, Records and Corrections in the UAE"
 description: "What the UAE e-invoicing penalties are after Cabinet Decision 173 of 2026, how long to keep records, and how to correct a mistake. Plain English."
 date: 2026-12-09
+updated: 2026-12-13
 category: e-invoicing-in-emirates
 product: markzone-manager
 coverAlt: "Calm desk with a filed invoice, a credit note and a calculator"
+video:
+  id: SbbDoSA-nfk
+  duration: 110
+  uploaded: "2026-12-13T13:00:00+04:00"
+  vertical: true
 faq:
   - q: "Do fines apply if I join voluntarily?"
     a: "No. Penalties apply only from your own mandatory date. Voluntary participants are not fined."
