@@ -16,7 +16,7 @@ const path = `packages/${pack.slug}`;
 const url = `${SITE.url}${pre}/${path}`;
 const wa = `${SITE.whatsapp}?text=${encodeURIComponent(c.waText)}`;
 const schema = [
-  { '@context': 'https://schema.org', '@type': 'Product', name: c.name, description: c.desc, image: `${SITE.url}${pack.image}`, url, brand: { '@type': 'Brand', name: SITE.name }, offers: { '@type': 'Offer', price: String(pack.priceValue), priceCurrency: 'AED', availability: 'https://schema.org/InStock', url, seller: { '@id': `${SITE.url}/#business` } } },
+  { '@context': 'https://schema.org', '@type': 'Product', name: c.name, description: c.desc, image: `${SITE.url}${pack.image}`, url, brand: { '@type': 'Brand', name: SITE.name }, offers: { '@type': 'Offer', price: String(pack.priceValue), priceCurrency: 'AED', availability: 'https://schema.org/InStock', hasMerchantReturnPolicy: { '@type': 'MerchantReturnPolicy', applicableCountry: 'AE', returnPolicyCategory: 'https://schema.org/MerchantReturnNotPermitted' }, url, seller: { '@id': `${SITE.url}/#business` } } },
   { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ name: lang === 'ar' ? 'الرئيسية' : 'Home', item: `${SITE.url}${pre || '/'}` }, { name: u.nav, item: `${SITE.url}${pre}/packages` }, { name: c.name, item: url }].map((x, i) => ({ '@type': 'ListItem', position: i + 1, ...x })) },
   { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: c.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
 ];
