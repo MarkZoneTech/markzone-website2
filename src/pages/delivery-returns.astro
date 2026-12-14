@@ -1,0 +1,15 @@
+---
+import Legal from '../components/Legal.astro';
+import { SITE } from '../data/site';
+---
+<Legal title="Delivery, Returns and Refunds | MarkZone" h1="Delivery, Returns and Refunds" description="Delivery, returns and refunds for MarkZone POS packages: free delivery across the UAE within 1 to 2 working days, and no returns or refunds." path="/delivery-returns" updated="December 2026">
+  <p>This policy applies to the POS packages on our <a href="/packages">Packages</a> page.</p>
+  <h2>1. Delivery</h2>
+  <p>Delivery is free and included in every package. We deliver across all 7 emirates of the UAE, within 1 to 2 working days.</p>
+  <h2>2. Returns and refunds</h2>
+  <p>We do not accept returns or give refunds on POS packages. Once a device has been activated, it cannot be refunded.</p>
+  <h2>3. Hardware warranty</h2>
+  <p>Package hardware comes with a one-year dealer warranty.</p>
+  <h2>4. Contact</h2>
+  <p>Questions: <a href={SITE.whatsapp} rel="noopener">WhatsApp</a> or <a href={`mailto:${SITE.email}`}>{SITE.email}</a>.</p>
+</Legal>
