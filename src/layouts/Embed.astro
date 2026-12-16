@@ -1,0 +1,38 @@
+---
+/**
+ * Bare page for the MarkZone Manager in-app help panel: no site header, footer or WhatsApp button.
+ * Never indexed; the canonical points to the normal page. Only the app may frame it (public/_headers).
+ */
+import '@fontsource/montserrat/latin-400.css';
+import '@fontsource/montserrat/latin-600.css';
+import '@fontsource/montserrat/latin-700.css';
+import '@fontsource/almarai/arabic-400.css';
+import '@fontsource/almarai/arabic-700.css';
+import '@fontsource/almarai/arabic-800.css';
+import '@fontsource/almarai/latin-400.css';
+import '@fontsource/almarai/latin-700.css';
+import '@fontsource/almarai/latin-800.css';
+import '../styles/global.css';
+import { SITE } from '../data/site';
+
+interface Props { title: string; description: string; lang: 'en' | 'ar'; canonical: string }
+const { title, description, lang, canonical } = Astro.props;
+---
+<!doctype html>
+<html lang={lang === 'ar' ? 'ar-AE' : 'en-AE'} dir={lang === 'ar' ? 'rtl' : 'ltr'} class="embed">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{title}</title>
+  <meta name="description" content={description} />
+  <meta name="robots" content="noindex, follow" />
+  <link rel="canonical" href={new URL(canonical, SITE.url).href} />
+  <link rel="icon" href="/favicon.png" type="image/png" />
+</head>
+<body>
+  <main id="main"><slot /></main>
+</body>
+</html>
+<style>
+  :global(html.embed) { scroll-padding-top: 16px; }
+</style>

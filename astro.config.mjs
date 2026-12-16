@@ -8,7 +8,7 @@ export default defineConfig({
   trailingSlash: 'never',
   build: { format: 'directory', inlineStylesheets: 'always' },
   integrations: [sitemap({
-    filter: (page) => !/\/(r|growth-partner\/admin)(\/|$)/.test(new URL(page).pathname),
+    filter: (page) => !/\/(r|growth-partner\/admin|manager-guide\/embed)(\/|$)/.test(new URL(page).pathname),
     i18n: { defaultLocale: 'en', locales: { en: 'en-AE', ar: 'ar-AE' } },
   }), react()],
 });

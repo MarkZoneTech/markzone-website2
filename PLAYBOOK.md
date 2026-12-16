@@ -152,6 +152,16 @@ Create `src/pages/<service>.astro` and `src/pages/ar/<service>.astro` from the W
 - **Automatic for every post:** RSS (`/rss.xml`), category pages, related posts, and BlogPosting/FAQ schema.
 - **Retired old posts** redirect in `public/_redirects`. Never reuse a retired slug.
 
+## 8a. MarkZone Manager user manual
+
+- **Where:** `/manager-guide` and `/ar/manager-guide` (`src/components/GuidePage.astro`). Topics are `src/content/manager-guide/en/<topic>.md` and `ar/<topic>.md`, **same file name in both languages**. Section names and page text: `src/data/manager-guide.ts`.
+- **The app depends on the file names:** the ⓘ button in each app page opens `/manager-guide/embed/<topic>` (or `/ar/...`) in a side panel. Never rename or delete a topic without a 301 in `public/_redirects` and an update to the app's topic map.
+- **Embed pages** (`/manager-guide/embed/...`) have no header, footer or WhatsApp button, are `noindex`, left out of the sitemap, and may only be framed by the app (`frame-ancestors` in `public/_headers`). If the app gets a new address, add it there.
+- **Front matter:** `title`, `description` (70–160 characters), `section` (start, sales, purchases, banking, inventory, contracts, vat, payroll, accounting, reports, settings), `order`, `updated`, optional `draft`.
+- **Writing standard:** what the section is for, before you start, numbered steps, fields table, tips. Use the app's exact button and field names in bold, as they appear in each language. Links to other topics use the normal path (`/manager-guide/<topic>`); inside the app panel they are kept in the panel automatically. Arabic in Emirati dialect, app names in Latin letters.
+- **Never:** links to GitHub or the repository, text or pictures from other accounting products' manuals, real customer data in screenshots.
+- Plan and phases: `docs/manual-plan.md` in the app repository.
+
 ## 8b. Video tutorials
 
 - **Where:** hub at `/blog/tutorials` and `/ar/blog/tutorials` (`src/components/TutorialsHub.astro`); series, learning paths and playlist links in `src/data/tutorials.ts`.
