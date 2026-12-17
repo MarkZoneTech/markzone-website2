@@ -1,0 +1,51 @@
+---
+title: Reports
+description: Run financial reports in MarkZone Manager, from the balance sheet, profit and loss and cash flow to the general ledger, aged balances and VAT reports.
+section: reports
+order: 1
+updated: 2026-12-17
+---
+
+The Reports page holds your financial reports. Each report is a tab. Every report can be printed, and most can be copied to Excel.
+
+In the side menu, open **Reports**, then choose the tab.
+
+## The reports
+
+| Report | What it shows |
+|---|---|
+| **Balance sheet** | What you own and owe on a date, with **Total assets** and **Total liabilities & equity** |
+| **Profit & loss** | Income and expenses for a period, and the **Net profit** or **Net loss** |
+| **Cash flow statement** | Money in and out of bank and cash accounts, by the cash flow group on each account |
+| **Changes in equity** | How each equity account moved in the period |
+| **Cash summary** | **Money in** and **Money out** for each account, and the cash at the start and end |
+| **Unrealised exchange differences** | What open balances in other currencies would gain or lose at the latest rate |
+| **Budget vs actual** | Your budget against what actually happened. See [Budgets](/manager-guide/budgets) |
+| **Trial balance** | Every account's debit and credit balance |
+| **General ledger** | Every transaction on one account, with the running balance |
+| **Aged receivables** | What customers owe, by how late it is |
+| **Aged payables** | What you owe suppliers, by how late it is |
+| **Statement** | One customer's or supplier's documents and payments |
+| **Tax summary** | VAT by tax code |
+| **VAT detail** | The documents behind each VAT return box |
+
+## Use a report
+
+1. Choose the dates in **From** and **To**, or the **As at** date.
+2. To compare, choose **Compare with** (balance sheet) or **Compare from** and **Compare to** (profit and loss).
+3. Tap an account to open its general ledger.
+4. Tap **Print** to print, or **Copy to Excel** and paste it into a sheet.
+
+## Useful options
+
+- **Profit & loss** has a **Cash basis** switch, which counts income and expenses when they are paid.
+- **Aged receivables** and **Aged payables** let you set the **Periods (days)**, such as 30, 60 and 90.
+- **Statement** can **Include cash sales / purchases**.
+- **VAT detail** can show one box or **All boxes**.
+
+## Tips
+
+- If the app says some entries are in Suspense, open the Suspense account in the **General ledger** and fix them.
+- Exchange differences on paid invoices are posted by themselves. The exchange report shows only open balances.
+- Contracts and payroll have their own reports. See [Contract reports](/manager-guide/contract-reports) and [Payroll reports](/manager-guide/payroll-reports).
+- See [VAT returns](/manager-guide/vat-returns).

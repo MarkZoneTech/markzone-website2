@@ -193,7 +193,7 @@ const layoutProps = embed ? { title, description, lang, canonical: fullPath } : 
   .prose :global(table) { display: block; overflow-x: auto; border-collapse: collapse; margin: 0 0 1.6em; font-size: 15px; line-height: 1.5; }
   .prose :global(th), .prose :global(td) { padding: 10px 14px; border-bottom: 1px solid var(--border); text-align: start; vertical-align: top; }
   .prose :global(th) { background: var(--surface-muted); color: var(--primary); white-space: nowrap; }
-  .prose :global(code) { background: var(--surface-muted); border-radius: 6px; padding: 1px 6px; font-size: .92em; }
+  .prose :global(code) { background: var(--surface-muted); border-radius: 6px; padding: 1px 6px; font-size: .92em; direction: ltr; unicode-bidi: isolate; white-space: nowrap; }
   .doc__upd { font-size: 14px; color: var(--ink-muted); margin-top: 32px; }
 
   .pn { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 24px; }

@@ -15,3 +15,6 @@
   Content-Security-Policy: frame-ancestors 'self' https://markzone-manager.markzone-computers.workers.dev https://*.markzone-computers.workers.dev https://*.markzonetech.com http://tauri.localhost https://tauri.localhost tauri://localhost http://localhost:5173
 /ar/manager-guide/embed
   Content-Security-Policy: frame-ancestors 'self' https://markzone-manager.markzone-computers.workers.dev https://*.markzone-computers.workers.dev https://*.markzonetech.com http://tauri.localhost https://tauri.localhost tauri://localhost http://localhost:5173
+/manager-guide/topics.json
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=300
