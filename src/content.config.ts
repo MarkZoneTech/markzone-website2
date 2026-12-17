@@ -35,7 +35,20 @@ const post = z.object({
   }).optional(),
 });
 
+/** MarkZone Manager user manual: one topic per file, same file name in en/ and ar/. Sections are in src/data/manager-guide.ts. */
+export const GUIDE_SECTIONS = ['start', 'sales', 'purchases', 'banking', 'inventory', 'contracts', 'vat', 'payroll', 'accounting', 'reports', 'settings'] as const;
+const guideTopic = z.object({
+  title: z.string(),
+  description: z.string().min(70).max(160),
+  section: z.enum(GUIDE_SECTIONS),
+  order: z.number().int(),
+  updated: z.coerce.date(),
+  draft: z.boolean().default(false),
+});
+
 export const collections = {
   blog: defineCollection({ loader: glob({ pattern: '*.md', base: './src/content/blog/en' }), schema: post }),
   blogAr: defineCollection({ loader: glob({ pattern: '*.md', base: './src/content/blog/ar' }), schema: post }),
+  guide: defineCollection({ loader: glob({ pattern: '*.md', base: './src/content/manager-guide/en' }), schema: guideTopic }),
+  guideAr: defineCollection({ loader: glob({ pattern: '*.md', base: './src/content/manager-guide/ar' }), schema: guideTopic }),
 };

@@ -48,6 +48,7 @@ const schema = [
           <a class="btn btn--cta" href={waHref} rel="noopener">{t.cta}</a>
           <a class="btn btn--ghost" href="#price">{t.price_link}</a>
           <a class="btn btn--ghost" href="#desktop-app">{t.dl_btn}</a>
+          <a class="btn btn--ghost" href={`${pre}/manager-guide`}>{t.guide_btn}</a>
         </div>
       </div>
       <figure class="mock">
@@ -178,7 +179,17 @@ const schema = [
     </div>
   </section>
 
-  <section class="section" id="price">
+  <section class="section" id="user-manual">
+    <div class="wrap">
+      <div class="dlbox">
+        <span class="eyebrow">{t.guide_e}</span><h2>{t.guide_h}</h2>
+        <p>{t.guide_p}</p>
+        <p class="dlbox__btns"><a class="btn btn--primary" href={`${pre}/manager-guide`}>{t.guide_cta}</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--muted" id="price">
     <div class="wrap">
       <div class="pricebox">
         <span class="eyebrow">{t.price_e}</span><h2>{t.price_h}</h2>
@@ -253,6 +264,7 @@ const schema = [
   .ph { width: 240px; height: 440px; overflow: hidden; border: 9px solid #10182b; border-radius: 34px; background: var(--surface-muted); padding: 26px 10px 10px; font-size: 13px; }
 
   .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; }
+  .dlbox h2 { color: var(--primary); font-size: clamp(24px, 3vw, 32px); }
   .cols h2, .soonbox h2, .pricebox h2 { color: var(--primary); font-size: clamp(24px, 3vw, 32px); }
   .list { padding-inline-start: 22px; display: grid; gap: 8px; }
   .small { font-size: 14px; margin-top: 14px; }
