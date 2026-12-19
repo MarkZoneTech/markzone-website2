@@ -50,6 +50,22 @@ On an invoice or order, choose the item, then pick the unit under **Qty**. The l
 
 A unit used on saved documents cannot be removed, renamed or resized.
 
+## Codes and barcodes
+
+- **Code:** leave it empty and tap the wand next to it to get the next free code. Change the prefix (for example ITM- or LT-) and it continues that series: ITM-00001, ITM-00002 …
+- **Barcodes:** tap **Add barcode** and scan the barcode printed on the product. An item can have more than one.
+- **New in-store barcode** makes an EAN-13 barcode starting with 20 for your own labels.
+- A carton's barcode goes on the carton unit (see Units of measure). Each barcode can belong to only one item or unit.
+
+## Scan into invoices and counts
+
+On invoices, quotes, orders and stock count sheets there is a **Scan barcode** box.
+
+- With a USB or Bluetooth scanner: click the box and scan. Each scan adds one; scanning the same item again adds one more to its line.
+- On a phone: tap **Camera** and point it at the barcode (Chrome on Android; on iPhone, use a scanner or type the code).
+- Scanning a carton barcode adds a carton line at the carton price. On a count sheet it adds the carton's pieces.
+- You can also type an item code and press Enter.
+
 ## Groups, duplicates and changes
 
 - **Item groups** on the item list adds, renames or removes groups.
