@@ -3,7 +3,7 @@ title: Stock adjustments
 description: Write off damaged, lost or used stock in MarkZone Manager, or add stock found or counted, with a stock adjustment that keeps quantities and cost right.
 section: inventory
 order: 4
-updated: 2026-12-16
+updated: 2026-12-19
 ---
 
 A stock adjustment corrects your stock when it changes without a sale or purchase: goods damaged, lost or used inside the business, or goods found during a count.
@@ -21,10 +21,11 @@ A stock adjustment corrects your stock when it changes without a sale or purchas
 
 **In stock** on each line shows the current quantity.
 
+On each line you can also choose a **Reason**, such as Waste, Damaged, Expired, Theft or loss, or Found.
+
 ## After a stock count
 
-1. Count the shelves and print **Stock on hand** from the Stock page to compare.
-2. For each item that differs, enter the difference (counted minus on hand) in one adjustment.
+Use **Inventory → Stock counts**: type what you counted and it makes the adjustment for you. See [Stock counts](/manager-guide/stock-counts).
 
 ## Tips
 
