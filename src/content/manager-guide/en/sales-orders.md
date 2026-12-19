@@ -33,6 +33,16 @@ Under the order, **Still to invoice** shows each line's **Ordered**, **Invoiced*
 
 If some orders have prices including VAT and others not, make one invoice for each kind.
 
+## Stock held for orders
+
+An open sales order holds the stock it still needs, so you don't sell it twice.
+
+- What an order holds = ordered minus what is already invoiced or delivered. A carton counts all its pieces.
+- On the order you see what it holds. **Release stock** lets it go while the order stays open; **Hold stock again** takes it back. A cancelled order holds nothing.
+- **Stock → Stock on hand** shows **Reserved** and **Available**. Tap a reserved number to see which orders hold it.
+- When a new invoice or order needs stock that other orders hold, you see a warning with what is free. It is only a warning: nothing is blocked.
+- Reorder suggestions count reserved stock as already gone.
+
 ## Order status
 
 | Status | Meaning |
