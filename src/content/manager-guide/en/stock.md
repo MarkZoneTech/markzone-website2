@@ -17,6 +17,15 @@ The first tab, **Stock on hand**, lists each stock item with its **On hand** qua
 - With delivery tracking on, **To deliver** and **To receive** show what is invoiced but not yet delivered or received, and **Physically on hand** shows what should really be on the shelf.
 - **Copy to Excel** or **Print** the list for a stock count.
 
+## Period-end stock
+
+The **Period-end stock** tab shows, for any period, each item at each location: opening, in, out, closing quantity and value. This is the year-end stock list your auditor and the FTA ask for.
+
+- Choose the period (for example 1 January to 31 December). Pick one location, or leave **All locations** to see each one with its own total.
+- Value is the closing quantity at the item's average cost. Moves between locations count as out at one and in at the other.
+- Under the table, the report checks the total against the inventory account in your books on the last day. "Matches the books" means they agree. A difference usually means a journal entry was posted straight to the inventory account.
+- **Copy to Excel** gives the full list with the location on every line; **Print** gives the signed copy for your file.
+
 ## Item movements
 
 The **Item movements** tab shows every purchase, sale, transfer and adjustment of one item between two dates, with **In**, **Out** and the running balance from the **Opening balance**. Choose the item first.
