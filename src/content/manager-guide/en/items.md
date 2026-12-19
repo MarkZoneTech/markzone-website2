@@ -3,7 +3,7 @@ title: Items
 description: Set up products and services in MarkZone Manager as stock items, services or kits, with prices, VAT codes, costing method, markup and serial numbers.
 section: inventory
 order: 1
-updated: 2026-12-16
+updated: 2026-12-19
 ---
 
 Items are the products and services you buy and sell. Picking an item on a quote, invoice or order fills in its description, price, account and VAT for you.
@@ -36,6 +36,19 @@ Items are the products and services you buy and sell. Picking an item on a quote
 | Track serial numbers | Asks for a serial number for each unit bought and sold |
 | Weight per unit (kg) | Shows the total weight on documents |
 | Inactive | Hides the item from lists without deleting its history |
+
+## Units of measure (carton and piece)
+
+For a stock item you can add bigger units, such as a carton of 24.
+
+1. Open the item. Under **Units of measure**, tap **Add unit**.
+2. Enter the **Unit** name (for example Carton), its Arabic name, and its **Size**: how many base units it holds (for example 24).
+3. Optionally enter a **Sales price**, **Purchase price** and **Barcode** for the unit. With no price, the base price × size is used.
+4. Tap **Save**.
+
+On an invoice or order, choose the item, then pick the unit under **Qty**. The line shows how many base units it is (for example "= 48 pcs"). Stock and cost are always kept in the base unit: buy 2 cartons of 24, sell 5 pieces, and 43 pieces are left.
+
+A unit used on saved documents cannot be removed, renamed or resized.
 
 ## Groups, duplicates and changes
 
