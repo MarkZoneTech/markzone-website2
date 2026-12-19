@@ -66,6 +66,19 @@ On invoices, quotes, orders and stock count sheets there is a **Scan barcode** b
 - Scanning a carton barcode adds a carton line at the carton price. On a count sheet it adds the carton's pieces.
 - You can also type an item code and press Enter.
 
+## Variants (size, colour …)
+
+Sell one product in several sizes or colours? Make it once and let the app make each combination.
+
+1. Save the item first (for example "Polo shirt", code POLO), then open it again.
+2. Under **Variants**, tap **Add option**: name it (Size) and type its values (S, M, L). Add a second option if you need it (Colour: Red, Blue). Up to 3 options.
+3. Tap **Save options and make variants**. Each combination becomes its own item: "Polo shirt - M / Red", code POLO-M-RED, with the family's prices and accounts.
+
+- Each variant has its own stock, barcode, price and reorder level: open it from the grid and change what you need.
+- With two options you see a grid of stock (sizes down, colours across). Tap a number to open that variant.
+- Added a new value later (XL)? Tap the button again: only the missing combinations are made.
+- A variant shows a link back to its family item.
+
 ## Groups, duplicates and changes
 
 - **Item groups** on the item list adds, renames or removes groups.
