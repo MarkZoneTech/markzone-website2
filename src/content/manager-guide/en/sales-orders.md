@@ -43,6 +43,19 @@ An open sales order holds the stock it still needs, so you don't sell it twice.
 - When a new invoice or order needs stock that other orders hold, you see a warning with what is free. It is only a warning: nothing is blocked.
 - Reorder suggestions count reserved stock as already gone.
 
+## Advance payments (deposits)
+
+Customer pays part before you deliver? Take the advance on the order.
+
+1. Open the sales order. Under **Advances on this order**, type the advance before VAT (for example 300) and tap **Make advance invoice**.
+2. The app makes a tax invoice for the advance (300 + VAT) and opens it. VAT is due on an advance when you receive it, so this invoice goes in your VAT return.
+3. The customer pays it with a normal receipt.
+4. When you deliver, make the invoice from the order. A box says the order has an advance not yet taken off: tap **Take the advance off**. A line "Less advance received" takes off the 300 and its VAT, so the customer pays only the rest.
+
+- The order shows what was invoiced as advance, what was taken off and what is left.
+- Advances can't add up to more than the order.
+- The advance sits in the **Customer advances** account (a liability) until it is taken off.
+
 ## Order status
 
 | Status | Meaning |
