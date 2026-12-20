@@ -38,6 +38,19 @@ Each location with bins shows **Stock in bins**: every item with its quantity on
 - **Put away to default bins** moves everything not yet placed into each item's default bin in one step.
 - You can't move more than a bin holds, and a bin that still holds stock can't be deleted.
 
+## Labels
+
+Print labels on a label printer roll (50 × 25, 58 × 40 or 100 × 50 mm) or on an A4 sheet of 24.
+
+- **Items:** on the Items page tap **Print labels**, tick the items, choose how many labels and which barcode (the item's barcode, a carton barcode or the item code). Labels show the English and Arabic names, the price with the Dirham symbol, the barcode and, if set, the country of origin. Switch each part on or off before printing.
+- **Bins:** on the Warehouse page tap **Labels** under a location: it prints the bins you ticked, or all the bins your search shows.
+- In the print window choose your label printer, set the paper to the label size and the margins to none.
+- Barcodes of 13 digits print as EAN-13 (shop barcodes); everything else prints as Code 128, which every scanner reads.
+
+## Item warehouse details
+
+When the warehouse module is on, each stock item has **Warehouse details**: the size of one piece, the weight and size of each packaging unit (carton, pallet), and with the UAE pack the **HS code** (customs) and **country of origin**. Type the HS code with or without dots (8471.30.00 is kept as 84713000).
+
 ## Tips
 
 - Up to 5,000 bins in one step.
