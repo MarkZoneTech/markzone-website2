@@ -47,6 +47,15 @@ Print labels on a label printer roll (50 × 25, 58 × 40 or 100 × 50 mm) or on 
 - In the print window choose your label printer, set the paper to the label size and the margins to none.
 - Barcodes of 13 digits print as EAN-13 (shop barcodes); everything else prints as Code 128, which every scanner reads.
 
+### Thermal rolls and your own size
+
+- **Thermal roll 80 mm** and **58 mm** print one label after another on a thermal receipt or label roll, with no ink.
+- **Custom size**: type the width and height in mm. With **Across** 1 each label is its own page (label printer or roll); with 2 or more the labels sit side by side on an A4 sheet. The size is remembered.
+
+## Shipping labels
+
+On a sales invoice, sales order or delivery note tap **Shipping label**. The customer's name, phone and address fill in, and the weight is worked out from the lines (item weight × quantity; a carton counts its pieces). Set the number of packages (one label each, "1 / 3"), and switch on **Cash on delivery** with the amount to collect. Changes are for the label only. Print on 100 × 150 mm (4 × 6 in), 100 × 100 mm, an 80 mm thermal roll or your own size. The document number prints as a barcode.
+
 ## Item warehouse details
 
 When the warehouse module is on, each stock item has **Warehouse details**: the size of one piece, the weight and size of each packaging unit (carton, pallet), and with the UAE pack the **HS code** (customs) and **country of origin**. Type the HS code with or without dots (8471.30.00 is kept as 84713000).
