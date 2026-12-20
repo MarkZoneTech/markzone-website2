@@ -2,9 +2,15 @@
 title: "Expired Stock: The Silent Loss in UAE Shops, and the Fix"
 description: "Products that expire on the shelf are money you paid and never got back. How UAE supermarkets and cosmetics shops can track expiry and reorder smart."
 date: 2026-12-11
+updated: 2026-12-20
 category: retail-tips
 product: oxpos
 coverAlt: "Shop shelf with products and expiry date labels, with a stock alert on a phone"
+video:
+  id: RPUcI0CtetE
+  duration: 60
+  uploaded: "2026-12-17T01:04:51-08:00"
+  vertical: true
 faq:
   - q: "Does OxPOS track expiry dates?"
     a: "Yes. OxPOS inventory includes expiry tracking, low-stock alerts, size and colour variants and weighed products."

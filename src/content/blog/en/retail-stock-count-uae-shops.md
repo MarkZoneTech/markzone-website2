@@ -2,9 +2,15 @@
 title: "Stock Count for UAE Shops: Match Your Shelves and Your System"
 description: "Your system says 12, the shelf has 9. How UAE shops can count stock without closing, record differences properly and stop the gap from growing."
 date: 2026-12-12
+updated: 2026-12-20
 category: retail-tips
 product: oxpos
 coverAlt: "A shop worker counting products on a shelf with a phone showing stock quantities"
+video:
+  id: HyxzpuMNwbk
+  duration: 49
+  uploaded: "2026-12-18T01:05:36-08:00"
+  vertical: true
 faq:
   - q: "Can I correct stock quantities in OxPOS after a count?"
     a: "Yes. OxPOS supports stock adjustments, so you can record the real quantity after a count, and its inventory screen shows total stock value, low-stock and out-of-stock counts."

@@ -2,9 +2,15 @@
 title: "Salon End-of-Day Report: 5 Numbers to Check Every Night"
 description: "Five minutes before you lock up can save your salon money. The 5 numbers UAE salon owners should check in the end-of-day report, and what to do about them."
 date: 2026-12-12
+updated: 2026-12-20
 category: salon-business
 product: zainaapp
 coverAlt: "A salon owner checking the end-of-day report on a tablet at reception before closing"
+video:
+  id: zxCE9V3I58Q
+  duration: 50
+  uploaded: "2026-12-16T01:05:50-08:00"
+  vertical: true
 faq:
   - q: "Does ZainaApp have an end-of-day report?"
     a: "Yes. ZainaApp includes sales, end-of-day, employee performance and commission reports, so you can close each day with clear numbers."

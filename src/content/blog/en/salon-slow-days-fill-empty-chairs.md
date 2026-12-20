@@ -2,9 +2,15 @@
 title: "Salon Slow Days: How to Fill Empty Chairs on Quiet Weekdays"
 description: "Busy weekends, empty Tuesdays? Practical ways UAE salons can fill slow days using online booking, client history, packages and simple follow-ups."
 date: 2026-12-12
+updated: 2026-12-20
 category: salon-business
 product: zainaapp
 coverAlt: "Empty salon chairs on a quiet weekday next to an appointment calendar filling up"
+video:
+  id: UVZgi95GjgE
+  duration: 54
+  uploaded: "2026-12-15T01:05:25-08:00"
+  vertical: true
 faq:
   - q: "Can clients book quiet weekday slots online by themselves?"
     a: "Yes. With ZainaApp every salon gets its own online booking page, where clients choose the service and the staff member and book, and booking notifications go out automatically on WhatsApp."

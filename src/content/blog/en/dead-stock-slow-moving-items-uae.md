@@ -2,9 +2,15 @@
 title: "Dead Stock in Your Shop: Find Slow Sellers and Free Up Cash"
 description: "Products that sit on the shelf for months are cash you can't use. How UAE shops can find dead stock, clear it smartly and stop buying it again."
 date: 2026-12-12
+updated: 2026-12-20
 category: retail-tips
 product: oxpos
 coverAlt: "Dusty products at the back of a shop shelf next to a sales-by-item report"
+video:
+  id: 4vA8flXK8ck
+  duration: 53
+  uploaded: "2026-12-19T01:03:48-08:00"
+  vertical: true
 faq:
   - q: "How do I find slow-moving items in OxPOS?"
     a: "OxPOS reports show sales by item, employee and receipt, plus total stock value, and can be exported to PDF or Excel. Comparing what you hold with what sold shows the slow sellers."

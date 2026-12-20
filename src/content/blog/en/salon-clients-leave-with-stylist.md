@@ -2,9 +2,15 @@
 title: "Salon Clients Leaving With Staff? How to Keep Them"
 description: "When a stylist leaves, her clients often follow. Why it happens in UAE salons, and how keeping client records in your salon's own system stops it."
 date: 2026-12-11
+updated: 2026-12-20
 category: salon-business
 product: zainaapp
 coverAlt: "Salon chair and an appointment calendar with client names kept in the salon's own system"
+video:
+  id: 5bI3ni2Gnu8
+  duration: 57
+  uploaded: "2026-12-14T01:07:36-08:00"
+  vertical: true
 faq:
   - q: "Can clients book with my salon directly instead of messaging a staff member?"
     a: "Yes. With ZainaApp every salon gets its own online booking page, where clients choose the service and the staff member, book, and rate the staff."
