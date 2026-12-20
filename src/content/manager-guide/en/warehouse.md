@@ -60,6 +60,17 @@ On a sales invoice, sales order or delivery note tap **Shipping label**. The cus
 
 When the warehouse module is on, each stock item has **Warehouse details**: the size of one piece, the weight and size of each packaging unit (carton, pallet), and with the UAE pack the **HS code** (customs) and **country of origin**. Type the HS code with or without dots (8471.30.00 is kept as 84713000).
 
+## Who can do what
+
+In **Settings → Users**, each user's **Permissions** has a **Warehouse (WMS)** part with four actions:
+
+- **Set up bins, zones and default bins**
+- **Put away** (place "not yet placed" stock in bins)
+- **Move stock between bins**
+- **Print labels and shipping labels**
+
+Each one is **As before**, **Allowed** or **Not allowed**. "As before" follows the older rights: set-up and labels follow **Items**, put away and move follow **Stock transfers**. So a storekeeper can put stock away without being allowed to move it around, or move stock without editing items. Owners and admins can always do everything.
+
 ## Tips
 
 - Up to 5,000 bins in one step.
