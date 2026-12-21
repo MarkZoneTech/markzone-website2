@@ -86,7 +86,7 @@ Open **Inventory → Lots and stock age**. It has three tabs:
 
 ## Warehouse mode (phone screens)
 
-Turn on **Warehouse mode** in the settings. A new menu item **Warehouse mode** opens big buttons for staff on a phone: **Receive**, **Count**, **Bins** and **Stock**. Picking, packing, transfers and returns come next.
+Turn on **Warehouse mode** in the settings. A new menu item **Warehouse mode** opens big buttons for staff on a phone: **Receive**, **Pick**, **Count**, **Bins** and **Stock**. Transfers and returns come next.
 
 ### Receive goods against a purchase order
 
@@ -104,6 +104,17 @@ You can't receive more than is still to come on the order, except with **Blind r
 With this setting off, a receipt records what arrived and the stock goes in with the supplier invoice, as before.
 
 With it on, the goods go into stock when they arrive, at the purchase order price without VAT, against the account **Goods received, not invoiced** (made for you). When the supplier's tax invoice comes, enter it from the purchase order as usual: it books the input VAT, clears "Goods received, not invoiced" and puts any price difference on the stock. It doesn't add the same goods twice. Input VAT is still claimed only from the supplier's tax invoice. Lots and bins on receipt need this setting.
+
+### Picking and packing
+
+**Pick** lists the sales orders with goods still to send, and recent delivery notes not picked yet. Tap **Start picking**: Manager makes a pick list that tells you which bin to take each item from, in the order you walk the bins. Nothing is posted yet: the order already holds the stock.
+
+1. Scan a bin's label to work in that bin.
+2. Scan each item. A wrong item, or one too many, beeps.
+3. Tap **Save, finish later** if you stop half way.
+4. Enter the packages and weight (Manager suggests the weight from the items), then tap **Finish and pack**.
+
+Finishing takes the goods out of their bins and makes the delivery note with what you really picked. Anything you couldn't find stays on the order for a later pick list. Print the **Packing slip** (English and Arabic, no prices) for the box, and the delivery note for the customer to sign.
 
 ### Put-away rules
 
