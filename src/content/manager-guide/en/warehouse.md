@@ -86,7 +86,7 @@ Open **Inventory → Lots and stock age**. It has three tabs:
 
 ## Warehouse mode (phone screens)
 
-Turn on **Warehouse mode** in the settings. A new menu item **Warehouse mode** opens big buttons for staff on a phone: **Receive**, **Pick**, **Count**, **Bins** and **Stock**. Transfers and returns come next.
+Turn on **Warehouse mode** in the settings. A new menu item **Warehouse mode** opens big buttons for staff on a phone: **Receive**, **Pick**, **Transfer**, **Count**, **Bins** and **Stock**. Returns come next.
 
 ### Receive goods against a purchase order
 
@@ -115,6 +115,12 @@ With it on, the goods go into stock when they arrive, at the purchase order pric
 4. Enter the packages and weight (Manager suggests the weight from the items), then tap **Finish and pack**.
 
 Finishing takes the goods out of their bins and makes the delivery note with what you really picked. Anything you couldn't find stays on the order for a later pick list. Print the **Packing slip** (English and Arabic, no prices) for the box, and the delivery note for the customer to sign.
+
+### Transfers on the road
+
+**Transfer** shows the goods on their way between your locations. Tap **Ship goods**, choose **From** and **To**, scan the items, and tap **Ship**. The goods leave the first location at once and wait in a location called **In transit** (Manager makes it for you). When the truck arrives, open the transfer and tap **Everything arrived** with the arrival date. If something is missing, receive it and record the shortage with a stock adjustment.
+
+With the UAE pack on, a move into, out of or between VAT Designated Zones shows the VAT rule for that route, with the articles of the VAT law it comes from, and asks for the customs declaration number. Attach the customs papers to the transfer under **Papers**. The warning is a reminder: ask your tax adviser about your own case.
 
 ### Put-away rules
 
