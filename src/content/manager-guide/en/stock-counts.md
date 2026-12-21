@@ -33,6 +33,16 @@ A stock count sheet lists your stock items with the quantity the system expects.
 3. It makes one **Stock adjustment** with every difference. Write-offs use average cost; write-ons are valued at average cost.
 4. The sheet shows **Posted** with a link to the adjustment.
 
+## With the warehouse add-on
+
+When the warehouse add-on is on, the page has three tabs: **Counts**, **Count plans** and **Stock-take**.
+
+- **What to count**: all items, one item group, items you choose, one bin, or the items that hold one lot. Small counts like these (cycle counts) let you check part of the stock often instead of everything once a year.
+- **Blind count**: the people counting do not see the expected quantity, so they count what is really there. Owners, admins and users with full access still see it, compare and post.
+- **Stock moved during the count**: if a sale, purchase or transfer for an item on the sheet is saved after the count started, the sheet shows a warning with a link to it, and Manager asks again before posting. Recount those items if they were counted before they moved.
+- **Count plans**: a plan repeats a count, for example the fast movers every 7 days or one bin every month. When a plan is due, the dashboard shows it. **Start now** makes the count sheet and sets the next date.
+- **Stock-take**: a full count at the end of the year or period. Manager makes one sheet for each location with every stock item. Fill in each sheet, then **Post all sheets** on the stock-take page. If some lines are not counted, Manager asks whether to count them as 0.
+
 ## Tips
 
 - To undo a posted count, delete its stock adjustment first, then you can delete or post the sheet again.
