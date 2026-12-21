@@ -3,7 +3,7 @@ title: Warehouse (WMS)
 description: Switch on bins in MarkZone Manager, make hundreds of bin locations in one step, and set the UAE zone type of each warehouse.
 section: inventory
 order: 7
-updated: 2026-12-20
+updated: 2026-12-22
 ---
 
 The **Warehouse (WMS)** page is for businesses that run a real warehouse. It shows only when the warehouse module is switched on for your business. Your stock totals per location never change here: bins are places inside a location.
@@ -12,7 +12,10 @@ The **Warehouse (WMS)** page is for businesses that run a real warehouse. It sho
 
 - **Bins**: places inside a location, such as aisle, rack, shelf and bin. After switching this on, switch on bins for each location that needs them.
 - **UAE pack**: the zone type of each warehouse (mainland, designated zone, free zone, customs bonded, excise designated zone). More UAE details come with it later (HS codes, country of origin).
-- **Batches and expiry** and **Warehouse mode** come in the next steps.
+- **Batches and expiry**: lot numbers and expiry dates (see below).
+- **Warehouse mode**: simple phone screens for warehouse staff (see below).
+- **Receipts add stock**: goods received in Warehouse mode go into stock at once (see below).
+- **Blind receipt**: the receiver does not see the ordered quantity and counts what arrived. Owners, admins and full-access users still see it.
 
 ## Make bins in one step
 
@@ -80,6 +83,31 @@ Open **Inventory → Lots and stock age**. It has three tabs:
 - **Near expiry**: lots in stock that expire within the days you pick (7 to 180), at one location or all. Expired lots are marked red. Sell them first, write them off with a stock adjustment, or return them to the supplier with a debit note. The dashboard shows an alert when any lot expires within 30 days.
 - **Recall by lot**: pick a lot to see the supplier it came from, every move between locations, and every customer who bought it, less what they returned. **Download CSV** gives you the customer list to contact.
 - **Stock ageing**: how old your stock is, in six bands from 0–30 days to over a year, with its value. Age is counted first in, first out. Pick a location or an "as at" date if you need to. This tab works even without lot numbers.
+
+## Warehouse mode (phone screens)
+
+Turn on **Warehouse mode** in the settings. A new menu item **Warehouse mode** opens big buttons for staff on a phone: **Receive**, **Count**, **Bins** and **Stock**. Picking, packing, transfers and returns come next.
+
+### Receive goods against a purchase order
+
+1. Tap **Receive**. You see every purchase order still waiting for goods, the earliest expected first. "Part received" means some goods came already; "Late" means the expected date has passed. Set the **Expected** date on the card when the supplier tells you.
+2. Tap **Receive this order**.
+3. Scan each box with a USB or Bluetooth scanner, or tap **Camera** to use the phone. Each scan adds one; a carton barcode adds the pieces in the carton. You can also type the quantity or use − and +. A wrong scan beeps low and tells you.
+4. With bins, choose **Put in bin**. Manager suggests the item's default bin, or the bin of its item group.
+5. With lot numbers, type the lot and expiry date printed on the goods. Tap **Another lot** if one line came in two lots.
+6. Tap **Receive**. A goods receipt is made from the order, and the order shows what is still to come. Receive the rest when it arrives.
+
+You can't receive more than is still to come on the order, except with **Blind receipt**.
+
+### Receipts add stock
+
+With this setting off, a receipt records what arrived and the stock goes in with the supplier invoice, as before.
+
+With it on, the goods go into stock when they arrive, at the purchase order price without VAT, against the account **Goods received, not invoiced** (made for you). When the supplier's tax invoice comes, enter it from the purchase order as usual: it books the input VAT, clears "Goods received, not invoiced" and puts any price difference on the stock. It doesn't add the same goods twice. Input VAT is still claimed only from the supplier's tax invoice. Lots and bins on receipt need this setting.
+
+### Put-away rules
+
+Under each location with bins, open **Put-away rules by item group** and pick a bin for a group. When goods of that group arrive, Warehouse mode suggests that bin. An item's own default bin comes first.
 
 ## Who can do what
 
