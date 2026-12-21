@@ -73,6 +73,14 @@ Lots also go on credit and debit notes, stock adjustments and stock transfers. A
 
 **Stock by lot** on the warehouse page shows each lot, its expiry, the days left and the quantity at each location. "No lot" is stock that was bought or counted before you started entering lots.
 
+## Lots and stock age
+
+Open **Inventory → Lots and stock age**. It has three tabs:
+
+- **Near expiry**: lots in stock that expire within the days you pick (7 to 180), at one location or all. Expired lots are marked red. Sell them first, write them off with a stock adjustment, or return them to the supplier with a debit note. The dashboard shows an alert when any lot expires within 30 days.
+- **Recall by lot**: pick a lot to see the supplier it came from, every move between locations, and every customer who bought it, less what they returned. **Download CSV** gives you the customer list to contact.
+- **Stock ageing**: how old your stock is, in six bands from 0–30 days to over a year, with its value. Age is counted first in, first out. Pick a location or an "as at" date if you need to. This tab works even without lot numbers.
+
 ## Who can do what
 
 In **Settings → Users**, each user's **Permissions** has a **Warehouse (WMS)** part with four actions:
