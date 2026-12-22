@@ -29,7 +29,7 @@ Open the **Setup** tab. The box at the top lists what is still missing.
 
 1. **Customer for walk-in sales**: used when a receipt has no linked customer, for example "Cash customer".
 2. **How to book sales**: one summary per branch and day, or one invoice per receipt. With the daily summary, a linked customer with a TRN still gets their own invoice.
-3. **Ignore receipts before**: the first day to book. Older receipts are left out.
+3. **Ignore receipts before**: the first day to book. Older receipts are left out. Some Loyverse plans share only about the last 30 days; the page then shows from which date the sales are there. Use **POS sales import** for earlier ones.
 4. **Accounts**: where discounts, tips, and cash paid in and out of the drawer go.
 5. Tap **Save**.
 6. **Branches**: choose the stock location of each POS branch.
