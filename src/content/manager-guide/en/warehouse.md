@@ -17,6 +17,7 @@ The **Warehouse (WMS)** page is for businesses that run a real warehouse. It sho
 - **Receipts add stock**: goods received in Warehouse mode go into stock at once (see below).
 - **Deliveries take stock out** (recommended): a delivery note takes the goods out of stock on its date (see below).
 - **Blind receipt**: the receiver does not see the ordered quantity and counts what arrived. Owners, admins and full-access users still see it.
+- **Quality checks and holds**: check goods when they arrive and keep goods that can't be sold apart. See **Quality checks and goods on hold**.
 
 ## Make bins in one step
 
