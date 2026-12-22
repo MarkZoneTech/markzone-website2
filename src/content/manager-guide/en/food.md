@@ -8,13 +8,14 @@ updated: 2026-12-22
 
 This part is for businesses that keep food, medicine or other goods that must be tracked closely.
 
-Switch it on in **Warehouse (WMS) → Settings → Food and controlled items**. It also turns on **Batches and expiry** and **Bin limits and storage temperature**, because it needs both.
+Switch it on in **Warehouse (WMS) → Settings → Food, medicine and controlled items**. It also turns on **Batches and expiry** and **Bin limits and storage temperature**, because it needs both.
 
 ## Mark the item
 
-Open the item. Under **Warehouse details → Food and controlled**:
+Open the item. Under **Warehouse details → Food, medicine and controlled**:
 
 - **Food item**: the item needs a lot number and an expiry date every time it comes in.
+- **Medicine**: the same, and you can keep its registration number and every pack you scan. See [Medicines and GS1 codes](/manager-guide/gs1).
 - **Controlled item (kept apart)**: the same, plus its own bins, its own user right and a register.
 - **Halal**: Halal, Not halal, or not set.
 

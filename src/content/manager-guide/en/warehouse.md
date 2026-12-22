@@ -19,7 +19,7 @@ The **Warehouse (WMS)** page is for businesses that run a real warehouse. It sho
 - **Blind receipt**: the receiver does not see the ordered quantity and counts what arrived. Owners, admins and full-access users still see it.
 - **Quality checks and holds**: check goods when they arrive and keep goods that can't be sold apart. See **Quality checks and goods on hold**.
 - **Bin limits and storage temperature**: limits for each bin, bins kept for one item, suggested put-away, and the [temperature log](/manager-guide/temperature).
-- **Food and controlled items**: lots taken by earliest expiry, halal kept apart, food labels and a register for controlled items. See [Food, halal and controlled items](/manager-guide/food).
+- **Food, medicine and controlled items**: lots taken by earliest expiry, halal kept apart, food labels, medicine packs and a register for controlled items. See [Food, halal and controlled items](/manager-guide/food) and [Medicines and GS1 codes](/manager-guide/gs1).
 
 ## Make bins in one step
 
