@@ -8,7 +8,20 @@ updated: 2026-12-22
 
 The **POS connection** page books the sales of your point of sale (POS) in MarkZone Manager and shows you that the totals match. It is in the side menu under **Sales**, and shows only when the POS module is switched on for your business.
 
-The direct link to Loyverse is not available yet. You can prepare the setup now. Branches, payment types and receipts show here once your account is linked. Until then, use **POS sales import** to bring sales in from Excel.
+If you use Loyverse, connect your account and the sales arrive by themselves. For another POS, use **POS sales import** to bring sales in from Excel.
+
+## Connect Loyverse
+
+1. Open **POS connection** and tap **Set up Loyverse**.
+2. In the **Setup** tab, find **Loyverse account** and choose **Who keeps the stock quantities**:
+   - **Loyverse keeps its own**: MarkZone only reads and never changes anything in Loyverse.
+   - **MarkZone sends them to Loyverse**: the quantity in MarkZone replaces the one in Loyverse after each change. Check your stock in MarkZone first.
+3. Tap **Connect to Loyverse**. Sign in on the Loyverse page and allow the access. MarkZone never sees your Loyverse password.
+4. You come back to MarkZone. Your branches and payment types show within a minute.
+
+New sales arrive within about 5 minutes. MarkZone checks everything again every night, so a missed sale is found.
+
+To stop, tap **Disconnect**. What is already booked stays, and you can connect the same account again.
 
 ## Set it up
 
@@ -58,6 +71,15 @@ Each closed shift shows the cash the POS expected and the cash counted. The diff
 | Branch not linked | Choose its location in **Setup** |
 | VAT rate is not 5% or 0% | Correct the tax in your POS for the next sales, and ask your accountant how to book this one |
 | No VAT on an item | Correct it in the POS, or choose a tax code for lines without VAT in **Setup** |
+
+## Messages about the connection
+
+| Message | What to do |
+|---|---|
+| The Loyverse plan of this shop has expired | Renew it in Loyverse. Sales come back by themselves within 6 hours |
+| Loyverse no longer accepts the connection | Tap **Connect again** in **Setup** |
+| Loyverse has not given the access this needs | Tap **Connect again** and allow the access |
+| The account uses another currency | Connect a Loyverse account with the same currency as your business |
 
 ## Tips
 
