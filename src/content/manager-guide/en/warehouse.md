@@ -36,6 +36,7 @@ The bin code is also its barcode, ready for labels.
 Each location with bins shows **Stock in bins**: every item with its quantity on hand, what sits in each bin, and what is **not yet placed**.
 
 - Sales, purchases and transfers change the location total as before. What is not in a bin shows as "not yet placed", so a warehouse with old stock starts with everything there and nothing changes in your accounts.
+- Goods that were picked and delivered but are not invoiced yet are no longer on your shelves, so they are left out of the quantity here and out of what a count expects. Your stock value and accounts still change with the sales invoice.
 - Tap **Move** on an item, choose where from (not yet placed or a bin), type or scan the bin to move to, and the quantity. Leave the bin empty to send stock back to "not yet placed".
 - Tick **Make this the default bin** to remember the bin for that item.
 - **Put away to default bins** moves everything not yet placed into each item's default bin in one step.
