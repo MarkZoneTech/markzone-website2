@@ -18,6 +18,7 @@ The **Warehouse (WMS)** page is for businesses that run a real warehouse. It sho
 - **Deliveries take stock out** (recommended): a delivery note takes the goods out of stock on its date (see below).
 - **Blind receipt**: the receiver does not see the ordered quantity and counts what arrived. Owners, admins and full-access users still see it.
 - **Quality checks and holds**: check goods when they arrive and keep goods that can't be sold apart. See **Quality checks and goods on hold**.
+- **Bin limits and storage temperature**: limits for each bin, bins kept for one item, suggested put-away, and the [temperature log](/manager-guide/temperature).
 
 ## Make bins in one step
 
@@ -96,7 +97,7 @@ Turn on **Warehouse mode** in the settings. A new menu item **Warehouse mode** o
 1. Tap **Receive**. You see every purchase order still waiting for goods, the earliest expected first. "Part received" means some goods came already; "Late" means the expected date has passed. Set the **Expected** date on the card when the supplier tells you.
 2. Tap **Receive this order**.
 3. Scan each box with a USB or Bluetooth scanner, or tap **Camera** to use the phone. Each scan adds one; a carton barcode adds the pieces in the carton. You can also type the quantity or use − and +. A wrong scan beeps low and tells you.
-4. With bins, choose **Put in bin**. Manager suggests the item's default bin, or the bin of its item group.
+4. With bins, choose **Put in bin**. Manager suggests the item's default bin, or the bin of its item group. With bin limits on, leave it on **Suggested bins** and Manager tells you where to put the goods.
 5. With lot numbers, type the lot and expiry date printed on the goods. Tap **Another lot** if one line came in two lots.
 6. Tap **Receive**. A goods receipt is made from the order, and the order shows what is still to come. Receive the rest when it arrives.
 
@@ -159,6 +160,26 @@ If part of a line goes another way, tap **Split**. Tap **Receive**. From an invo
 ### Put-away rules
 
 Under each location with bins, open **Put-away rules by item group** and pick a bin for a group. When goods of that group arrive, Warehouse mode suggests that bin. An item's own default bin comes first.
+
+### Bin limits and suggested put-away
+
+Switch on **Bin limits and storage temperature** in the settings.
+
+1. Under **Storage types**, tap **New type**. Give it a name (for example "Small shelf") and the limits you need: most pieces, most weight, most volume, one item only, and ambient, chilled or frozen. Leave a limit empty for no limit.
+2. Under the location, tick the bins and tap **Bin limits**. Choose the type. Here you can also keep the bin for one item, or give it its own limits.
+3. For chilled or frozen goods, open the item and set **Must be stored** in its warehouse details.
+
+The bin list then shows the limits and how full each bin is. Weight and volume use the weight and size saved on the item. A star means some items in the bin have no weight or size, so they are not counted.
+
+When goods arrive, Warehouse mode shows **Suggested bins** and spreads the goods over several bins if one is not enough. **Suggest and put away** under Stock in bins does the same for everything not yet placed: you see the plan first. Manager looks in this order:
+
+1. a bin kept for the item
+2. the item's default bin
+3. a bin that already holds the item
+4. the bin of its item group
+5. an empty bin
+
+A bin that is full, kept for another item, or has the wrong temperature is refused. A user who may set up bins can tick **Put it here anyway**. Stock counts are never refused, because they record what is really there.
 
 ## Who can do what
 
