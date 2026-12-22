@@ -15,6 +15,7 @@ The **Warehouse (WMS)** page is for businesses that run a real warehouse. It sho
 - **Batches and expiry**: lot numbers and expiry dates (see below).
 - **Warehouse mode**: simple phone screens for warehouse staff (see below).
 - **Receipts add stock**: goods received in Warehouse mode go into stock at once (see below).
+- **Deliveries take stock out** (recommended): a delivery note takes the goods out of stock on its date (see below).
 - **Blind receipt**: the receiver does not see the ordered quantity and counts what arrived. Owners, admins and full-access users still see it.
 
 ## Make bins in one step
@@ -36,7 +37,7 @@ The bin code is also its barcode, ready for labels.
 Each location with bins shows **Stock in bins**: every item with its quantity on hand, what sits in each bin, and what is **not yet placed**.
 
 - Sales, purchases and transfers change the location total as before. What is not in a bin shows as "not yet placed", so a warehouse with old stock starts with everything there and nothing changes in your accounts.
-- Goods that were picked and delivered but are not invoiced yet are no longer on your shelves, so they are left out of the quantity here and out of what a count expects. Your stock value and accounts still change with the sales invoice.
+- Goods that were picked and delivered but are not invoiced yet are no longer on your shelves, so they are left out of the quantity here and out of what a count expects. With **Deliveries take stock out** off, your stock value and accounts change with the sales invoice.
 - Tap **Move** on an item, choose where from (not yet placed or a bin), type or scan the bin to move to, and the quantity. Leave the bin empty to send stock back to "not yet placed".
 - Tick **Make this the default bin** to remember the bin for that item.
 - **Put away to default bins** moves everything not yet placed into each item's default bin in one step.
@@ -122,6 +123,17 @@ Finishing takes the goods out of their bins and makes the delivery note with wha
 **Transfer** shows the goods on their way between your locations. Tap **Ship goods**, choose **From** and **To**, scan the items, and tap **Ship**. The goods leave the first location at once and wait in a location called **In transit** (Manager makes it for you). When the truck arrives, open the transfer and tap **Everything arrived** with the arrival date. If something is missing, receive it and record the shortage with a stock adjustment.
 
 With the UAE pack on, a move into, out of or between VAT Designated Zones shows the VAT rule for that route, with the articles of the VAT law it comes from, and asks for the customs declaration number. Attach the customs papers to the transfer under **Papers**. The warning is a reminder: ask your tax adviser about your own case.
+
+### Deliveries take stock out
+
+The customer owns the goods once they are delivered, so the cost of those goods belongs to the delivery date. Switch on **Deliveries take stock out** and:
+
+- each delivery note, from picking or made by hand, takes the goods out of stock and books the cost of sales on its date;
+- the sales invoice books the sale and VAT, and does not take the stock again for what was already delivered to that customer (it matches its own order first, then the oldest delivery);
+- if you invoice first and deliver later, the stock leaves on the delivery date;
+- delivery notes made before you switch it on stay as they were.
+
+**Warehouse mode → Not invoiced** lists the delivery notes that are not fully invoiced yet. The tax invoice is due within 14 days of the delivery, so anything older shows **Over 14 days** in red.
 
 ### Customer returns
 
