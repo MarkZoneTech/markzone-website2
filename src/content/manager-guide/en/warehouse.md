@@ -86,7 +86,7 @@ Open **Inventory → Lots and stock age**. It has three tabs:
 
 ## Warehouse mode (phone screens)
 
-Turn on **Warehouse mode** in the settings. A new menu item **Warehouse mode** opens big buttons for staff on a phone: **Receive**, **Pick**, **Transfer**, **Count**, **Bins** and **Stock**. Returns come next.
+Turn on **Warehouse mode** in the settings. A new menu item **Warehouse mode** opens big buttons for staff on a phone: **Receive**, **Pick**, **Transfer**, **Returns**, **Count**, **Bins**, **Stock** and **Log**.
 
 ### Receive goods against a purchase order
 
@@ -121,6 +121,26 @@ Finishing takes the goods out of their bins and makes the delivery note with wha
 **Transfer** shows the goods on their way between your locations. Tap **Ship goods**, choose **From** and **To**, scan the items, and tap **Ship**. The goods leave the first location at once and wait in a location called **In transit** (Manager makes it for you). When the truck arrives, open the transfer and tap **Everything arrived** with the arrival date. If something is missing, receive it and record the shortage with a stock adjustment.
 
 With the UAE pack on, a move into, out of or between VAT Designated Zones shows the VAT rule for that route, with the articles of the VAT law it comes from, and asks for the customs declaration number. Attach the customs papers to the transfer under **Papers**. The warning is a reminder: ask your tax adviser about your own case.
+
+### Customer returns
+
+**Returns** lists what customers brought back in the last 90 days. Tap **Receive a return** and choose the customer.
+
+- **From the invoice**: pick the invoice. Manager shows how many of each item can still come back (what was sold, less credit notes already made on that invoice).
+- **Credit note made**: use this when the credit note was already made in Credit notes. Its goods came back with it; here you only say what happens to each one.
+
+Scan the items or add them, then for each line choose a **Reason** (wrong item sent, arrived damaged, faulty, not needed, expired, other) and what happens to it:
+
+- **Back to stock**: sellable again, into the location in **Back to**.
+- **Damaged**: kept apart in a location "Returns - damaged", still at cost, until you decide.
+- **Refurbish**: goes to "Returns - to refurbish". When it is fixed, transfer it back to a sales location.
+- **Dispose**: written off now at cost with a stock adjustment.
+
+If part of a line goes another way, tap **Split**. Tap **Receive**. From an invoice, Manager makes the tax credit note on the return date, at the invoice prices and VAT, naming the invoice and the reason. Add photos of the goods on the return page; they are kept with the credit note. **Cancel this return** deletes its stock moves, and the credit note if the return made it.
+
+### Movement log
+
+**Log** shows every change in stock, newest first: documents saved, changed or deleted, and every move between bins, with the user, the time and the device (phone, tablet, computer or desktop app). Filter by dates, item or location. Moves made before the log started show as "before the log started".
 
 ### Put-away rules
 
