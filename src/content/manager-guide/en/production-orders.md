@@ -3,7 +3,7 @@ title: Production orders
 description: Make a stock item from other stock items in MarkZone Manager with a production order, adding labour and overheads so the finished item gets its full cost.
 section: inventory
 order: 5
-updated: 2026-12-16
+updated: 2026-12-23
 ---
 
 A production order makes a stock item from other stock items, for example a perfume from oil, alcohol and a bottle. The components leave stock at their cost, extra costs such as labour are added, and the item made comes into stock at the total.
@@ -18,7 +18,24 @@ A production order makes a stock item from other stock items, for example a perf
 6. Check the **Cost of components**, the **Cost of the items made** and the **Cost per unit**.
 7. Tap **Save**.
 
+If you made this item before, tap **Fill from the last order**. The components come back, with the quantities adjusted to the number you make now.
+
+## Take a set apart
+
+Use this to break a set, a bundle or a returned item back into parts you can sell.
+
+1. In **Production orders**, tap **Take a set apart**.
+2. Choose the **Set taken apart** and **How many sets**. If you have more than one location, choose where the set is.
+3. Under **Parts that come out**, add each part with its total quantity.
+4. Check **Value each**. It starts as the selling price. Lower it when a part is worth less, for example because it is used.
+5. Optional: under **Extra costs**, add the labour of taking it apart.
+6. Tap **Save**. The set leaves stock at its cost, and you see how much of that cost each part got.
+
+The cost is split by the value of the parts. Example: a set that cost AED 400 gives one desk worth AED 300 and two chairs worth AED 100 each. The desk gets AED 240 and the chairs AED 160 together. A part with no value gets no cost. If no part has a value, the cost is split by quantity.
+
 ## Good to know
+
+- Production orders don't ask for lot numbers or expiry dates.
 
 - The item made and its components must all be stock items.
 - If a component's cost changes later, for example a late purchase invoice, the cost of the item made follows automatically.
