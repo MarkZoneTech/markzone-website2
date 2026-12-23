@@ -3,7 +3,7 @@ title: Quality checks and goods on hold
 description: Check goods when they arrive in MarkZone Manager, keep damaged or unchecked stock on hold so it cannot be sold, and record what was done about it.
 section: inventory
 order: 8
-updated: 2026-12-22
+updated: 2026-12-23
 ---
 
 The **Quality** page is for businesses that check goods before they sell them. Goods on hold stay in your stock at cost, but they can't be sold, delivered, transferred, used in production or picked.
@@ -44,7 +44,7 @@ Tap **Decide** to:
 
 - **Release** the goods: they can be sold again. To send them back to the supplier, release them first, then make a debit note.
 - Change between **On hold** and **Damaged**.
-- **Move to quarantine**: a stock transfer to a quarantine location.
+- **Move to quarantine**: a stock transfer to a quarantine location. If that move goes into or out of a VAT Designated Zone and the UAE pack is on, enter the customs declaration number too.
 - **Write off**: a stock adjustment takes them out of stock at cost.
 
 You can do this for part of the quantity.

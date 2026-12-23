@@ -79,7 +79,7 @@ For food, medicine, cosmetics and other goods with dates:
 3. On a **purchase invoice**, tap **Add lots** under the item and enter the lot number, expiry date and quantity printed on the goods. One line can hold several lots; together they must equal the line quantity.
 4. On a **sales invoice**, tap **Lots** and then **Fill earliest expiry first**. Manager takes the lots that expire soonest and skips expired ones. A lot that has expired cannot be sold.
 
-Lots also go on credit and debit notes, stock adjustments and stock transfers. A lot keeps the expiry date it was first given, and no lot can go below zero at a location.
+Lots also go on credit and debit notes, stock adjustments and stock transfers. A lot keeps the expiry date it was first given, and no lot can go below zero at a location. If a lot is refused (expired, on hold or not enough left), nothing is saved: pick another lot and save again.
 
 **Stock by lot** on the warehouse page shows each lot, its expiry, the days left and the quantity at each location. "No lot" is stock that was bought or counted before you started entering lots.
 
