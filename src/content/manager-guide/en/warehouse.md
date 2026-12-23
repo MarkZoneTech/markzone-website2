@@ -21,6 +21,7 @@ The **Warehouse (WMS)** page is for businesses that run a real warehouse. It sho
 - **Bin limits and storage temperature**: limits for each bin, bins kept for one item, suggested put-away, and the [temperature log](/manager-guide/temperature).
 - **Food, medicine and controlled items**: lots taken by earliest expiry, halal kept apart, food labels, medicine packs and a register for controlled items. See [Food, halal and controlled items](/manager-guide/food) and [Medicines and GS1 codes](/manager-guide/gs1).
 - **Goods held for others**: consignment and storage goods, kept apart from your own stock. See [Goods held for others](/manager-guide/owner-stock).
+- **Tools and equipment**: who has your own tools and when they come back. See [Tools and equipment](/manager-guide/tools).
 
 ## Make bins in one step
 
@@ -84,11 +85,13 @@ Lots also go on credit and debit notes, stock adjustments and stock transfers. A
 
 ## Lots and stock age
 
-Open **Inventory → Lots and stock age**. It has three tabs:
+Open **Inventory → Lots and stock age**. It has these tabs:
 
 - **Near expiry**: lots in stock that expire within the days you pick (7 to 180), at one location or all. Expired lots are marked red. Sell them first, write them off with a stock adjustment, or return them to the supplier with a debit note. The dashboard shows an alert when any lot expires within 30 days.
 - **Recall by lot**: pick a lot to see the supplier it came from, every move between locations, and every customer who bought it, less what they returned. **Download CSV** gives you the customer list to contact.
 - **Stock ageing**: how old your stock is, in six bands from 0–30 days to over a year, with its value. Age is counted first in, first out. Pick a location or an "as at" date if you need to. This tab works even without lot numbers.
+- **Fast and slow movers**: what left your stock between two dates, by cost or by how often. Class A items make up the first 80%, B the next 15% and C the rest; "Not moving" had nothing go out. **Make count plans** makes a repeating [stock count](/manager-guide/stock-counts) for each class: fast items every month, medium every 3 months, slow and not moving every 6 months. Tap it again later to refresh the items in the plans.
+- **Old stock value**: stock older than 180, 270 or 365 days, and stock whose selling price is below its cost. The price is the last sale before VAT, or the price on the item if it was never sold. Type your own estimate if you know better, and add your costs to sell as a percentage. **Below cost by** shows how much the stock may be worth less than you paid. Manager posts nothing: agree the write-down with your accountant and record it with a journal entry.
 
 ## Warehouse mode (phone screens)
 
