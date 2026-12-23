@@ -3,7 +3,7 @@ title: Payroll reports
 description: "Run payroll reports in MarkZone Manager: employee balances and statements, payslip summary, gratuity and leave salary, and the WPS salary file."
 section: payroll
 order: 7
-updated: 2026-12-17
+updated: 2026-12-23
 ---
 
 Payroll reports show what you owe each employee, their end-of-service figures, and make the WPS salary file for your bank.
@@ -39,6 +39,24 @@ The tab compares the figures with **In the books** and shows what is **To post**
 5. Tap **Download SIF** and upload the file to your bank.
 
 Check the file format with your bank before the first use.
+
+### Check the file before you upload it
+
+This part, and the wages box below, belong to **Business extras**. If you don't see them, ask MarkZone to switch them on.
+
+- The tab checks the file and lists each mistake in plain words, such as a wrong IBAN, an employee listed twice or a total that doesn't add up.
+- If your bank asks for variable pay lines, turn on **Add variable pay lines (EVP), if your bank asks for them**.
+- To check a file you made somewhere else, tap **Choose a SIF file** under **Check another file**. The file stays on your device.
+
+The check follows the published file guides. Your bank can have its own extra rules, so its answer is the final one.
+
+## When wages are due
+
+The wages of a month are due on the 1st of the next month, and an employer counts as compliant when at least 85% of the total wages due is transferred by then. Source: [MOHRE Ministerial Resolution No. 340 of 2026](https://www.mohre.gov.ae/assets/download/1f19ab7b/Ministerial%20Resolution%20No.%200340%20of%202026.pdf.aspx), Articles 1 and 2, in force from 1 June 2026.
+
+A box on the dashboard shows the month, the due date, how much is paid and how many employees have no payslip. It appears 7 days before the due date and stays until the month is fully paid. People need the right to see payroll reports. An owner or admin can switch it off in the **WPS salary file** tab.
+
+The box counts payslips and payments recorded in the app. It doesn't know about a transfer you haven't recorded.
 
 ## Tips
 

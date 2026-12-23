@@ -3,7 +3,7 @@ title: Late payment fees
 description: Charge customers a monthly percentage or a fixed fee on overdue invoices in MarkZone Manager, with grace days, in one new invoice for each customer.
 section: sales
 order: 8
-updated: 2026-12-16
+updated: 2026-12-23
 ---
 
 Late payment fees charge interest or a fixed fee on overdue sales invoices. The app makes one new invoice for each customer, with one line for each overdue invoice.
@@ -27,5 +27,6 @@ Late payment fees charge interest or a fixed fee on overdue sales invoices. The 
 
 ## Tips
 
+- To remind customers before you charge them, see [Payment reminders](/manager-guide/payment-reminders).
 - Write your late payment terms in **Notes / terms (printed)** on your invoices, so customers know before they are charged.
 - Open each new fee invoice and send it to the customer with **WhatsApp**.

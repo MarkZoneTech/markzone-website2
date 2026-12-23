@@ -3,7 +3,7 @@ title: Message templates
 description: Write the WhatsApp and email text MarkZone Manager uses when you send an invoice, quote or statement, in English and Arabic, with placeholders.
 section: settings
 order: 10
-updated: 2026-12-17
+updated: 2026-12-23
 ---
 
 Message templates are the text used when you send a document by WhatsApp or email. Write them once, and every message uses them.
@@ -17,6 +17,10 @@ Message templates are the text used when you send a document by WhatsApp or emai
    - `{customer}`, `{reference}`, `{date}`, `{due_date}`
    - `{total}`, `{balance}`, `{business}`
 5. Tap **Save**.
+
+## Payment reminders
+
+With **Business extras** on, the list also has **Payment reminder**. Its placeholders are `{customer}`, `{business}`, `{invoices}`, `{total}` and `{count}`. `{invoices}` becomes the list of invoices with their links. See [Payment reminders](/manager-guide/payment-reminders).
 
 ## Tips
 
