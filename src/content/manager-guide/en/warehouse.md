@@ -95,7 +95,7 @@ Open **Inventory → Lots and stock age**. It has these tabs:
 
 ## Warehouse mode (phone screens)
 
-Turn on **Warehouse mode** in the settings. A new menu item **Warehouse mode** opens big buttons for staff on a phone: **Receive**, **Pick**, **Transfer**, **Returns**, **Count**, **Bins**, **Stock** and **Log**.
+Turn on **Warehouse mode** in the settings. A new menu item **Warehouse mode** opens big buttons for staff on a phone: **Receive**, **Pick**, **Transfer**, **Returns**, **Count**, **Bins**, **Stock**, **Log** and **Offline**.
 
 ### Receive goods against a purchase order
 
@@ -161,6 +161,19 @@ If part of a line goes another way, tap **Split**. Tap **Receive**. From an invo
 ### Movement log
 
 **Log** shows every change in stock, newest first: documents saved, changed or deleted, and every move between bins, with the user, the time and the device (phone, tablet, computer or desktop app). Filter by dates, item or location. Moves made before the log started show as "before the log started".
+
+### Work with no signal (offline mode)
+
+For stores and cold rooms where the signal drops. It is a switch on each phone, off at first.
+
+1. While there is a signal, open **Warehouse mode → Offline** and turn on **Offline mode on this phone**. Wait until you see **Last updated**.
+2. Carry on working when the signal drops. You can receive orders, carry on pick lists already started, ship and receive transfers, and fill in stock counts. Tiles that need a signal turn pale.
+3. Each step is saved on the phone. A yellow bar shows how many are waiting to be sent.
+4. When the signal is back, they are sent by themselves, in order. Each one is saved once, even if the signal drops halfway. **Send now** sends them at once.
+
+If a step can't be saved, for example the order was deleted or a transfer is more than the stock at that location, the bar turns red. Open **Offline** to see the reason, then tap **Send again** or **Delete**. Look at it soon: until then the goods are not recorded.
+
+The phone keeps orders, items and prices you may see for up to 7 days. Signing out removes them. Steps not sent yet stay on that phone until the same person signs in again, so use offline mode only on a phone you trust. Starting a new pick list, customer returns, bins and posting a count need a signal.
 
 ### Put-away rules
 
