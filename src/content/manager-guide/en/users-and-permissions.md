@@ -52,6 +52,8 @@ The person opens the link and sets their password. See [Sign in and set your pas
 
 4. Tap **Save**.
 
+A menu group, such as **Banking**, is hidden when the user has no access to any page in it.
+
 For a field technician, tap **Make technician**: they see only their own jobs, with no prices.
 
 ## Status and changes
