@@ -3,7 +3,7 @@ title: Items
 description: Set up products and services in MarkZone Manager as stock items, services or kits, with prices, VAT codes, costing method, markup and serial numbers.
 section: inventory
 order: 1
-updated: 2026-12-19
+updated: 2026-12-23
 ---
 
 Items are the products and services you buy and sell. Picking an item on a quote, invoice or order fills in its description, price, account and VAT for you.
@@ -82,7 +82,7 @@ Sell one product in several sizes or colours? Make it once and let the app make 
 ## Groups, duplicates and changes
 
 - **Item groups** on the item list adds, renames or removes groups.
-- **Find & merge** finds items with the same name or code. Choose the one to keep; the others move into it with their documents, stock and prices. This cannot be undone.
+- **Find & merge** finds items with the same name or code. Choose the one to keep; the others move into it with everything they have: documents, stock, lots, bin places, holds, barcodes, units, prices and files. This cannot be undone. Manager stops the merge and tells you why when it would make your stock wrong, for example when a carton holds 12 on one item and 24 on the other.
 - An item used on documents cannot be deleted. Make it **Inactive** instead.
 - To change many items at once, for example prices, use **Batch update**.
 
