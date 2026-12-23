@@ -65,7 +65,7 @@ Advance payments and retention billing have their own rules in Appendix 5 of the
 
 ## Where MarkZone Manager fits
 
-MarkZone Manager already holds customers, suppliers and items together, with a TRN validity check and bilingual UAE tax invoices. It supports UAE e-invoicing (PINT-AE) through an accredited service provider. [Message us on WhatsApp](https://wa.me/971506552181) and we will walk through your data with you. Next, read [what happens if something goes wrong](/blog/uae-e-invoicing-fines-records-corrections).
+MarkZone Manager already holds customers, suppliers and items together, with a TRN format check and bilingual UAE tax invoices. It supports UAE e-invoicing (PINT-AE) through an accredited service provider. [Message us on WhatsApp](https://wa.me/971506552181) and we will walk through your data with you. Next, read [what happens if something goes wrong](/blog/uae-e-invoicing-fines-records-corrections).
 
 ## Sources
 

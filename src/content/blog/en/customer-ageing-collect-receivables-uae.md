@@ -50,7 +50,7 @@ When a customer pays several invoices at once, record the **receipt against seve
 
 This is the step that stops the problem growing.
 
-Decide how much credit each customer can have, and set a **credit limit**. When the limit is reached, new orders wait until the old balance is paid. MarkZone Manager supports **credit limits**, **retention** and **late fees**, so your terms are written into the system, not just into a conversation.
+Decide how much credit each customer can have, and set a **credit limit**. When the limit is reached, you can hold new orders until the old balance is paid. MarkZone Manager supports **credit limits**, with a warning when an invoice goes over the limit, **retention** and **late fees**, so your terms are written into the system, not just into a conversation.
 
 Be fair and consistent. Tell customers your terms at the start, so nobody is surprised.
 
