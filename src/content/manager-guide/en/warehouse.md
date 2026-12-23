@@ -3,7 +3,7 @@ title: Warehouse (WMS)
 description: Switch on bins in MarkZone Manager, make hundreds of bin locations in one step, and set the UAE zone type of each warehouse.
 section: inventory
 order: 7
-updated: 2026-12-22
+updated: 2026-12-23
 ---
 
 The **Warehouse (WMS)** page is for businesses that run a real warehouse. It shows only when the warehouse module is switched on for your business. Your stock totals per location never change here: bins are places inside a location.
@@ -11,7 +11,7 @@ The **Warehouse (WMS)** page is for businesses that run a real warehouse. It sho
 ## Settings
 
 - **Bins**: places inside a location, such as aisle, rack, shelf and bin. After switching this on, switch on bins for each location that needs them.
-- **UAE pack**: the zone type of each warehouse (mainland, designated zone, free zone, customs bonded, excise designated zone). More UAE details come with it later (HS codes, country of origin).
+- **UAE pack**: the zone type of each warehouse (mainland, designated zone, free zone, customs bonded, excise designated zone). It also adds the HS code and country of origin, customs details and the excise mark. See [Customs and excise goods](/manager-guide/customs).
 - **Batches and expiry**: lot numbers and expiry dates (see below).
 - **Warehouse mode**: simple phone screens for warehouse staff (see below).
 - **Receipts add stock**: goods received in Warehouse mode go into stock at once (see below).
