@@ -25,7 +25,12 @@ Documents of that type, at or above the amount, saved by users who can't approve
 
 A waiting document shows a notice that it is not posted yet. A rejected one shows the reason. The user changes it and saves it to send it again.
 
+In the lists of journal entries, transfers, expense claims, stock adjustments and contras, a waiting document carries the sign **Waiting for approval**.
+
+A [contra](/manager-guide/contra) is a receipt and a payment. Approving or rejecting one decides both. A rejected contra is deleted and made again.
+
 ## Tips
 
+- For stock adjustments, use 0 under **From amount**. An adjustment has no amount when it is saved, so a higher number never stops one.
 - With **Business extras**, this page also shows [sales stopped by credit control](/manager-guide/credit-control) and [purchase requests](/manager-guide/purchase-requests).
 - Give the "Approvals" permission in [Users and permissions](/manager-guide/users-and-permissions).

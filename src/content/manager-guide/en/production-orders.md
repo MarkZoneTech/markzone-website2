@@ -20,6 +20,21 @@ A production order makes a stock item from other stock items, for example a perf
 
 If you made this item before, tap **Fill from the last order**. The components come back, with the quantities adjusted to the number you make now.
 
+## Save a recipe
+
+A recipe keeps the components of one batch, so you don't type them each time. It is part of **Business extras**.
+
+1. Open **Inventory**, then **Recipes**, and tap **New recipe**.
+2. Choose the **Item made** and type how much **One batch makes**.
+3. Add the components for one batch. Optional: add extra costs, such as labour.
+4. Tap **Save**.
+
+You can also fill in a production order and tap **Save as recipe**.
+
+On a new production order, choose the item, type the quantity, then tap **Use recipe**. The components and extra costs fill in for that quantity. If you change the quantity later, tap **Use recipe** again. An item can have more than one recipe, and you pick the one you want.
+
+Changing a recipe doesn't change orders you already made.
+
 ## Take a set apart
 
 Use this to break a set, a bundle or a returned item back into parts you can sell.
@@ -36,7 +51,6 @@ The cost is split by the value of the parts. Example: a set that cost AED 400 gi
 ## Good to know
 
 - Production orders don't ask for lot numbers or expiry dates.
-
 - The item made and its components must all be stock items.
 - If a component's cost changes later, for example a late purchase invoice, the cost of the item made follows automatically.
 

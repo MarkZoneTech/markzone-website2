@@ -3,7 +3,7 @@ title: VAT returns
 description: Prepare your UAE VAT201 return in MarkZone Manager from posted documents, check each box, add adjustments, mark it as filed and lock the period.
 section: vat
 order: 1
-updated: 2026-12-17
+updated: 2026-12-23
 ---
 
 The VAT returns page fills in the VAT201 boxes for a tax period from your posted documents. You check the figures, then file the return yourself on EmaraTax and mark it as filed here.
@@ -59,3 +59,4 @@ If you are an admin, **Lock transactions up to the end of this period** is ticke
 
 - Only a draft return can be deleted.
 - Before filing, compare the boxes with the VAT reports in Reports.
+- If the FTA asks for an audit file, see [FTA audit file](/manager-guide/audit-file).
