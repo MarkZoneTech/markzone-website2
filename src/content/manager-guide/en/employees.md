@@ -3,7 +3,7 @@ title: Employees
 description: Add your staff to MarkZone Manager with their salary structure, joining date, WPS details, annual leave, air ticket and end-of-service gratuity terms.
 section: payroll
 order: 1
-updated: 2026-12-17
+updated: 2026-12-23
 ---
 
 Each employee holds the details payroll needs: who they are, how they are paid, their monthly salary structure, and their leave and gratuity terms.
@@ -28,6 +28,10 @@ Set up your payslip items first, such as Basic salary and Housing. The salary st
 Type the **Leaving date**. The last payslip is worked out pro rata to that date. The employee's gratuity and leave salary show in [Payroll reports](/manager-guide/payroll-reports).
 
 An employee used on payslips can't be deleted. Make them **Inactive** instead.
+
+## Leave and documents
+
+With Business extras switched on, choose the employee's **Manager** and **App user** here, for leave requests. See [Leave](/manager-guide/leave) and [Employee documents](/manager-guide/employee-documents).
 
 ## Tips
 

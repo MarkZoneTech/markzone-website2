@@ -3,7 +3,7 @@ title: Payslip items
 description: Set up payslip earnings, deductions and employer contributions in MarkZone Manager, with formulas for absences, and set your weekends and public holidays.
 section: payroll
 order: 6
-updated: 2026-12-17
+updated: 2026-12-23
 ---
 
 Payslip items are the lines on a payslip, such as Basic salary, Housing, an absence deduction or a pension contribution. Each item posts to its own account.
@@ -39,6 +39,7 @@ An item can have a **Formula** instead of a fixed amount, for example `basic * 2
 | present_days | Days with a punch, plus weekends and public holidays |
 | working_days | Days that are not weekends or holidays |
 | absent_days | Working days with no punch |
+| annual_leave_days, unpaid_leave_days | Approved [leave](/manager-guide/leave) days in the pay period (Business extras) |
 | attended_hours | Hours from first to last punch each day |
 
 An absence deduction can be `basic / days * absent_days`. A code already holds the amount for this payslip, pro rata for joiners and leavers, so don't divide it by days again.
