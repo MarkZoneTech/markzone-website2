@@ -3,7 +3,7 @@ title: Purchase quotes
 description: Ask suppliers for prices with a purchase quote in MarkZone Manager, compare their answers, and turn the best one into a purchase order or invoice.
 section: purchases
 order: 2
-updated: 2026-12-16
+updated: 2026-12-23
 ---
 
 A purchase quote is a request for prices you send to a supplier before you buy. It does not touch your accounts or stock. When you choose a supplier, you turn their quote into an order or an invoice without typing the lines again.
@@ -36,3 +36,4 @@ Open the quote, update the prices the supplier gave you, tap **Save**, then tap:
 ## Tips
 
 - To ask three suppliers for the same items, make the first quote, then use **Copy** and change the supplier.
+- With **Business extras**, you can [compare the quotes side by side](/manager-guide/compare-quotes).

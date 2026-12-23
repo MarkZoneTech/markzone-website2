@@ -3,7 +3,7 @@ title: Customers
 description: Add customers in MarkZone Manager with Arabic and English names, TRN, credit limit, payment terms and price list, and see each customer's balance and statement.
 section: sales
 order: 1
-updated: 2026-12-16
+updated: 2026-12-23
 ---
 
 A customer is anyone you sell to on credit or send a quote or invoice to. Each customer keeps its own balance, so you always know who owes you what.
@@ -31,7 +31,7 @@ A customer is anyone you sell to on credit or send a quote or invoice to. Each c
 | Address / Address (Arabic), Emirate | Printed on invoices |
 | Currency | The currency of this customer's invoices, receipts and statements. It cannot change once the customer has documents |
 | Payment terms (days) | Sets the due date of new invoices |
-| Credit limit | A warning shows when a new invoice takes the balance over this limit |
+| Credit limit | A warning shows when a new invoice takes the balance over this limit. With **Business extras** you can also [stop the sale](/manager-guide/credit-control) |
 | Price list | Prices used when you pick an item on this customer's documents. Leave it on **Standard prices** to use each item's sales price |
 | Notes | Internal notes, not printed |
 | Inactive | Hides the customer from lists without deleting their history |

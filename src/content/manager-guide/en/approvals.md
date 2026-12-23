@@ -3,7 +3,7 @@ title: Approvals
 description: Make documents above an amount wait for an administrator's approval in MarkZone Manager before they are posted, then approve or reject them.
 section: settings
 order: 18
-updated: 2026-12-17
+updated: 2026-12-23
 ---
 
 Approvals make some documents wait for a manager before they reach the accounts, for example purchase invoices above AED 10,000.
@@ -27,4 +27,5 @@ A waiting document shows a notice that it is not posted yet. A rejected one show
 
 ## Tips
 
+- With **Business extras**, this page also shows [sales stopped by credit control](/manager-guide/credit-control) and [purchase requests](/manager-guide/purchase-requests).
 - Give the "Approvals" permission in [Users and permissions](/manager-guide/users-and-permissions).
