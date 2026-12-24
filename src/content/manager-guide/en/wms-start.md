@@ -38,5 +38,5 @@ The home page shows a short list until your first stock movement. Do it in this 
 
 ## Tips
 
-- You use another accounting program? See [Stock journal and Zoho Books](/manager-guide/stock-journal).
+- You use another accounting program? See [Stock journal, Zoho Books and Xero](/manager-guide/stock-journal).
 - You want accounting too? Ask MarkZone to move you to MarkZone Manager. Your stock and history stay as they are.

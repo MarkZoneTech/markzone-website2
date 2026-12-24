@@ -1,6 +1,6 @@
 ---
-title: Stock journal and Zoho Books
-description: Use MarkZone WMS with another accounting program. Send one stock journal a month to Zoho Books, or download it as a file.
+title: Stock journal, Zoho Books and Xero
+description: Use MarkZone WMS with another accounting program. Send one stock journal a month to Zoho Books or Xero, or download it as a file.
 section: inventory
 order: 8
 updated: 2026-12-24
@@ -30,15 +30,28 @@ Under each journal you see the stock value on its last day. It is the same figur
 
 Journals arrive as drafts, so your accountant can look at them first. Switch on **Post the journals at once** if you do not need that step.
 
+## Connect Xero
+
+1. Under **Your program** choose **Xero**, press **Connect Xero**, sign in at Xero and allow the company. It must use the same currency as this business.
+2. Choose one journal per month or per day, and the first day to send, as for Zoho Books.
+3. Choose an account in Xero for each line. First add two accounts in Xero:
+   - an asset account such as "Warehouse stock". Do not use the inventory account of items that Xero tracks itself.
+   - an equity account such as "Opening stock", if you entered opening stock here. Xero's own Retained Earnings does not accept journals.
+4. Switch on **Send the journals automatically**, or press **Send now**.
+
+Bank accounts and Xero's own system accounts, such as Accounts Receivable, do not accept journals, so they are not in the list. In Xero you find our journals under manual journals. The narration starts with **MZ-**. If a journal is taken back, a draft shows as deleted and a posted one as voided.
+
+You can connect one program at a time. To change it, press **Disconnect**, then **Start again**.
+
 ## Work with your accountant
 
 - Enter supplier bills for goods to the account you chose for **Goods received not invoiced**, not to purchases. The bill then clears what the receipt added.
-- Keep stock tracking for items off inside Zoho Books. If both programs count the stock, it is counted twice.
-- Do not change these journals in Zoho Books. Correct the stock movement here; the same journal is corrected the next time.
+- Keep stock tracking for items off inside Zoho Books or Xero. If both programs count the stock, it is counted twice.
+- Do not change these journals in the other program. Correct the stock movement here; the same journal is corrected the next time.
 
 ## Customers and suppliers
 
-Switch on **Bring customers and suppliers from Zoho Books** to read them once a day. New ones are added. For the ones you already have, only empty details are filled in.
+Switch on **Bring customers and suppliers** to read them once a day. New ones are added. For the ones you already have, only empty details are filled in. Xero marks a contact as customer or supplier after its first invoice or bill, so a new contact arrives after that.
 
 ## Another accounting program
 
@@ -46,6 +59,6 @@ Press **Download CSV**. The file has one row for each account and period: date, 
 
 ## If something is not sent
 
-The reason is written on the page and on the journal. The usual ones: an account is not chosen yet, the period is locked in Zoho Books, or Zoho asks you to connect again.
+The reason is written on the page and on the journal. The usual ones: an account is not chosen yet, the period is locked in the other program, or it asks you to connect again.
 
-**Disconnect** stops the sending. Journals already in Zoho Books stay there. Use **Start again** only to connect a different company.
+**Disconnect** stops the sending. Journals already sent stay there. Use **Start again** only to connect a different company or program.
