@@ -6,7 +6,7 @@ order: 1
 updated: 2026-12-16
 ---
 
-MarkZone Manager accounts are created by MarkZone or by the owner of your business. There is no public sign-up page: you start from an **invitation link**.
+MarkZone Manager accounts are created by MarkZone or by the owner of your business. There is no public sign-up page: you start from an **invitation link**. For the warehouse program on its own, see [Open a MarkZone WMS account](/manager-guide/wms-start).
 
 ## Before you start
 
