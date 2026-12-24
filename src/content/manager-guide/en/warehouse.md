@@ -22,6 +22,8 @@ The **Warehouse (WMS)** page is for businesses that run a real warehouse. It sho
 - **Food, medicine and controlled items**: lots taken by earliest expiry, halal kept apart, food labels, medicine packs and a register for controlled items. See [Food, halal and controlled items](/manager-guide/food) and [Medicines and GS1 codes](/manager-guide/gs1).
 - **Goods held for others**: consignment and storage goods, kept apart from your own stock. See [Goods held for others](/manager-guide/owner-stock).
 - **Tools and equipment**: who has your own tools and when they come back. See [Tools and equipment](/manager-guide/tools).
+- **Waves and couriers**: pick many orders in one walk (see **Waves** below). Part of the larger warehouse plans.
+- **Which bin to empty first**: when an item sits in more than one bin, choose the first one on the walk, the oldest stock, the newest stock, the fullest bin (fewer stops) or the bin with the least (to empty it).
 
 ## Make bins in one step
 
@@ -95,7 +97,7 @@ Open **Inventory → Lots and stock age**. It has these tabs:
 
 ## Warehouse mode (phone screens)
 
-Turn on **Warehouse mode** in the settings. A new menu item **Warehouse mode** opens big buttons for staff on a phone: **Receive**, **Pick**, **Transfer**, **Returns**, **Count**, **Bins**, **Stock**, **Log** and **Offline**.
+Turn on **Warehouse mode** in the settings. A new menu item **Warehouse mode** opens big buttons for staff on a phone: **Receive**, **Pick**, **Waves** (when switched on), **Transfer**, **Returns**, **Count**, **Bins**, **Stock**, **Log** and **Offline**.
 
 ### Receive goods against a purchase order
 
@@ -124,6 +126,21 @@ With it on, the goods go into stock when they arrive, at the purchase order pric
 4. Enter the packages and weight (Manager suggests the weight from the items), then tap **Finish and pack**.
 
 Finishing takes the goods out of their bins and makes the delivery note with what you really picked. Anything you couldn't find stays on the order for a later pick list. Print the **Packing slip** (English and Arabic, no prices) for the box, and the delivery note for the customer to sign.
+
+Two open pick lists never send people to the same pieces: what one list will take is left out of the next.
+
+### Waves: many orders in one walk
+
+Turn on **Waves and couriers** in the settings. Add your **Couriers** there, with the time each one leaves.
+
+1. Open **Warehouse mode → Waves → New wave**. Choose the orders: by courier, by date, or by looking for a customer. **Late** marks orders whose day is over or whose courier has already left today. **Not enough stock** marks orders you can't fill completely.
+2. With orders selected, you can set their courier and **Ship by** date in one go.
+3. Choose how to pick. **Into totes**: every order gets a numbered tote or box, and the screen says which tote each piece goes into. **All together**: pick everything first, then the screen shows what goes to each order.
+4. Tap **Make the wave**, then walk and scan as with a pick list. Two people can work in the same wave: each one's **Save** sends only what they picked.
+5. Tap **Finish the wave**. Every order gets its own delivery note. Orders with nothing picked go back to the queue. If one order can't be finished, the others still are, and the screen tells you why.
+6. **Print all packing slips** prints one page per order.
+
+A wave holds up to 100 orders and leaves from one location. You can take one order out, or cancel the wave: its open orders go back to the queue.
 
 ### Transfers on the road
 
@@ -168,13 +185,13 @@ If part of a line goes another way, tap **Split**. Tap **Receive**. From an invo
 For stores and cold rooms where the signal drops. It is a switch on each phone, off at first.
 
 1. While there is a signal, open **Warehouse mode → Offline** and turn on **Offline mode on this phone**. Wait until you see **Last updated**.
-2. Carry on working when the signal drops. You can receive orders, carry on pick lists already started, ship and receive transfers, and fill in stock counts. Tiles that need a signal turn pale.
+2. Carry on working when the signal drops. You can receive orders, carry on pick lists and waves already started, ship and receive transfers, and fill in stock counts. Tiles that need a signal turn pale.
 3. Each step is saved on the phone. A yellow bar shows how many are waiting to be sent.
 4. When the signal is back, they are sent by themselves, in order. Each one is saved once, even if the signal drops halfway. **Send now** sends them at once.
 
 If a step can't be saved, for example the order was deleted or a transfer is more than the stock at that location, the bar turns red. Open **Offline** to see the reason, then tap **Send again** or **Delete**. Look at it soon: until then the goods are not recorded.
 
-The phone keeps orders, items and prices you may see for up to 7 days. Signing out removes them. Steps not sent yet stay on that phone until the same person signs in again, so use offline mode only on a phone you trust. Starting a new pick list, customer returns, bins and posting a count need a signal.
+The phone keeps orders, items and prices you may see for up to 7 days. Signing out removes them. Steps not sent yet stay on that phone until the same person signs in again, so use offline mode only on a phone you trust. Starting a new pick list or wave, customer returns, bins and posting a count need a signal.
 
 ### Put-away rules
 
