@@ -5,8 +5,8 @@
 /products/oxpos                            /oxpos            301
 /software/zainaapp                         /zainaapp         301
 /products/zainaapp                         /zainaapp         301
-/software/markzone-manager                 /                 301
-/products/markzone-manager                 /                 301
+/software/markzone-manager                 /markzone-manager 301
+/products/markzone-manager                 /markzone-manager 301
 /hardware                                  /                 301
 /products/hardware                         /                 301
 /products/bundle                           /                 301

@@ -4,12 +4,12 @@ import PageHero from '../../components/PageHero.astro';
 import Cta from '../../components/Cta.astro';
 import { SITE } from '../../data/site';
 const items = [
-  { name: 'MadaPOS', for: 'مطاعم وكافيهات', slug: 'madapos' },
-  { name: 'AqarOS', for: 'مكاتب العقارات', slug: 'aqaros' },
+  { name: 'MadaPOS', for: 'نظام كاشير للمطاعم والكافيهات', slug: 'madapos' },
+  { name: 'AqarOS', for: 'برنامج إدارة عقارات لمكاتب العقارات', slug: 'aqaros' },
 ];
 ---
-<Base lang="ar" title="قريباً: MadaPOS و AqarOS | ماركزون تكنولوجي" description="تطبيقات جديدة من ماركزون قريباً: MadaPOS للمطاعم والكافيهات، وAqarOS لمكاتب العقارات في الإمارات. سجل اهتمامك على الواتساب." alternate={{ en: '/coming-soon', ar: '/ar/coming-soon' }}>
-  <PageHero lang="ar" eyebrow="قريباً" title="تطبيقات جديدة في الطريق" lead="نسوي تطبيق لكل مجال. وهذي اللي بعدها." crumb={[{ href: '/ar/coming-soon', label: 'قريباً' }]} />
+<Base lang="ar" title="برنامج مطاعم وبرنامج عقارات قريباً | MadaPOS و AqarOS" description="تطبيقات جديدة من ماركزون قريباً: MadaPOS نظام كاشير للمطاعم والكافيهات، وAqarOS برنامج إدارة عقارات للمكاتب في الإمارات. سجل اهتمامك على الواتساب." alternate={{ en: '/coming-soon', ar: '/ar/coming-soon' }}>
+  <PageHero lang="ar" eyebrow="قريباً" title="برنامج مطاعم وبرنامج عقارات في الطريق" lead="نسوي تطبيق لكل مجال. وهذي اللي بعدها." crumb={[{ href: '/ar/coming-soon', label: 'قريباً' }]} />
   <section class="section">
     <div class="wrap soon">
       {items.map((i) => (

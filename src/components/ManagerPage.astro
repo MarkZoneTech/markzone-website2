@@ -4,15 +4,19 @@ import Faq from './Faq.astro';
 import Cta from './Cta.astro';
 import { SITE } from '../data/site';
 import { MANAGER } from '../data/manager';
+import { MANAGER_FEATURES } from '../data/manager-features';
+import { MANAGER_PLANS } from '../data/manager-plans';
+import FeatureGroups from './FeatureGroups.astro';
+import PlanTable from './PlanTable.astro';
 import { MANAGER_DESKTOP as DL } from '../data/downloads';
 import logoEn from '../assets/manager/logo-en-reversed.svg?raw';
 
-const icons = import.meta.glob('../assets/manager/*.svg', { query: '?raw', import: 'default', eager: true }) as Record<string, string>;
-const ICONS = ['dashboard', 'sales', 'customers', 'purchases', 'banking', 'inventory', 'tax-codes', 'payroll', 'quote', 'reports', 'settings', 'lock'].map((n) => icons[`../assets/manager/${n}.svg`]);
 
 interface Props { lang: 'en' | 'ar' }
 const { lang } = Astro.props;
 const t = MANAGER[lang];
+const groups = MANAGER_FEATURES[lang];
+const plans = MANAGER_PLANS[lang];
 const pre = lang === 'ar' ? '/ar' : '';
 const url = `${SITE.url}${pre}/markzone-manager`;
 const waHref = `${SITE.whatsapp}?text=${encodeURIComponent(t.wa)}`;
@@ -26,7 +30,8 @@ const schema = [
   {
     '@context': 'https://schema.org', '@type': 'SoftwareApplication', name: 'MarkZone Manager', applicationCategory: 'BusinessApplication',
     operatingSystem: 'Web, Windows', downloadUrl: DL.url, description: t.seoDesc, url, inLanguage: lang === 'ar' ? 'ar-AE' : 'en-AE', image: `${SITE.url}${ogImage}`,
-    offers: { '@type': 'Offer', price: '2000', priceCurrency: 'AED', description: `${t.priceNote}, ${t.renewal}` },
+    featureList: groups.map((g) => g.h),
+    offers: plans.plans.map((p) => ({ '@type': 'Offer', name: p.name, price: p.price!.replace(',', ''), priceCurrency: 'AED', description: `${p.name}: ${p.price} ${p.unit ?? plans.unit}, ${p.after}. ${plans.vat}` })),
     publisher: { '@id': `${SITE.url}/#business` },
   },
   { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
@@ -42,7 +47,8 @@ const schema = [
         <nav class="crumb" aria-label="Breadcrumb"><a href={pre || '/'}>{t.home}</a><span>/</span><span aria-current="page">MarkZone Manager</span></nav>
         <div class="mlogo" dir="ltr" set:html={logo} />
         <p class="badge">{t.badge}</p>
-        <h1>MarkZone Manager<span>{t.sub}</span></h1>
+        <h1>{t.h1}</h1>
+        <p class="mhero__sub">{t.sub}</p>
         <p class="mhero__lead">{t.lead}</p>
         <div class="mhero__ctas">
           <a class="btn btn--cta" href={waHref} rel="noopener">{t.cta}</a>
@@ -69,13 +75,6 @@ const schema = [
     <div class="wrap">
       <div class="section-head"><span class="eyebrow">{t.prob_e}</span><h2>{t.prob_h}</h2></div>
       <ul class="pains">{t.probs.map((p) => <li>{p}</li>)}</ul>
-    </div>
-  </section>
-
-  <section class="section section--muted" id="features">
-    <div class="wrap">
-      <div class="section-head"><span class="eyebrow">{t.mod_e}</span><h2>{t.mod_h}</h2></div>
-      <div class="mods">{t.modules.map(([h, d], i) => <article><span class="ic" aria-hidden="true" set:html={ICONS[i]} /><h3>{h}</h3><p>{d}</p></article>)}</div>
     </div>
   </section>
 
@@ -144,6 +143,14 @@ const schema = [
     </div>
   </section>
 
+  <section class="section section--muted" id="features">
+    <div class="wrap">
+      <div class="section-head"><span class="eyebrow">{t.mod_e}</span><h2>{t.mod_h}</h2><p>{t.mod_p}</p></div>
+      <FeatureGroups groups={groups} navLabel={t.mod_e} />
+      <div class="wmsbox"><div><h3>{t.wms_h}</h3><p>{t.wms_p}</p></div><a class="btn btn--primary" href={`${pre}/markzone-wms`}>{t.wms_btn}</a></div>
+    </div>
+  </section>
+
   <section class="section">
     <div class="wrap cols">
       <div>
@@ -156,12 +163,6 @@ const schema = [
         <ol class="list list--num">{t.steps.map((s) => <li>{s}</li>)}</ol>
         <p class="small">{t.mig_note}</p>
       </div>
-    </div>
-  </section>
-
-  <section class="section section--muted">
-    <div class="wrap">
-      <div class="soonbox"><span class="soonbox__label">{t.einv_e}</span><h2>{t.einv_h}</h2><p>{t.einv}</p></div>
     </div>
   </section>
 
@@ -191,13 +192,8 @@ const schema = [
 
   <section class="section section--muted" id="price">
     <div class="wrap">
-      <div class="pricebox">
-        <span class="eyebrow">{t.price_e}</span><h2>{t.price_h}</h2>
-        <p class="amount">{t.price} <small>{t.aed}</small></p>
-        <p>{t.priceNote}<br /><strong>{t.renewal}</strong></p>
-        <a class="btn btn--cta" href={waHref} rel="noopener">{t.cta}</a>
-        <p class="small">{t.support}</p>
-      </div>
+      <div class="section-head"><span class="eyebrow">{t.price_e}</span><h2>{t.price_h}</h2><p>{t.price_p}</p></div>
+      <PlanTable set={plans} waBase={waHref} ask={lang === 'ar' ? 'اسأل على الواتساب' : 'Ask on WhatsApp'} />
     </div>
   </section>
 
@@ -217,8 +213,12 @@ const schema = [
   .crumb a { color: #fff; }
   .mlogo :global(svg) { height: 48px; width: auto; max-width: 240px; display: block; margin-bottom: 22px; }
   .badge { display: inline-block; font-weight: 700; font-size: 14px; background: var(--teal); color: #1a1a1a; border-radius: 999px; padding: 4px 14px; }
-  .mhero h1 { color: #fff; font-size: clamp(34px, 4.6vw, 54px); line-height: 1.12; }
-  .mhero h1 span { display: block; font-size: clamp(19px, 2.2vw, 24px); font-weight: 600; color: var(--teal-on-dark); margin-top: 10px; line-height: 1.4; }
+  .mhero h1 { color: #fff; font-size: clamp(32px, 4.2vw, 50px); line-height: 1.16; }
+  .mhero__sub { font-size: clamp(18px, 2vw, 22px); font-weight: 600; color: var(--teal-on-dark); line-height: 1.45; }
+  .wmsbox { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px 40px; background: var(--teal-tint); border-radius: var(--r-card); padding: 28px; margin-top: 24px; }
+  .wmsbox > div { flex: 1 1 420px; }
+  .wmsbox h3 { color: var(--primary); font-size: 22px; }
+  .wmsbox p { margin: 0; }
   .mhero__lead { font-size: 18px; max-width: 560px; }
   .mhero__ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
 
@@ -240,12 +240,6 @@ const schema = [
 
   .pains { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
   .pains li { border-inline-start: 4px solid var(--teal); background: var(--surface-muted); padding: 18px 22px; border-radius: var(--r-sm); }
-  .mods { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
-  .mods article { background: #fff; border: 1px solid var(--border); border-top: 4px solid var(--teal); border-radius: var(--r-card); padding: 22px; }
-  .mods h3 { color: var(--primary); font-size: 19px; }
-  .mods p { margin: 0; font-size: 15px; }
-  .ic { display: inline-grid; place-items: center; width: 48px; height: 48px; border-radius: 12px; background: var(--teal-tint); color: var(--primary); margin-bottom: 12px; }
-  .ic :global(svg) { width: 26px; height: 26px; }
   .flow { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 12px; }
   .flow li { flex: 1; min-width: 130px; text-align: center; background: var(--surface-muted); border-radius: 14px; padding: 18px 8px; border-bottom: 4px solid var(--teal); }
   .flow b { display: block; font-size: 28px; color: var(--primary); }
@@ -265,23 +259,15 @@ const schema = [
 
   .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; }
   .dlbox h2 { color: var(--primary); font-size: clamp(24px, 3vw, 32px); }
-  .cols h2, .soonbox h2, .pricebox h2 { color: var(--primary); font-size: clamp(24px, 3vw, 32px); }
+  .cols h2 { color: var(--primary); font-size: clamp(24px, 3vw, 32px); }
   .list { padding-inline-start: 22px; display: grid; gap: 8px; }
   .small { font-size: 14px; margin-top: 14px; }
-  .soonbox { max-width: 760px; margin-inline: auto; background: #fff; border-radius: var(--r-card); border-inline-start: 5px solid var(--teal); padding: 28px; box-shadow: var(--shadow); }
-  .soonbox p { margin: 0; }
-  .soonbox__label { font-weight: 700; color: var(--teal-text); }
-  .pricebox { max-width: 560px; margin-inline: auto; text-align: center; border: 1px solid var(--border); border-top: 5px solid var(--primary); border-radius: 20px; padding: 36px 24px; box-shadow: var(--shadow); }
-  .amount { font: 800 52px/1.2 var(--f-head); color: var(--price); margin: 0 0 8px; }
-  .amount small { font-size: 20px; }
-  :global([dir="rtl"]) .amount { font-family: var(--f-ar-head); }
 
   @media (max-width: 1020px) {
     .mhero__grid, .cols, .two { grid-template-columns: 1fr; gap: 32px; }
-    .mods { grid-template-columns: 1fr 1fr; }
   }
   @media (max-width: 600px) {
-    .mods, .pains { grid-template-columns: 1fr; }
+    .pains { grid-template-columns: 1fr; }
     .mhero__ctas .btn { width: 100%; }
     .paper { padding: 14px; font-size: 12px; } .paper table { font-size: 12px; }
   }

@@ -19,7 +19,7 @@ const post = z.object({
   category: z.enum(Object.keys(CATEGORIES) as [keyof typeof CATEGORIES, ...(keyof typeof CATEGORIES)[]]),
   cover: z.string().optional(),
   coverAlt: z.string().optional(),
-  product: z.enum(['oxpos', 'zainaapp', 'texpos', 'markzone-manager', 'websites', 'custom-software', 'none']).default('none'),
+  product: z.enum(['oxpos', 'zainaapp', 'texpos', 'markzone-manager', 'markzone-wms', 'websites', 'custom-software', 'none']).default('none'),
   faq: z.array(z.object({ q: z.string(), a: z.string() })).default([]),
   draft: z.boolean().default(false),
   /** Video tutorial fields (category: tutorials). */

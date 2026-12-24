@@ -11,7 +11,7 @@ faq:
   - q: "Can I set credit limits and late fees for customers?"
     a: "Yes. MarkZone Manager supports credit limits, retention and late fees, and sends bilingual UAE tax invoices by WhatsApp or your company email."
   - q: "How much does MarkZone Manager cost?"
-    a: "2,000 AED the first time, including the first year, then 500 AED per year. We also offer a free 1-hour trial on a Zoom call."
+    a: "Plans start at 2,000 AED for the first year, then 500 AED per year. We also offer a free 1-hour trial on a Zoom call."
 ---
 
 Your sales look great this month, so why is the bank account still tight? This post shows how UAE companies can use the **customer ageing report** to see who owes what, and how long they have owed it, and collect it.
@@ -70,4 +70,4 @@ Send clear invoices on the day, read the ageing report weekly, follow up with st
 
 If this helped, subscribe to our YouTube channel and follow us on Instagram **@markzone.ae** and TikTok **@markzonetech** for more business tips. And share this post with a business owner who needs it.
 
-For the basics of a tidy business, read [7 steps to organize a small business in the UAE](/blog/organize-small-business-uae-7-steps). MarkZone Manager costs 2,000 AED the first time, including the first year, then 500 AED per year. [Message us on WhatsApp](https://wa.me/971506552181) to book a free 1-hour trial on Zoom.
+For the basics of a tidy business, read [7 steps to organize a small business in the UAE](/blog/organize-small-business-uae-7-steps). MarkZone Manager plans start at 2,000 AED for the first year, then 500 AED per year. [Message us on WhatsApp](https://wa.me/971506552181) to book a free 1-hour trial on Zoom.

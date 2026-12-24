@@ -1,0 +1,178 @@
+---
+import Base from '../layouts/Base.astro';
+import Faq from './Faq.astro';
+import Cta from './Cta.astro';
+import FeatureGroups from './FeatureGroups.astro';
+import PlanTable from './PlanTable.astro';
+import { SITE } from '../data/site';
+import { WMS } from '../data/wms';
+interface Props { lang: 'en' | 'ar' }
+const { lang } = Astro.props;
+const t = WMS[lang];
+const pre = lang === 'ar' ? '/ar' : '';
+const url = `${SITE.url}${pre}/markzone-wms`;
+const waHref = `${SITE.whatsapp}?text=${encodeURIComponent(t.wa)}`;
+const bins = Array.from({ length: 18 }, (_, i) => ({ code: `${String(Math.floor(i / 6) + 1).padStart(2, '0')}-${String((i % 6) + 1).padStart(2, '0')}`, fill: [80, 100, 45, 0, 90, 60, 30, 75, 0, 100, 55, 20, 100, 65, 85, 40, 0, 70][i], now: i === 12 }));
+const paid = t.plans.plans.filter((p) => p.price);
+const schema = [
+  {
+    '@context': 'https://schema.org', '@type': 'SoftwareApplication', name: 'MarkZone WMS', ...(lang === 'ar' && { alternateName: ['مارك زون WMS', 'نظام إدارة المستودعات من ماركزون'] }),
+    applicationCategory: 'BusinessApplication', applicationSubCategory: 'Warehouse management system', operatingSystem: 'Web, Android, iOS', description: t.seoDesc, url,
+    inLanguage: lang === 'ar' ? 'ar-AE' : 'en-AE', image: `${SITE.url}/img/og-default.jpg`, featureList: t.groups.map((g) => g.h),
+    offers: paid.map((p) => ({ '@type': 'Offer', name: p.name, price: p.price!.replace(',', ''), priceCurrency: 'AED', description: `${p.name}: ${p.price} ${t.plans.unit}. ${t.plans.vat}` })),
+    publisher: { '@id': `${SITE.url}/#business` },
+  },
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: t.home, item: `${SITE.url}${pre || '/'}` },
+    { '@type': 'ListItem', position: 2, name: 'MarkZone WMS', item: url } ] },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: t.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
+];
+---
+<Base title={t.seoTitle} description={t.seoDesc} lang={lang} alternate={{ en: '/markzone-wms', ar: '/ar/markzone-wms' }} schema={schema}>
+  <section class="whero">
+    <div class="wrap whero__grid">
+      <div>
+        <nav class="crumb" aria-label="Breadcrumb"><a href={pre || '/'}>{t.home}</a><span>/</span><span aria-current="page">MarkZone WMS</span></nav>
+        <p class="whero__name" dir="ltr">MarkZone <b>WMS</b></p>
+        <h1>{t.h1}</h1>
+        <p class="whero__lead">{t.lead}</p>
+        <div class="whero__ctas">
+          <a class="btn btn--cta" href={waHref} rel="noopener">{t.cta}</a>
+          <a class="btn btn--ghost" href="#features">{t.see}</a>
+          <a class="btn btn--ghost" href="#price">{t.price}</a>
+        </div>
+      </div>
+      <figure class="mock">
+        <div class="mock__in">
+          <div class="map" aria-hidden="true">
+            <p>{t.mock.map}</p>
+            <div class="map__grid" dir="ltr">{bins.map((b) => <div class:list={['bin', b.now && 'bin--now']}><i style={`height:${b.fill}%`} /><span>{b.code}</span></div>)}</div>
+          </div>
+          <div class="phone">
+            <p class="phone__t">{t.mock.title}</p>
+            <p class="phone__s">{t.mock.pick}</p>
+            <ol>{t.mock.rows.map(([bin, item, q, done], i) => (
+              <li class:list={[done === '1' && 'ok', i === 2 && 'cur']}><b dir="ltr">{bin}</b><span>{item}</span><em dir="ltr">× {q}</em>{done === '1' && <small>{t.mock.done}</small>}</li>
+            ))}</ol>
+            <p class="phone__btn">{t.mock.next}</p>
+          </div>
+        </div>
+        <figcaption>{t.mock.note}</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head"><span class="eyebrow">{t.probE}</span><h2>{t.probH}</h2></div>
+      <div class="pairs">{t.probs.map(([h, p]) => <div><h3>{h}</h3><p>{p}</p></div>)}</div>
+    </div>
+  </section>
+
+  <section class="section section--muted">
+    <div class="wrap what">
+      <div><span class="eyebrow">{t.whatE}</span><h2>{t.whatH}</h2></div>
+      <div>{t.what.map((p) => <p>{p}</p>)}</div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head"><span class="eyebrow">{t.flowE}</span><h2>{t.flowH}</h2></div>
+      <ol class="flow">{t.flow.map(([h, p], i) => <li><b>{i + 1}</b><strong>{h}</strong><span>{p}</span></li>)}</ol>
+    </div>
+  </section>
+
+  <section class="section section--muted" id="features">
+    <div class="wrap">
+      <div class="section-head"><span class="eyebrow">{t.featE}</span><h2>{t.featH}</h2><p>{t.featP}</p></div>
+      <FeatureGroups groups={t.groups} navLabel={t.featE} />
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head"><span class="eyebrow">{t.whoE}</span><h2>{t.whoH}</h2></div>
+      <div class="pairs pairs--3">{t.who.map(([h, p]) => <div><h3>{h}</h3><p>{p}</p></div>)}</div>
+    </div>
+  </section>
+
+  <section class="section section--muted">
+    <div class="wrap">
+      <div class="section-head"><span class="eyebrow">{t.bookE}</span><h2>{t.bookH}</h2><p>{t.bookP}</p></div>
+      <div class="pairs">{t.books.map(([h, p], i) => <div><h3>{i === 1 ? <a href={`${pre}/markzone-manager`}>{h}</a> : h}</h3><p>{p}</p></div>)}</div>
+    </div>
+  </section>
+
+  <section class="section" id="price">
+    <div class="wrap">
+      <div class="section-head"><span class="eyebrow">{t.priceE}</span><h2>{t.priceH}</h2><p>{t.priceP}</p></div>
+      <PlanTable set={t.plans} waBase={waHref} ask={lang === 'ar' ? 'اسأل على الواتساب' : 'Ask on WhatsApp'} />
+    </div>
+  </section>
+
+  <Faq items={t.faq} title={t.faqH} lang={lang} />
+  <Cta lang={lang} title={t.endH} text={t.endP} />
+</Base>
+
+<style>
+  .whero { background: radial-gradient(120% 90% at 85% 10%, var(--navy-lift) 0%, var(--navy) 45%, var(--navy-deep) 100%); color: #fff; padding-block: 40px 72px; }
+  .whero__grid { display: grid; grid-template-columns: 1fr 1.05fr; gap: 48px; align-items: center; }
+  .whero__grid > * { min-width: 0; }
+  .crumb { display: flex; gap: 8px; font-size: 14px; margin-bottom: 28px; }
+  .crumb a { color: #fff; }
+  .whero__name { font: 700 26px/1.2 "Montserrat", Arial, sans-serif; margin-bottom: 16px; }
+  :global([dir="rtl"]) .whero__name { text-align: right; }
+  .whero__name b { color: var(--teal-on-dark); }
+  .whero h1 { color: #fff; font-size: clamp(32px, 4.2vw, 50px); line-height: 1.16; }
+  :global([dir="rtl"]) .whero h1 { line-height: 1.4; }
+  .whero__lead { font-size: 18px; max-width: 580px; }
+  .whero__ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+
+  .mock { margin: 0; }
+  .mock__in { display: grid; grid-template-columns: 1fr 250px; gap: 20px; align-items: center; }
+  .map { background: rgba(255, 255, 255, .08); border: 1px solid rgba(255, 255, 255, .22); border-radius: 16px; padding: 18px; }
+  .map p { margin: 0 0 12px; font-weight: 700; }
+  .map__grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 8px; }
+  .bin { position: relative; aspect-ratio: 1 / 1.35; background: rgba(0, 0, 0, .22); border-radius: 6px; overflow: hidden; display: flex; align-items: flex-end; }
+  .bin i { width: 100%; background: var(--teal); opacity: .75; }
+  .bin span { position: absolute; inset: auto 0 4px; text-align: center; font-size: 11px; font-weight: 700; color: #fff; }
+  .bin--now { outline: 3px solid var(--orange); outline-offset: 1px; }
+  .phone { background: #fff; color: var(--ink); border: 9px solid #10182b; border-radius: 32px; padding: 20px 12px 14px; font-size: 14px; }
+  .phone p { margin: 0; }
+  .phone__t { font-weight: 700; color: var(--primary); font-size: 16px; }
+  .phone__s { font-size: 13px; margin-bottom: 10px !important; }
+  .phone ol { list-style: none; margin: 0 0 12px; padding: 0; display: grid; gap: 8px; }
+  .phone li { display: grid; grid-template-columns: 1fr auto; gap: 0 8px; border: 1px solid var(--border); border-radius: 10px; padding: 8px 10px; line-height: 1.45; }
+  .phone li b { justify-self: start; color: var(--primary); }
+  .phone li span { grid-column: 1; }
+  .phone li em { grid-column: 2; grid-row: 1; font-style: normal; font-weight: 700; }
+  .phone li small { grid-column: 2; color: var(--teal-text); font-weight: 700; }
+  .phone li.ok { background: var(--surface-muted); }
+  .phone li.cur { border: 2px solid var(--orange); }
+  .phone__btn { background: var(--primary); color: #fff; border-radius: 10px; text-align: center; padding: 10px; font-weight: 700; font-size: 13px; }
+  figcaption { text-align: center; font-size: 13px; margin-top: 12px; }
+
+  .pairs { display: grid; grid-template-columns: 1fr 1fr; gap: 32px 56px; }
+  .pairs--3 { grid-template-columns: repeat(3, 1fr); }
+  .pairs h3 { font-size: 19px; color: var(--primary); margin-bottom: 6px; }
+  .pairs p { margin: 0; }
+  .what { display: grid; grid-template-columns: .8fr 1.2fr; gap: 24px 56px; font-size: 18px; }
+  .what h2 { color: var(--primary); font-size: clamp(28px, 3.4vw, 38px); }
+  .flow { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(6, 1fr); gap: 14px; }
+  .flow li { background: var(--surface-muted); border-radius: 14px; padding: 18px 16px; }
+  .flow b { display: block; font-size: 26px; line-height: 1.2; color: var(--primary); }
+  .flow strong { display: block; font-size: 17px; }
+  .flow span { font-size: 15px; }
+  @media (max-width: 1020px) {
+    .whero__grid, .what { grid-template-columns: 1fr; }
+    .flow, .pairs--3 { grid-template-columns: repeat(3, 1fr); }
+  }
+  @media (max-width: 680px) {
+    .pairs, .pairs--3 { grid-template-columns: 1fr; gap: 22px; }
+    .flow { grid-template-columns: 1fr 1fr; }
+    .whero__ctas .btn { width: 100%; }
+    .mock__in { grid-template-columns: 1fr; }
+    .phone { max-width: 290px; width: 100%; margin-inline: auto; }
+  }
+</style>

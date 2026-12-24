@@ -3,7 +3,8 @@
 export const MANAGER = {
   "en": {
     "badge": "Available now",
-    "sub": "Cloud accounting and business management for UAE companies.",
+    "h1": "Accounting software for UAE companies",
+    "sub": "MarkZone Manager: accounts, VAT, stock, payroll and contracts in one place.",
     "lead": "Sales, purchases, banking, stock, VAT, payroll and contracts in one system. Arabic and English, the new Dirham symbol, and it runs in the browser on computer, tablet and phone.",
     "cta": "Book a free 1-hour trial on Zoom",
     "dl_btn": "Download desktop app",
@@ -17,7 +18,7 @@ export const MANAGER = {
     "dl_p": "The desktop app is ready. Download the installer, sign in with your MarkZone Manager account and work from your computer. It also runs in the browser on computer, tablet and phone.",
     "dl_get": "Download for Windows",
     "dl_all": "All downloads",
-    "price_link": "See the price",
+    "price_link": "See plans and prices",
     "prob_h": "Does this sound familiar?",
     "probs": [
       "You can't follow your business when you're away from your desk.",
@@ -25,7 +26,8 @@ export const MANAGER = {
       "Post-dated cheques and the daily cash closing are on paper.",
       "Salaries, end of service and leave are worked out by hand."
     ],
-    "mod_h": "Everything inside the app",
+    "mod_h": "Every MarkZone Manager feature, explained",
+    "mod_p": "Each part below works with the others: one invoice updates the customer, the stock, the VAT and the accounts.",
     "who_h": "Who it's for",
     "who": [
       "Trading and retail companies",
@@ -42,9 +44,11 @@ export const MANAGER = {
       "We train your team, with Arabic and English support."
     ],
     "mig_note": "MarkZone Manager is MarkZone's own product and is not affiliated with Manager.io.",
-    "einv_h": "E-invoicing (PINT-AE)",
-    "einv": "Send e-invoices in the UAE PINT-AE format through an accredited service provider, follow their status and receive e-invoices from your suppliers. See our guides in the E-Invoicing in Emirates section of the blog.",
-    "price_h": "One price, all features",
+    "price_h": "MarkZone Manager plans and prices",
+    "price_p": "A clear first-year price with set-up and training, then a lower yearly renewal.",
+    "wms_h": "Need more than stock quantities?",
+    "wms_p": "MarkZone WMS adds shelves, batches, pick and pack, warehouse mode on the phone and couriers to the same account.",
+    "wms_btn": "See MarkZone WMS",
     "faq_h": "Common questions",
     "faq": [
       [
@@ -65,19 +69,32 @@ export const MANAGER = {
       ],
       [
         "Is e-invoicing ready?",
-        "Yes. MarkZone Manager supports UAE e-invoicing (PINT-AE) through an accredited service provider: sending, status tracking and receiving supplier e-invoices."
+        "Yes. MarkZone Manager supports UAE e-invoicing (PINT-AE) through an accredited service provider: sending, status tracking and receiving supplier e-invoices. It is an add-on: 500 AED a year plus 0.40 AED per e-invoice, with the first 100 each year free."
+      ],
+      [
+        "How much does accounting software cost in the UAE?",
+        "MarkZone Manager starts at 2,000 AED for the first year, with set-up, data move and training, then 500 AED a year. Business is 3,500 AED then 1,200, and Pro is 6,000 AED then 2,500. Prices do not include 5% VAT."
+      ],
+      [
+        "Does it prepare the WPS salary file?",
+        "Yes. It creates the SIF file for your bank or exchange house, checks the employee details first and reminds you when wages are due."
+      ],
+      [
+        "Can it follow stock in several warehouses?",
+        "Yes, in every plan. For shelves, batches, picking and packing, add MarkZone WMS to the same account."
+      ],
+      [
+        "Can I connect my cashier or online store?",
+        "Yes. Loyverse, ZainaApp, TexPOS, Shopify, WooCommerce, Wix, BigCommerce, Salla, Zid, noon and Amazon.ae can send their sales to your accounts."
       ]
     ],
     "end_h": "See it working on your business",
     "support": "WhatsApp support daily 10 AM – 10 PM, except Sunday.",
-    "seoTitle": "MarkZone Manager | Accounting Software for UAE Companies",
-    "seoDesc": "Cloud accounting for UAE companies: sales, purchases, bank, stock, VAT201, payroll and contracts. 2,000 AED first year, then 500 AED a year.",
+    "seoTitle": "Accounting Software UAE: VAT, Payroll, Stock | MarkZone Manager",
+    "seoDesc": "Accounting software for UAE companies: VAT201, e-invoicing, WPS payroll, inventory, contracts and online stores. From 2,000 AED first year, then 500 AED.",
     "home": "Home",
     "wa": "Hi MarkZone, I'm interested in MarkZone Manager",
-    "price": "2,000",
     "aed": "AED",
-    "priceNote": "First time, including the first year",
-    "renewal": "then 500 AED / year",
     "bankTitle": "Bank & cash",
     "prob_e": "The problem",
     "mod_e": "Features",
@@ -85,7 +102,6 @@ export const MANAGER = {
     "vis_e": "Inside the app",
     "who_e": "Who it's for",
     "mig_e": "Switching",
-    "einv_e": "Available now",
     "price_e": "Price",
     "note": "Illustration with made-up sample data",
     "dash": "Dashboard",
@@ -152,62 +168,13 @@ export const MANAGER = {
         "105.00"
       ]
     ],
-    "low": "Low",
-    "modules": [
-      [
-        "Dashboard",
-        "See cash and bank, money owed to you, money you owe, VAT payable and profit, with a 12-month chart and business ratios."
-      ],
-      [
-        "Sales",
-        "Go from quote to order to invoice, with delivery notes, credit notes, price lists, credit limits, retention, late fees and POS import. Bilingual UAE tax invoices with TRN and amount in words, sent by WhatsApp or your company email."
-      ],
-      [
-        "Customers and suppliers",
-        "Statements, ageing, TRN format check, bulk editing and an online portal for your customers and suppliers."
-      ],
-      [
-        "Purchases",
-        "Purchase orders, bills, debit notes, goods receipts, landed cost, expense claims and approvals."
-      ],
-      [
-        "Bank and cash",
-        "Receipts and payments against several invoices, post-dated cheque register, daily cash closing, reconciliation from Excel, bank rules, bounced cheques and transfers."
-      ],
-      [
-        "Inventory",
-        "Weighted average or FIFO, several warehouses, serial numbers and warranty, kits, production orders and margin by item."
-      ],
-      [
-        "VAT",
-        "A VAT201 report in the FTA layout, split by emirate, ready-made tax codes and period locking after you file."
-      ],
-      [
-        "Payroll and HR",
-        "WPS salary file, gratuity and leave accruals, final settlement, advances, payslips, attendance from ZKTeco and Hikvision devices and an employee portal."
-      ],
-      [
-        "Contracts and field service",
-        "Fixed-price, maintenance, time-and-materials and supplier contracts in Arabic and English, with milestone and recurring billing, renewals, signatures, planned visits, technicians' visit reports and service requests."
-      ],
-      [
-        "Accounting and reports",
-        "Chart of accounts, journals, trial balance, general ledger, balance sheet, profit and loss (including cash basis) and budgets, with Excel and PDF output."
-      ],
-      [
-        "More tools",
-        "Fixed assets, projects, divisions and branches, capital accounts, recurring invoices, custom fields, API and webhooks."
-      ],
-      [
-        "Control",
-        "Permissions for each module, change history with undo, lock date and several companies under one account."
-      ]
-    ]
+    "low": "Low"
   },
   "ar": {
     "badge": "متوفر الحين",
-    "sub": "محاسبة وإدارة أعمال سحابية لشركات الإمارات.",
-    "lead": "المبيعات والمشتريات والبنك والمخزون والضريبة والرواتب والعقود في نظام واحد. بالعربي والإنجليزي، وبرمز الدرهم الجديد، ويشتغل من المتصفح على الكمبيوتر والتابلت والتلفون.",
+    "h1": "برنامج محاسبة لشركات الإمارات",
+    "sub": "MarkZone Manager: الحسابات والضريبة والمخازن والرواتب والعقود في مكان واحد.",
+    "lead": "برنامج محاسبي سحابي يجمع المبيعات والمشتريات والبنك والمخزون والضريبة والرواتب والعقود في نظام واحد. بالعربي والإنجليزي، وبرمز الدرهم الجديد، ويشتغل من المتصفح على الكمبيوتر والتابلت والتلفون.",
     "cta": "احجز تجربة مجانية ساعة على Zoom",
     "dl_btn": "حمّل تطبيق سطح المكتب",
     "guide_btn": "دليل الاستخدام",
@@ -220,7 +187,7 @@ export const MANAGER = {
     "dl_p": "تطبيق سطح المكتب جاهز. حمّل ملف التثبيت وسجّل دخولك بحساب MarkZone Manager واشتغل من الكمبيوتر. وبعده يشتغل من المتصفح على الكمبيوتر والتابلت والتلفون.",
     "dl_get": "حمّل لويندوز",
     "dl_all": "كل التحميلات",
-    "price_link": "شوف السعر",
+    "price_link": "شوف الباقات والأسعار",
     "prob_h": "تواجه هالمشاكل؟",
     "probs": [
       "ما تقدر تتابع شغلك وإنت برّا المكتب.",
@@ -228,7 +195,8 @@ export const MANAGER = {
       "الشيكات الآجلة وإقفال الصندوق على الورق.",
       "الرواتب ونهاية الخدمة والإجازات تنحسب باليد."
     ],
-    "mod_h": "كل اللي داخل التطبيق",
+    "mod_h": "كل مميزات برنامج المحاسبة MarkZone Manager بالشرح",
+    "mod_p": "كل قسم تحت مربوط بالثاني: فاتورة وحدة تحدّث العميل والمخزون والضريبة والحسابات.",
     "who_h": "حق منو؟",
     "who": [
       "شركات التجارة والمحلات",
@@ -245,9 +213,11 @@ export const MANAGER = {
       "ندرّب فريقك، وندعمكم بالعربي والإنجليزي."
     ],
     "mig_note": "MarkZone Manager منتج خاص بـMarkZone وما له علاقة بشركة Manager.io.",
-    "einv_h": "الفوترة الإلكترونية (PINT-AE)",
-    "einv": "أرسل فواتيرك الإلكترونية بصيغة PINT-AE الإماراتية عن طريق مزوّد خدمة معتمد، وتابع حالتها، واستقبل الفواتير الإلكترونية من مورّديك. شوف شروحاتنا في قسم الفوترة الإلكترونية في الإمارات بالمدونة.",
-    "price_h": "سعر واحد وكل المزايا",
+    "price_h": "باقات وأسعار برنامج المحاسبة",
+    "price_p": "سعر واضح لأول سنة مع التجهيز والتدريب، وبعدها تجديد سنوي أقل.",
+    "wms_h": "تحتاج أكثر من كميات المخزون؟",
+    "wms_p": "MarkZone WMS نظام إدارة المستودعات يضيف الرفوف والتشغيلات وتجهيز الطلبات ووضع المستودع على التلفون وشركات التوصيل في نفس الحساب.",
+    "wms_btn": "شوف نظام إدارة المستودعات",
     "faq_h": "أسئلة تتكرر",
     "faq": [
       [
@@ -268,19 +238,36 @@ export const MANAGER = {
       ],
       [
         "الفوترة الإلكترونية جاهزة؟",
-        "إي. MarkZone Manager يدعم الفوترة الإلكترونية في الإمارات (PINT-AE) عن طريق مزوّد خدمة معتمد: الإرسال، ومتابعة الحالة، واستقبال فواتير الموردين."
+        "إي. MarkZone Manager يدعم الفوترة الإلكترونية في الإمارات (PINT-AE) عن طريق مزوّد خدمة معتمد: الإرسال، ومتابعة الحالة، واستقبال فواتير الموردين. وهي إضافة بـ500 درهم في السنة + 0.40 درهم لكل فاتورة إلكترونية، وأول 100 في السنة مجاناً."
+      ],
+      [
+        "بكم برنامج المحاسبة في الإمارات؟",
+        "MarkZone Manager يبدأ من 2,000 درهم لأول سنة مع التجهيز ونقل البيانات والتدريب، وبعدها 500 درهم في السنة. باقة Business بـ3,500 وبعدها 1,200، وPro بـ6,000 وبعدها 2,500. الأسعار ما تشمل ضريبة 5%."
+      ],
+      [
+        "شو أفضل برنامج محاسبة لشركة صغيرة في الإمارات؟",
+        "اختر برنامج فيه فاتورة ضريبية بالعربي والإنجليزي، وتقرير VAT201، وملف رواتب WPS، والشيكات الآجلة، ودعم تقدر تكلّمه. احجز تجربة ساعة وشوف بنفسك إذا MarkZone Manager يناسب شغلك."
+      ],
+      [
+        "البرنامج يجهّز ملف الرواتب WPS؟",
+        "هيه. يجهّز ملف SIF للبنك أو شركة الصرافة، ويفحص بيانات الموظفين أول، ويذكّرك بموعد الرواتب."
+      ],
+      [
+        "هل هو برنامج حسابات ومخازن؟",
+        "هيه. متابعة أكثر من مستودع داخلة في كل الباقات. وإذا تبا رفوف وتشغيلات وتجهيز طلبات، أضف MarkZone WMS على نفس الحساب."
+      ],
+      [
+        "أقدر أربط الكاشير أو المتجر الإلكتروني؟",
+        "هيه. Loyverse وZainaApp وTexPOS وShopify وWooCommerce وWix وBigCommerce وسلة وزد ونون وأمازون يقدرون يرسلون مبيعاتهم لحساباتك."
       ]
     ],
     "end_h": "شوفه وهو يشتغل على شغلك",
     "support": "دعم على الواتساب يومياً من 10 الصبح لين 10 بالليل، ما عدا الأحد.",
-    "seoTitle": "MarkZone Manager | برنامج محاسبة لشركات الإمارات",
-    "seoDesc": "محاسبة سحابية لشركات الإمارات: المبيعات والمشتريات والبنك والمخزون وتقرير VAT201 والرواتب والعقود. 2,000 درهم أول سنة وبعدها 500 درهم.",
+    "seoTitle": "برنامج محاسبة في الإمارات: ضريبة ورواتب ومخازن | MarkZone Manager",
+    "seoDesc": "برنامج محاسبي لشركات الإمارات: تقرير VAT201 والفوترة الإلكترونية ورواتب WPS والمخازن والعقود. من 2,000 درهم أول سنة وبعدها 500 درهم.",
     "home": "الرئيسية",
     "wa": "مرحبا ماركزون، أبا أعرف عن MarkZone Manager",
-    "price": "2,000",
     "aed": "درهم",
-    "priceNote": "أول مرة، وتشمل السنة الأولى",
-    "renewal": "وبعدها 500 درهم في السنة",
     "bankTitle": "البنك والصندوق",
     "prob_e": "المشكلة",
     "mod_e": "المميزات",
@@ -288,7 +275,6 @@ export const MANAGER = {
     "vis_e": "من داخل التطبيق",
     "who_e": "حق منو",
     "mig_e": "الانتقال",
-    "einv_e": "متوفرة الحين",
     "price_e": "السعر",
     "note": "رسم توضيحي ببيانات افتراضية",
     "dash": "لوحة التحكم",
@@ -355,56 +341,6 @@ export const MANAGER = {
         "105.00"
       ]
     ],
-    "low": "قليل",
-    "modules": [
-      [
-        "لوحة التحكم",
-        "تشوف النقد والبنك، واللي لك واللي عليك، وضريبة القيمة المضافة المستحقة والربح، مع رسم بياني لـ12 شهر ونسب الأداء."
-      ],
-      [
-        "المبيعات",
-        "من عرض السعر للطلب للفاتورة، مع سندات التسليم وإشعارات الدائن وقوائم الأسعار وحد الائتمان والمبالغ المحجوزة ورسوم التأخير واستيراد مبيعات الكاشير. فاتورة ضريبية بالعربي والإنجليزي فيها TRN والمبلغ كتابةً، وتطرشها بالواتساب أو من إيميل شركتك."
-      ],
-      [
-        "العملاء والموردين",
-        "كشوف حساب، وأعمار الديون، وفحص صيغة TRN، وتعديل جماعي، وبوابة أونلاين لعملائك ومورديك."
-      ],
-      [
-        "المشتريات",
-        "طلبات الشراء والفواتير وإشعارات المدين وسندات الاستلام وتكلفة البضاعة الواصلة ومطالبات المصاريف والموافقات."
-      ],
-      [
-        "البنك والصندوق",
-        "قبض ودفع على أكثر من فاتورة، وسجل الشيكات الآجلة، وإقفال الصندوق اليومي، والتسوية البنكية من Excel، وقواعد البنك، والشيكات المرتجعة، والتحويلات."
-      ],
-      [
-        "المخزون",
-        "متوسط التكلفة أو الوارد أولاً، وأكثر من مستودع، وأرقام تسلسلية وضمان، ومجموعات أصناف، وأوامر إنتاج، وهامش الربح لكل صنف."
-      ],
-      [
-        "ضريبة القيمة المضافة",
-        "تقرير VAT201 بنفس ترتيب نموذج الهيئة الاتحادية للضرائب ومقسّم حسب الإمارة، ورموز ضريبة جاهزة، وقفل الفترة بعد ما تقدّم الإقرار."
-      ],
-      [
-        "الرواتب والموظفين",
-        "ملف الرواتب WPS، ومخصصات نهاية الخدمة والإجازات، والتصفية النهائية، والسلف، وقسائم الرواتب، والحضور من أجهزة ZKTeco وHikvision، وبوابة للموظف."
-      ],
-      [
-        "العقود والخدمة الميدانية",
-        "عقود بسعر ثابت وعقود صيانة وعقود بالساعة والمواد وعقود الموردين، بالعربي والإنجليزي، مع فوترة المراحل والفوترة المتكررة والتجديد والتواقيع والزيارات المجدولة وتقارير الفنيين وطلبات الخدمة."
-      ],
-      [
-        "المحاسبة والتقارير",
-        "دليل الحسابات، والقيود، وميزان المراجعة، ودفتر الأستاذ، والميزانية العمومية، والأرباح والخسائر (وبعد على الأساس النقدي)، والموازنات، مع تصدير Excel وPDF."
-      ],
-      [
-        "أدوات إضافية",
-        "الأصول الثابتة، والمشاريع، والأقسام والفروع، وحسابات رأس المال، والفواتير المتكررة، والحقول المخصصة، والربط البرمجي API وWebhooks."
-      ],
-      [
-        "التحكم",
-        "صلاحيات لكل قسم، وسجل التغييرات مع التراجع، وتاريخ قفل، وأكثر من شركة تحت حساب واحد."
-      ]
-    ]
+    "low": "قليل"
   }
 };

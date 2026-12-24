@@ -31,10 +31,12 @@ const org = {
   '@type': 'LocalBusiness',
   '@id': `${SITE.url}/#business`,
   name: SITE.name,
+  alternateName: ['MarkZone', 'ماركزون', 'ماركزون تكنولوجي', 'مارك زون'],
   url: SITE.url,
   logo: `${SITE.url}/img/mz-logo.png`,
   image: `${SITE.url}/img/mz-logo.png`,
-  description: 'Dubai software company building business management apps, websites and custom software for UAE SMEs.',
+  description: lang === 'ar' ? 'شركة برمجة في دبي تقدم أنظمة نقاط البيع وبرامج المحاسبة وإدارة المستودعات وتصميم المواقع والبرامج حسب الطلب للشركات في الإمارات.' : 'Dubai software company building POS, accounting and warehouse software, websites and custom software for UAE SMEs.',
+  knowsLanguage: ['ar', 'en'],
   telephone: '+971506552181',
   email: SITE.email,
   address: {
@@ -124,10 +126,11 @@ const waLabel = lang === 'ar' ? 'كلمنا واتساب' : 'WhatsApp us';
       <div>
         <h2 class="ftr__h">{lang === 'ar' ? 'تطبيقاتنا' : 'Apps'}</h2>
         <ul>
-          <li><a href={lang === 'ar' ? '/ar/oxpos' : '/oxpos'}>OxPOS</a></li>
-          <li><a href={lang === 'ar' ? '/ar/zainaapp' : '/zainaapp'}>ZainaApp</a></li>
-          <li><a href={lang === 'ar' ? '/ar/texpos' : '/texpos'}>TexPOS</a></li>
-          <li><a href={lang === 'ar' ? '/ar/markzone-manager' : '/markzone-manager'}>MarkZone Manager</a></li>
+          <li><a href={lang === 'ar' ? '/ar/oxpos' : '/oxpos'}>{lang === 'ar' ? 'OxPOS · نظام كاشير' : 'OxPOS'}</a></li>
+          <li><a href={lang === 'ar' ? '/ar/zainaapp' : '/zainaapp'}>{lang === 'ar' ? 'ZainaApp · برنامج صالونات' : 'ZainaApp'}</a></li>
+          <li><a href={lang === 'ar' ? '/ar/texpos' : '/texpos'}>{lang === 'ar' ? 'TexPOS · برنامج خياطة' : 'TexPOS'}</a></li>
+          <li><a href={lang === 'ar' ? '/ar/markzone-manager' : '/markzone-manager'}>{lang === 'ar' ? 'MarkZone Manager · برنامج محاسبة' : 'MarkZone Manager'}</a></li>
+          <li><a href={lang === 'ar' ? '/ar/markzone-wms' : '/markzone-wms'}>{lang === 'ar' ? 'MarkZone WMS · نظام مستودعات' : 'MarkZone WMS'}</a></li>
           <li><a href={lang === 'ar' ? '/ar/packages' : '/packages'}>{lang === 'ar' ? 'باقات الكاشير' : 'POS packages'}</a></li>
           <li><a href={lang === 'ar' ? '/ar/free-subscription-pos-app' : '/free-subscription-pos-app'}>{lang === 'ar' ? 'تطبيق كاشير باشتراك مجاني' : 'Free subscription POS app'}</a></li>
           <li><a href={lang === 'ar' ? '/ar/coming-soon' : '/coming-soon'}>{lang === 'ar' ? 'قريباً' : 'Coming Soon'}</a></li>
@@ -138,8 +141,8 @@ const waLabel = lang === 'ar' ? 'كلمنا واتساب' : 'WhatsApp us';
         <ul>
           <li><a href={lang === 'ar' ? '/ar/about' : '/about'}>{lang === 'ar' ? 'من نحن' : 'About'}</a></li>
           <li><a href={lang === 'ar' ? '/ar/websites' : '/websites'}>{lang === 'ar' ? 'تصميم المواقع' : 'Websites'}</a></li>
-          <li><a href={lang === 'ar' ? '/ar/custom-software' : '/custom-software'}>{lang === 'ar' ? 'برامج حسب الطلب' : 'Custom Software'}</a></li>
-          <li><a href={lang === 'ar' ? '/ar/mobile-apps' : '/mobile-apps'}>{lang === 'ar' ? 'تطبيقات الجوال' : 'Mobile Apps'}</a></li>
+          <li><a href={lang === 'ar' ? '/ar/custom-software' : '/custom-software'}>{lang === 'ar' ? 'برمجة برامج حسب الطلب' : 'Custom Software'}</a></li>
+          <li><a href={lang === 'ar' ? '/ar/mobile-apps' : '/mobile-apps'}>{lang === 'ar' ? 'تصميم تطبيقات الجوال' : 'Mobile Apps'}</a></li>
           <li><a href={lang === 'ar' ? '/ar/growth-partner' : '/growth-partner'}>{lang === 'ar' ? 'شريك النمو' : 'Growth Partner'}</a></li>
           <li><a href={lang === 'ar' ? '/ar/downloads' : '/downloads'}>{lang === 'ar' ? 'التحميلات' : 'Downloads'}</a></li>
           <li><a href={lang === 'ar' ? '/ar/community' : '/community'}>{lang === 'ar' ? 'مجتمع أصحاب المشاريع' : 'Business owners community'}</a></li>

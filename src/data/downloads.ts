@@ -45,7 +45,7 @@ export const DOWNLOADS = {
     faq: [
       ['Which computers does the desktop app run on?', 'The current version is for Windows 64-bit. Other systems are not available yet. MarkZone Manager also runs in the browser on computer, tablet and phone.'],
       ['Do I need an account to use the app?', 'Yes. Anyone can download the installer, but you sign in with a MarkZone Manager account. MarkZone creates your account and sends you an invitation.'],
-      ['How much is MarkZone Manager?', '2,000 AED the first time, including the first year, then 500 AED per year, with all features included.'],
+      ['How much is MarkZone Manager?', 'Plans start at 2,000 AED for the first year, with set-up and training, then 500 AED per year. See all plans on the MarkZone Manager page.'],
       ['Where do I get help?', 'Message us on WhatsApp daily 10 AM – 10 PM, except Sunday.'],
     ] as [string, string][],
   },
@@ -75,7 +75,7 @@ export const DOWNLOADS = {
     faq: [
       ['على أي جهاز يشتغل تطبيق سطح المكتب؟', 'الإصدار الحالي لويندوز 64-bit. الأنظمة الثانية مب متوفرة للحين. وMarkZone Manager يشتغل بعد من المتصفح على الكمبيوتر والتابلت والتلفون.'],
       ['أحتاج حساب عشان أستخدم التطبيق؟', 'هيه. أي أحد يقدر ينزّل ملف التثبيت، بس تسجّل دخولك بحساب MarkZone Manager. ماركزون تسوي لك الحساب وتطرش لك دعوة.'],
-      ['بكم MarkZone Manager؟', '2,000 درهم أول مرة وتشمل السنة الأولى، وبعدها 500 درهم بالسنة، وكل المزايا داخلة.'],
+      ['بكم MarkZone Manager؟', 'الباقات تبدأ من 2,000 درهم لأول سنة مع التجهيز والتدريب، وبعدها 500 درهم بالسنة. شوف كل الباقات في صفحة MarkZone Manager.'],
       ['وين ألقى مساعدة؟', 'راسلنا على الواتساب يومياً من 10 الصبح إلى 10 الليل، ما عدا الأحد.'],
     ] as [string, string][],
   },

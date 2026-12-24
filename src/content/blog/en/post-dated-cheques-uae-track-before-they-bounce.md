@@ -11,7 +11,7 @@ faq:
   - q: "Can I follow my cash and receivables from my phone?"
     a: "Yes. MarkZone Manager runs in the browser on computer, tablet and phone, and a Windows desktop app is also available."
   - q: "How much does MarkZone Manager cost?"
-    a: "2,000 AED the first time, including the first year, then 500 AED per year. We also offer a free 1-hour trial on a Zoom call."
+    a: "Plans start at 2,000 AED for the first year, then 500 AED per year. We also offer a free 1-hour trial on a Zoom call."
 ---
 
 Do you know, right now, which cheques are due this week, and which ones you already forgot? This post shows why **post-dated cheques** are one of the biggest blind spots in UAE companies, and how to turn that drawer of paper into a clear cash plan.
@@ -76,4 +76,4 @@ Post-dated cheques are cash you cannot spend until you can see it. Register ever
 
 If this helped, subscribe to our YouTube channel and follow us on Instagram **@markzone.ae** and TikTok **@markzonetech** for more business tips. And share this post with a business owner who needs it.
 
-MarkZone Manager costs 2,000 AED the first time, including the first year, then 500 AED per year. [Message us on WhatsApp](https://wa.me/971506552181) to book a free 1-hour trial on Zoom.
+MarkZone Manager plans start at 2,000 AED for the first year, then 500 AED per year. [Message us on WhatsApp](https://wa.me/971506552181) to book a free 1-hour trial on Zoom.

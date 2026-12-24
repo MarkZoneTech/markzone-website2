@@ -20,13 +20,18 @@ export interface HomeCopy {
 }
 
 export const MANAGER_CARD = {
-  en: { label: 'New · Available now', text: 'Accounting and business management for UAE companies: sales, purchases, bank, stock, VAT, payroll and contracts, in Arabic and English.', price: '2,000 AED first time, including the first year, then 500 AED / year', btn: 'Explore MarkZone Manager' },
-  ar: { label: 'جديد · متوفر الحين', text: 'محاسبة وإدارة أعمال لشركات الإمارات: المبيعات والمشتريات والبنك والمخزون والضريبة والرواتب والعقود، بالعربي والإنجليزي.', price: '2,000 درهم أول مرة مع السنة الأولى، وبعدها 500 درهم في السنة', btn: 'اعرف أكثر عن MarkZone Manager' },
+  en: { label: 'Accounting and business management', text: 'For UAE companies: sales, purchases, bank, stock, VAT, e-invoicing, payroll, contracts and online store links, in Arabic and English.', price: 'From 2,000 AED for the first year, then 500 AED / year', btn: 'Explore MarkZone Manager' },
+  ar: { label: 'برنامج محاسبة وإدارة أعمال', text: 'لشركات الإمارات: المبيعات والمشتريات والبنك والمخزون والضريبة والفوترة الإلكترونية والرواتب والعقود والربط مع المتاجر، بالعربي والإنجليزي.', price: 'من 2,000 درهم لأول سنة، وبعدها 500 درهم في السنة', btn: 'اعرف أكثر عن MarkZone Manager' },
+};
+
+export const WMS_CARD = {
+  en: { label: 'Warehouse management system', text: 'Know what you have, where it is and what to pick next: shelves, barcode scanning, batches and expiry, picking and packing, couriers and online stores.', price: 'Free plan, then from 99 AED / month', btn: 'Explore MarkZone WMS' },
+  ar: { label: 'نظام إدارة المستودعات والمخازن', text: 'اعرف شو عندك ووين مكانه وشو تجهّز بعده: رفوف وباركود وتشغيلات وصلاحية وتجهيز وتغليف وشركات توصيل ومتاجر إلكترونية.', price: 'باقة مجانية، وبعدها من 99 درهم في الشهر', btn: 'اعرف أكثر عن MarkZone WMS' },
 };
 
 export const EN: HomeCopy = {
   title: 'MarkZone Technology | Business Apps, POS & Websites in Dubai, UAE',
-  description: 'Dubai software company helping UAE SMEs get organized: OxPOS for retail, ZainaApp for salons, TexPOS for tailors, and websites in 2 weeks.',
+  description: 'Dubai software company for UAE SMEs: POS for shops, salons and tailors, accounting software, warehouse management, and websites in 2 weeks.',
   kicker: 'Business software for UAE SMEs · Since 2019',
   h1a: 'Organize your business.', h1b: 'Grow your sales.',
   lead: 'Apps made for how UAE shops, salons and tailors actually work. Sales, stock, staff and reports in one place, set up the same day, with real local support on WhatsApp.',
@@ -44,7 +49,7 @@ export const EN: HomeCopy = {
   appsEyebrow: 'Our apps', appsH2: 'One app for your industry. Not a generic system.',
   appsP: 'Each app is built around one type of business, in Arabic and English, with VAT-ready reports in AED.',
   explore: 'Explore {name}',
-  hwLine: 'Compatible hardware available.', hwRest: 'Need accounting too? See MarkZone Manager below.',
+  hwLine: 'Compatible hardware available.', hwRest: 'All our apps work on the devices you already have.',
   soonLabel: 'Coming Soon', soon: ['MadaPOS · Restaurants & cafés', 'AqarOS · Real estate agencies'],
   statsLabel: 'MarkZone in numbers',
   stats: [['400+', 'businesses have trusted MarkZone since 2019'], ['15+', 'businesses on our new-generation apps in their first months'], ['7', 'emirates served, including Al Ain'], ['< 2 hrs', 'typical setup, often as quick as 45 minutes']],
@@ -81,6 +86,7 @@ export const EN: HomeCopy = {
   faq: [
     ['How much does OxPOS cost?', 'OxPOS is 1,500 AED including the first year of maintenance, then 500 AED per year. ZainaApp is priced the same. TexPOS is 1,000 AED for the first year, then 500 AED per year.'],
     ['How long does setup take?', 'Most businesses are up and running the same day. Setup usually takes between 45 minutes and 2 hours.'],
+    ['Do you have accounting and warehouse software?', 'Yes. MarkZone Manager is accounting software for UAE companies, from 2,000 AED for the first year. MarkZone WMS is a warehouse management system with a free plan and paid plans from 99 AED a month. They work alone or together.'],
     ['Do you have a free subscription POS app?', 'Yes, for new small shops: a free subscription POS app (third-party) inside our Starter Packages, from 2,500 AED one-time with the hardware. It is limited to 1 user and 1 month of sales history, with no purchases or user management.'],
     ['Do I need to buy new hardware?', 'Not necessarily. All our apps work on any device. Compatible hardware is available if you need it.'],
     ['Which emirates do you serve?', 'We are based in Dubai and serve businesses in all 7 emirates, including Al Ain.'],
@@ -97,10 +103,10 @@ export const EN: HomeCopy = {
 };
 
 export const AR: HomeCopy = {
-  title: 'ماركزون تكنولوجي | برامج المحلات ونقاط البيع في دبي',
-  description: 'شركة برمجيات في دبي تساعد الشركات الصغيرة في الإمارات تنظم شغلها: OxPOS للمحلات، ZainaApp للصالونات، TexPOS للخياطين، ومواقع تتسلم خلال أسبوعين.',
-  kicker: 'برامج للشركات الصغيرة والمتوسطة في الإمارات · من 2019',
-  h1a: 'نظّم شغلك..', h1b: 'وكبّر مبيعاتك',
+  title: 'برامج كاشير ومحاسبة ومخازن في الإمارات | ماركزون تكنولوجي',
+  description: 'شركة برمجة في دبي: نظام نقاط البيع للمحلات، برنامج محاسبة، نظام إدارة المستودعات، برامج الصالونات والخياطة، وتصميم مواقع خلال أسبوعين.',
+  kicker: 'نظّم شغلك وكبّر مبيعاتك · من 2019',
+  h1a: 'برامج كاشير ومحاسبة ومخازن', h1b: 'لشركات الإمارات',
   lead: 'تطبيقات مسوية على طريقة شغل المحلات والصالونات والخياطين في الإمارات. المبيعات والمخزون والموظفين والتقارير في مكان واحد، تشتغل من نفس اليوم، ودعم محلي حقيقي على الواتساب.',
   ctaWa: 'كلمنا واتساب', ctaApps: 'شوف تطبيقاتنا',
   trust: [['+400', 'شركة وثقت فينا من 2019'], ['كل', 'الإمارات السبع']], ratingLabel: 'على جوجل ({n} تقييم)',
@@ -116,17 +122,17 @@ export const AR: HomeCopy = {
   appsEyebrow: 'تطبيقاتنا', appsH2: 'تطبيق لمجال شغلك.. مب نظام عام.',
   appsP: 'كل تطبيق مبني لنوع واحد من الشغل، بالعربي والإنجليزي، وتقاريره جاهزة للضريبة وبالدرهم.',
   explore: 'تعرّف على {name}',
-  hwLine: 'الأجهزة المتوافقة متوفرة.', hwRest: 'تحتاج محاسبة بعد؟ شوف MarkZone Manager تحت.',
+  hwLine: 'الأجهزة المتوافقة متوفرة.', hwRest: 'وكل تطبيقاتنا تشتغل على الأجهزة اللي عندك.',
   soonLabel: 'قريباً', soon: ['MadaPOS · مطاعم وكافيهات', 'AqarOS · مكاتب العقارات'],
   statsLabel: 'ماركزون بالأرقام',
   stats: [['+400', 'شركة وثقت في ماركزون من 2019'], ['+15', 'شركة على تطبيقاتنا الجديدة من أول شهورها'], ['7', 'إمارات نخدمها، ومنها العين'], ['أقل من ساعتين', 'وقت التشغيل عادةً، وأحياناً 45 دقيقة بس']],
   svcEyebrow: 'شو نسوي', svcH2: 'برامج على مقاس شغلك',
   svcP: 'نصمم ونركّب ونبيع وندعم البرامج، من التطبيقات الجاهزة لين المواقع والأنظمة الخاصة.',
   services: [
-    { h: 'تطبيقات إدارة الأعمال', p: 'تطبيقات جاهزة لكل مجال، تتركب وتشتغل من نفس اليوم.', t: 'من 1,000 درهم', href: '#apps' },
-    { h: 'المواقع الإلكترونية', p: 'موقع احترافي لشغلك، يتسلم خلال أسبوعين.', t: 'من 1,000 درهم', href: '/ar/websites' },
-    { h: 'برامج حسب الطلب', p: 'أنظمة ويب مبنية على طريقة شغلك بالضبط، من حوالي شهرين حسب حجم المشروع.', t: 'عرض الأسعار', href: '/ar/custom-software' },
-    { h: 'تطبيقات الجوال', p: 'تطبيق خاص فيك للعملاء أو الموظفين أو المالك، يتبني فوق تطبيق الويب حقك. يزيد حوالي شهر.', t: 'عرض الأسعار', href: '/ar/mobile-apps' },
+    { h: 'برامج الكاشير وإدارة الأعمال', p: 'برامج جاهزة لكل مجال، تتركب وتشتغل من نفس اليوم.', t: 'من 1,000 درهم', href: '#apps' },
+    { h: 'تصميم المواقع الإلكترونية', p: 'موقع احترافي لشغلك، يتسلم خلال أسبوعين.', t: 'من 1,000 درهم', href: '/ar/websites' },
+    { h: 'برمجة برامج حسب الطلب', p: 'أنظمة ويب مبنية على طريقة شغلك بالضبط، من حوالي شهرين حسب حجم المشروع.', t: 'عرض الأسعار', href: '/ar/custom-software' },
+    { h: 'تصميم تطبيقات الجوال', p: 'تطبيق خاص فيك للعملاء أو الموظفين أو المالك، يتبني فوق تطبيق الويب حقك. يزيد حوالي شهر.', t: 'عرض الأسعار', href: '/ar/mobile-apps' },
   ],
   inclEyebrow: 'مشمول مع كل تطبيق', inclH2: 'الخدمة الممتازة هي الأساس.. مب إضافة بفلوس.',
   inclP: 'سواء اخترت تطبيق جاهز أو نظام خاص، كل عميل ياخذ نفس الدعم من أول يوم.', inclCta: 'تكلّم ويانا',
@@ -153,6 +159,7 @@ export const AR: HomeCopy = {
   faq: [
     ['بكم OxPOS؟', 'OxPOS بـ 1,500 درهم وتشمل صيانة السنة الأولى، وبعدها 500 درهم بالسنة. ZainaApp بنفس السعر. TexPOS بـ 1,000 درهم للسنة الأولى، وبعدها 500 درهم بالسنة.'],
     ['التركيب ياخذ كم وقت؟', 'أغلب الشركات تشتغل من نفس اليوم. التجهيز عادةً ياخذ من 45 دقيقة لين ساعتين.'],
+    ['عندكم برنامج محاسبة وبرنامج مخازن؟', 'هيه. MarkZone Manager برنامج محاسبة لشركات الإمارات من 2,000 درهم لأول سنة. وMarkZone WMS نظام إدارة المستودعات فيه باقة مجانية وباقات من 99 درهم في الشهر. كل واحد يشتغل بروحه أو مع بعض.'],
     ['عندكم تطبيق كاشير باشتراك مجاني؟', 'هيه، للمحلات الصغيرة اليديدة: تطبيق كاشير باشتراك مجاني (من طرف ثالث) ضمن باقات البداية، من 2,500 درهم مرة وحدة مع الأجهزة. وله حدود: مستخدم واحد وسجل مبيعات شهر واحد، بدون مشتريات أو إدارة مستخدمين.'],
     ['لازم أشتري أجهزة جديدة؟', 'مب شرط. كل تطبيقاتنا تشتغل على أي جهاز. وإذا تحتاج أجهزة، الأجهزة المتوافقة متوفرة.'],
     ['أي إمارات تخدمون؟', 'مقرنا في دبي ونخدم الشركات في كل الإمارات السبع، ومنها العين.'],
