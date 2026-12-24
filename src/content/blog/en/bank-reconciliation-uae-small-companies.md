@@ -11,7 +11,7 @@ faq:
   - q: "Do I need an accountant to do a bank reconciliation?"
     a: "The routine itself is simple and can be done by the owner or a team member. For accounting or tax questions, speak to your accountant."
   - q: "How much does MarkZone Manager cost?"
-    a: "2,000 AED the first time, including the first year, then 500 AED per year. We also offer a free 1-hour trial on a Zoom call."
+    a: "Plans start at 2,000 AED for the first year, then 500 AED per year. We also offer a free 1-hour trial on a Zoom call."
 ---
 
 Your system says one balance, your bank says another, and nobody knows which one is right. This post gives small UAE companies a simple **bank reconciliation** routine to make the books and the bank agree, every month.
@@ -69,4 +69,4 @@ Pick a fixed day each month, import the statement, match line by line with bank 
 
 If this helped, subscribe to our YouTube channel and follow us on Instagram **@markzone.ae** and TikTok **@markzonetech** for more business tips. And share this post with a business owner who needs it.
 
-To keep customer balances clean too, read our guide to the [customer ageing report](/blog/customer-ageing-collect-receivables-uae). MarkZone Manager costs 2,000 AED the first time, including the first year, then 500 AED per year. [Message us on WhatsApp](https://wa.me/971506552181) to book a free 1-hour trial on Zoom.
+To keep customer balances clean too, read our guide to the [customer ageing report](/blog/customer-ageing-collect-receivables-uae). MarkZone Manager plans start at 2,000 AED for the first year, then 500 AED per year. [Message us on WhatsApp](https://wa.me/971506552181) to book a free 1-hour trial on Zoom.

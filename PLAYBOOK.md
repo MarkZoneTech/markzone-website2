@@ -71,7 +71,8 @@ The single reference for updating markzonetech.com: adding a product or service,
   - Google Maps: https://maps.app.goo.gl/su4aQJoSjxrueqig9
 - **Support hours:** WhatsApp daily 10 AM – 10 PM, Sunday off. Never say "24/7".
 - **Pricing:**
-  - MarkZone Manager (page `/markzone-manager`, approved Dec 2026): 2,000 AED first time including the first year, then 500 AED/year. Copy in `src/data/manager.ts`.
+  - MarkZone Manager (page `/markzone-manager`, approved Dec 2026): plans start at 2,000 AED for the first year, then 500 AED/year. Copy in `src/data/manager.ts`.
+    - Plans and add-ons: `src/data/manager-plans.ts`. Every feature explained: `src/data/manager-features.ts`. MarkZone WMS page `/markzone-wms`: `src/data/wms.ts`. Published 24 Dec 2026 on Fadi's decision.
   - OxPOS and ZainaApp: 1,500 AED including first-year maintenance, then 500 AED/year.
   - TexPOS: 1,000 AED first year, then 500 AED/year.
   - Websites: "From 1,000 AED" / «من 1,000 درهم» (approved 11 Oct 2026). Prices are not standard: the final price depends on requirements and website type, quoted on WhatsApp. A .com domain is included at normal domain rates (3 suggested names; custom domains extra). Yearly fee 500 AED covers hosting and maintenance; domain renewal is separate. Free consultation before building.
@@ -151,6 +152,28 @@ Create `src/pages/<service>.astro` and `src/pages/ar/<service>.astro` from the W
 - **When editing an old post,** change `updated` to today's date.
 - **Automatic for every post:** RSS (`/rss.xml`), category pages, related posts, and BlogPosting/FAQ schema.
 - **Retired old posts** redirect in `public/_redirects`. Never reuse a retired slug.
+
+## 7a. Arabic search words (Google Keyword Planner, UAE, Dec 2026)
+
+Use the words people type in the title, H1, first sentence and one question. Keep the rest in Emirati dialect. Slogans go in the small line above the H1, never in the H1.
+
+| Page | Main words |
+|---|---|
+| `/ar` | برنامج كاشير، برنامج محاسبة، برنامج مخازن |
+| `/ar/oxpos` | نظام نقاط البيع، برنامج كاشير، برنامج مبيعات ومخازن |
+| `/ar/packages` | جهاز كاشير، جهاز نقاط البيع |
+| `/ar/markzone-manager` | برنامج محاسبة، برنامج محاسبي، برنامج حسابات ومخازن، برنامج رواتب WPS، الفوترة الإلكترونية |
+| `/ar/markzone-wms` | نظام إدارة المستودعات، برنامج إدارة المخازن، جرد المخزون، وارد ومنصرف |
+| `/ar/zainaapp` | برنامج إدارة الصالونات، برنامج حجز مواعيد |
+| `/ar/texpos` | برنامج خياطة |
+| `/ar/oxpos/*` | برنامج كاشير لمحلات (النوع)، برنامج بضاعة الأمانة |
+| `/ar/zainaapp/salons-and-barbershops` | برنامج صالون حلاقة، صالون نسائي |
+| `/ar/packages/*` | جهاز كاشير، جهاز نقاط بيع |
+| `/ar/madapos` (coming soon) | برنامج كاشير للمطاعم، نظام كاشير للمطاعم |
+| `/ar/coming-soon` (AqarOS) | برنامج إدارة عقارات |
+| `/ar/websites` | تصميم موقع إلكتروني، إنشاء موقع إلكتروني، شركة تصميم مواقع في دبي |
+| `/ar/mobile-apps` | شركة تصميم تطبيقات، تصميم تطبيقات الجوال، برمجة تطبيقات |
+| `/ar/custom-software` | شركة برمجة في دبي، برمجة برامج |
 
 ## 8a. MarkZone Manager user manual
 

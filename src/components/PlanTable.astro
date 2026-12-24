@@ -1,0 +1,51 @@
+---
+// Plans and add-ons with prices. Shared by the MarkZone Manager and MarkZone WMS pages.
+import type { PlanSet } from '../data/manager-plans';
+interface Props { set: PlanSet; waBase: string; ask: string }
+const { set, waBase, ask } = Astro.props;
+---
+<div class="plans">
+  {set.plans.map((p) => (
+    <article class:list={['plan', p.best && 'plan--best']}>
+      {p.best && <p class="plan__best">{p.best}</p>}
+      <h3><bdi>{p.name}</bdi></h3>
+      <p class="plan__who">{p.who}</p>
+      <p class="plan__price">{p.quote ?? p.price}{!p.quote && <small>{p.unit ?? set.unit}</small>}</p>
+      {p.after && <p class="plan__after">{p.after}</p>}
+      <ul>{p.items.map((i) => <li>{i}</li>)}</ul>
+      <a class={`btn ${p.best ? 'btn--cta' : 'btn--outline'}`} href={`${waBase}${encodeURIComponent(` (${p.name})`)}`} rel="noopener" aria-label={`${ask}: ${p.name}`}>{ask}</a>
+    </article>
+  ))}
+</div>
+<p class="vat">{set.vat}</p>
+<div class="addons">
+  <h3>{set.addonsH}</h3><p>{set.addonsP}</p>
+  <ul>{set.addons.map(([n, price, note]) => <li><span><strong>{n}</strong>{note && <small>{note}</small>}</span><b>{price} <small>{set.addonsUnit}</small></b></li>)}</ul>
+</div>
+{set.notes && <div class="notes"><h3>{set.notesH}</h3><ul>{set.notes.map((n) => <li>{n}</li>)}</ul></div>}
+<style>
+  .plans { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+  .plan { display: flex; flex-direction: column; background: #fff; border: 1px solid var(--border); border-radius: var(--r-card); padding: 26px 24px; }
+  .plan--best { border: 2px solid var(--primary); box-shadow: var(--shadow); }
+  .plan__best { align-self: flex-start; background: var(--teal-tint); color: var(--primary); font-weight: 700; font-size: 14px; border-radius: 999px; padding: 3px 12px; margin: 0 0 10px; }
+  .plan h3 { color: var(--primary); font-size: 22px; margin-bottom: 4px; }
+  .plan__who { margin: 0 0 14px; }
+  .plan__price { font: 800 38px/1.2 var(--f-head); color: var(--price); margin: 0; }
+  :global([dir="rtl"]) .plan__price { font-family: var(--f-ar-head); }
+  .plan__price small { font-size: 15px; font-weight: 600; color: var(--ink); margin-inline-start: 8px; }
+  .plan__after { margin: 4px 0 0; font-weight: 700; font-size: 15px; }
+  .plan ul { margin: 18px 0 24px; padding-inline-start: 20px; display: grid; gap: 6px; font-size: 16px; }
+  .plan .btn { margin-top: auto; }
+  .vat { margin: 18px 0 0; font-size: 15px; }
+  .addons, .notes { margin-top: 48px; }
+  .addons h3, .notes h3 { color: var(--primary); font-size: 24px; }
+  .addons ul { list-style: none; margin: 0; padding: 0; background: #fff; border: 1px solid var(--border); border-radius: var(--r-card); }
+  .addons li { display: flex; justify-content: space-between; align-items: center; gap: 20px; padding: 14px 22px; border-bottom: 1px solid var(--border); }
+  .addons li:last-child { border: 0; }
+  .addons span small { display: block; font-size: 14px; }
+  .addons b { color: var(--price); font-size: 20px; white-space: nowrap; }
+  .addons b small { font-size: 13px; color: var(--ink); font-weight: 400; }
+  .notes ul { margin: 0; padding-inline-start: 22px; display: grid; gap: 8px; }
+  @media (max-width: 1020px) { .plans { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 680px) { .plans { grid-template-columns: 1fr; } .addons li { padding: 12px 16px; } .addons b small { display: block; } .addons b { text-align: end; } }
+</style>

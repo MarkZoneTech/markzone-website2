@@ -1,0 +1,42 @@
+---
+// Grouped features, each with a full explanation. Shared by the MarkZone Manager and MarkZone WMS pages.
+import type { FeatureGroup } from '../data/manager-features';
+const icons = import.meta.glob('../assets/manager/*.svg', { query: '?raw', import: 'default', eager: true }) as Record<string, string>;
+interface Props { groups: FeatureGroup[]; navLabel: string }
+const { groups, navLabel } = Astro.props;
+const icon = (n: string) => icons[`../assets/manager/${n}.svg`];
+---
+<nav class="fnav" aria-label={navLabel}><ul>{groups.map((g) => <li><a href={`#f-${g.id}`}>{g.h}</a></li>)}</ul></nav>
+{groups.map((g) => (
+  <section class="fgroup" id={`f-${g.id}`}>
+    <div class="fgroup__head">
+      <span class="ic" aria-hidden="true" set:html={icon(g.icon)} />
+      <h3>{g.h}</h3>
+      <p>{g.p}</p>
+      {g.tag && <p class="ftag">{g.tag}</p>}
+    </div>
+    <dl class="flist">{g.items.map(([h, d]) => <div><dt>{h}</dt><dd>{d}</dd></div>)}</dl>
+  </section>
+))}
+<style>
+  .fnav ul { list-style: none; margin: 0 0 24px; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; }
+  .fnav a { display: block; background: #fff; border: 1px solid var(--border); border-radius: 999px; padding: 9px 16px; font-size: 15px; font-weight: 600; text-decoration: none; }
+  .fnav a:hover { background: var(--primary); color: #fff; }
+  .fgroup { display: grid; grid-template-columns: minmax(0, 300px) minmax(0, 1fr); gap: 24px 56px; padding-block: 48px; border-top: 1px solid #d5dbe4; }
+  .fgroup__head h3 { color: var(--primary); font-size: 24px; }
+  .fgroup__head p { margin: 0 0 12px; }
+  .ftag { font-size: 14px; font-weight: 700; color: var(--teal-text); }
+  .ic { display: inline-grid; place-items: center; width: 48px; height: 48px; border-radius: 12px; background: var(--teal-tint); color: var(--primary); margin-bottom: 14px; }
+  .ic :global(svg) { width: 26px; height: 26px; }
+  .flist { margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 26px 36px; align-content: start; }
+  .flist dt { font: 700 17px/1.4 var(--f-head); margin-bottom: 4px; }
+  :global([dir="rtl"]) .flist dt { font-family: var(--f-ar-head); }
+  .flist dd { margin: 0; font-size: 16px; }
+  @media (min-width: 1021px) { .fgroup__head { position: sticky; top: 100px; align-self: start; } }
+  @media (max-width: 1020px) { .fgroup { grid-template-columns: 1fr; padding-block: 36px; } }
+  @media (max-width: 720px) {
+    .flist { grid-template-columns: 1fr; gap: 20px; }
+    .fnav ul { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 8px; }
+    .fnav a { white-space: nowrap; }
+  }
+</style>
