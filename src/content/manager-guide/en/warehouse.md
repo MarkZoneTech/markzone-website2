@@ -3,7 +3,7 @@ title: Warehouse (WMS)
 description: Switch on bins in MarkZone Manager, make hundreds of bin locations in one step, and set the UAE zone type of each warehouse.
 section: inventory
 order: 7
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 The **Warehouse (WMS)** page is for businesses that run a real warehouse. It shows only when the warehouse module is switched on for your business. Your stock totals per location never change here: bins are places inside a location.
@@ -148,6 +148,7 @@ The customer owns the goods once they are delivered, so the cost of those goods 
 
 - **From the invoice**: pick the invoice. Manager shows how many of each item can still come back (what was sold, less credit notes already made on that invoice).
 - **Credit note made**: use this when the credit note was already made in Credit notes. Its goods came back with it; here you only say what happens to each one.
+- **Not invoiced yet**: shows when deliveries take stock out. Pick the delivery note. The goods come back at the cost they left with, no credit note is made, and the invoice you make later counts only what the customer kept.
 
 Scan the items or add them, then for each line choose a **Reason** (wrong item sent, arrived damaged, faulty, not needed, expired, other) and what happens to it:
 
@@ -156,7 +157,7 @@ Scan the items or add them, then for each line choose a **Reason** (wrong item s
 - **Refurbish**: goes to "Returns - to refurbish". When it is fixed, transfer it back to a sales location.
 - **Dispose**: written off now at cost with a stock adjustment.
 
-If part of a line goes another way, tap **Split**. Tap **Receive**. From an invoice, Manager makes the tax credit note on the return date, at the invoice prices and VAT, naming the invoice and the reason. Add photos of the goods on the return page; they are kept with the credit note. **Cancel this return** deletes its stock moves, and the credit note if the return made it.
+If part of a line goes another way, tap **Split**. Tap **Receive**. From an invoice, Manager makes the tax credit note on the return date, at the invoice prices and VAT, naming the invoice and the reason. Add photos of the goods on the return page; they are kept with the credit note, or with the return when there is none. **Cancel this return** deletes its stock moves, and the credit note if the return made it.
 
 ### Movement log
 
