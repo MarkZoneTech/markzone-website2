@@ -24,6 +24,7 @@ The **Warehouse (WMS)** page is for businesses that run a real warehouse. It sho
 - **Tools and equipment**: who has your own tools and when they come back. See [Tools and equipment](/manager-guide/tools).
 - **Waves and couriers**: pick many orders in one walk (see **Waves** below). Part of the larger warehouse plans.
 - **Packing station and packages**: scan goods into boxes with their own number, and move whole boxes or pallets (see **Packing station** below). Part of the larger warehouse plans.
+- **Courier handover and cash on delivery**: scan parcels out to a courier, follow each delivery, and match the cash they collected (see **Hand parcels to a courier** below). Part of the larger warehouse plans.
 - **Which bin to empty first**: when an item sits in more than one bin, choose the first one on the walk, the oldest stock, the newest stock, the fullest bin (fewer stops) or the bin with the least (to empty it).
 
 ## Make bins in one step
@@ -98,7 +99,7 @@ Open **Inventory → Lots and stock age**. It has these tabs:
 
 ## Warehouse mode (phone screens)
 
-Turn on **Warehouse mode** in the settings. A new menu item **Warehouse mode** opens big buttons for staff on a phone: **Receive**, **Pick**, **Waves**, **Packing** and **Boxes and pallets** (when switched on), **Transfer**, **Returns**, **Count**, **Bins**, **Stock**, **Log** and **Offline**.
+Turn on **Warehouse mode** in the settings. A new menu item **Warehouse mode** opens big buttons for staff on a phone: **Receive**, **Pick**, **Waves**, **Packing**, **Boxes and pallets**, **Handover**, **Deliveries** and **Cash on delivery** (when switched on), **Transfer**, **Returns**, **Count**, **Bins**, **Stock**, **Log** and **Offline**.
 
 ### Receive goods against a purchase order
 
@@ -164,6 +165,41 @@ Give goods that are already in stock a box or a pallet with its own number, and 
 - **Open:** the goods stay in the same place as loose pieces.
 
 Packages never change how much stock you have. When someone picks from a bin, the app counts the loose pieces first, and then the oldest package in that bin. A red note tells you when the goods of a package that is not in a bin yet were already sold: count it.
+
+### Hand parcels to a courier
+
+Turn on **Courier handover and cash on delivery** in the settings, and add your couriers there. Tick **Our own van and driver** for your own deliveries. For a courier, paste the link of its tracking page and write {no} where the tracking number goes.
+
+1. Open **Warehouse mode → Handover** and press the courier that is at the door.
+2. Scan every parcel. Without package labels, type the number of the order or the delivery note. Each parcel shows how many of its boxes were scanned, for example 1 / 2.
+3. Press the pencil to add the tracking number, or to correct the cash to collect.
+4. Press **Hand over**, type the driver's name and plate, and let the driver sign. If a box is missing, the app names it and asks you first.
+5. Print the list: addresses, boxes, cash to collect and the signature.
+
+### Follow the deliveries
+
+**Warehouse mode → Deliveries** shows what is on the way, what failed, what is coming back and what is finished.
+
+- **Delivered:** the date, who received it, the cash collected, a signature and photos. These stay with the delivery note. You can also tick many parcels and mark them in one step.
+- **Failed:** choose why, and the day of the next try. Then press **Try again**, or scan the parcel into a new handover.
+- **Send back to us:** when the parcel is here, press **It is back with us**, and put the goods in stock with a return.
+- **WhatsApp** opens a ready message to the customer with the tracking link. You press send yourself.
+
+Marked the wrong parcel? Press **Undo**. It works until the cash was settled or paid.
+
+### Cash on delivery: match what the courier paid
+
+Cash a courier collected is money they owe you, not money in your bank. The app keeps it in an account of its own for each courier, in **Bank and cash accounts**, outside your total balance.
+
+1. Open **Warehouse mode → Cash on delivery**. You see how much each courier still owes, and how much is on the way.
+2. Tick the parcels the courier paid for. Or press **Use the courier's list** and paste the rows from Excel (or choose a CSV file): the app finds each parcel, and lists the rows that don't match.
+3. Correct an amount if the courier paid less. Tick **The rest will not come** to close the difference; it goes to cash over / short.
+4. Type the fees the courier took off, and choose the expense account. Choose VAT only when you have the courier's tax invoice. If you already entered the courier's bill, choose **The courier's bill, already entered** and the supplier.
+5. Choose the bank account and press **Record the payment**.
+
+The app records a receipt from each customer on the delivery day, moves the rest to your bank and books the fees. **Settle customers now** records the receipts before the courier pays. If a parcel in the list was not marked delivered yet, the payment marks it. **Undo** on a courier payment takes back the bank and fee entries; the customers stay settled.
+
+Customers in another currency must be recorded by hand. These screens need the internet.
 
 ### Transfers on the road
 
@@ -242,14 +278,15 @@ A bin that is full, kept for another item, or has the wrong temperature is refus
 
 ## Who can do what
 
-In **Settings → Users**, each user's **Permissions** has a **Warehouse (WMS)** part with four actions:
+In **Settings → Users**, each user's **Permissions** has a **Warehouse (WMS)** part. The main actions:
 
 - **Set up bins, zones and default bins**
 - **Put away** (place "not yet placed" stock in bins)
 - **Move stock between bins**
 - **Print labels and shipping labels**
+- **Hand over parcels and mark deliveries**: enough for a driver, who then sees no accounts
 
-Each one is **As before**, **Allowed** or **Not allowed**. "As before" follows the older rights: set-up and labels follow **Items**, put away and move follow **Stock transfers**. So a storekeeper can put stock away without being allowed to move it around, or move stock without editing items. Owners and admins can always do everything.
+Each one is **As before**, **Allowed** or **Not allowed**. "As before" follows the older rights: set-up and labels follow **Items**, put away and move follow **Stock transfers**, deliveries follow **Delivery notes**. So a storekeeper can put stock away without being allowed to move it around, or move stock without editing items. Owners and admins can always do everything.
 
 ## Tips
 
