@@ -23,6 +23,7 @@ The **Warehouse (WMS)** page is for businesses that run a real warehouse. It sho
 - **Goods held for others**: consignment and storage goods, kept apart from your own stock. See [Goods held for others](/manager-guide/owner-stock).
 - **Tools and equipment**: who has your own tools and when they come back. See [Tools and equipment](/manager-guide/tools).
 - **Waves and couriers**: pick many orders in one walk (see **Waves** below). Part of the larger warehouse plans.
+- **Packing station and packages**: scan goods into boxes with their own number, and move whole boxes or pallets (see **Packing station** below). Part of the larger warehouse plans.
 - **Which bin to empty first**: when an item sits in more than one bin, choose the first one on the walk, the oldest stock, the newest stock, the fullest bin (fewer stops) or the bin with the least (to empty it).
 
 ## Make bins in one step
@@ -97,7 +98,7 @@ Open **Inventory → Lots and stock age**. It has these tabs:
 
 ## Warehouse mode (phone screens)
 
-Turn on **Warehouse mode** in the settings. A new menu item **Warehouse mode** opens big buttons for staff on a phone: **Receive**, **Pick**, **Waves** (when switched on), **Transfer**, **Returns**, **Count**, **Bins**, **Stock**, **Log** and **Offline**.
+Turn on **Warehouse mode** in the settings. A new menu item **Warehouse mode** opens big buttons for staff on a phone: **Receive**, **Pick**, **Waves**, **Packing** and **Boxes and pallets** (when switched on), **Transfer**, **Returns**, **Count**, **Bins**, **Stock**, **Log** and **Offline**.
 
 ### Receive goods against a purchase order
 
@@ -141,6 +142,28 @@ Turn on **Waves and couriers** in the settings. Add your **Couriers** there, wit
 6. **Print all packing slips** prints one page per order.
 
 A wave holds up to 100 orders and leaves from one location. You can take one order out, or cancel the wave: its open orders go back to the queue.
+
+### Packing station: scan goods into boxes
+
+Turn on **Packing station and packages** in the settings. Pick the orders first: packing starts when an order has its delivery note.
+
+1. Open **Warehouse mode → Packing**. Scan or type the number of the order, delivery note or pick list. After a wave, the tote number is shown next to each order.
+2. Scan each item into the box. The app stops you when an item is not on the order, or when it is one too many.
+3. Box full? Press **Close this box** and carry on with the next one. Every box gets its own number, such as PKG-000012. Type the weight if you know it; when all the items have a weight, the app fills it in.
+4. After the last scan the box closes and the labels open for printing, one for each box, with its number as the barcode. Turn off **After the last scan, close the box and print the labels** if you want to do this yourself.
+
+**Put in all that is left** is for small orders that you don't want to scan. **Cash to collect on delivery** is printed on the labels; it does not change the accounts. To correct a box, press the pencil. To take it apart, press the delete icon and throw its label away.
+
+### Boxes and pallets in stock
+
+Give goods that are already in stock a box or a pallet with its own number, and handle them as one.
+
+- **On arrival:** save the receipt, then press **Make packages** in the message (with **Receipts add stock** on). Or open **Warehouse mode → Boxes and pallets → Make packages**.
+- **Move:** scan the label of one or more packages, press **Move** and scan the bin. Everything inside moves with it.
+- **Split:** make smaller packages out of a pallet, for example 4 boxes of 20. What you leave stays on the pallet.
+- **Open:** the goods stay in the same place as loose pieces.
+
+Packages never change how much stock you have. When someone picks from a bin, the app counts the loose pieces first, and then the oldest package in that bin. A red note tells you when the goods of a package that is not in a bin yet were already sold: count it.
 
 ### Transfers on the road
 
