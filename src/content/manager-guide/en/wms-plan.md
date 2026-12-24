@@ -29,7 +29,21 @@ Below that you see what your plan has and what it does not.
 
 Nothing is switched off and nothing is deleted. Your locations, bins and batches keep working. You just cannot add more until you are within the plan.
 
+## Choose a plan and pay by card
+
+When paying by card is open for your business, the owner and admins see **Choose your plan** on this page.
+
+1. Choose **Monthly** or **Yearly**. Yearly costs ten months.
+2. Press **Choose** on the plan. Stripe's secure page opens; MarkZone never sees your card number.
+3. Pay. You come back to this page and the plan is on. 5% VAT is added to the prices shown.
+
+If more than two free days are left, you pay when they end.
+
+- **Another plan:** press **Choose** on it. The price difference for the rest of the period is worked out at once. If the card is refused, nothing changes.
+- **Card, invoices or cancel:** press **Card and invoices**. A cancelled plan runs until the end of the time you paid for. After that the business is read-only until you choose a plan; your data stays.
+- **A payment did not go through:** a red note shows on this page. Check the card and pay the open invoice under **Card and invoices**.
+
 ## Tips
 
-- To change your plan, contact MarkZone.
+- If you do not see **Choose your plan**, contact MarkZone to change your plan.
 - During the free trial you work with the limits shown on this page. See [Open an account in MarkZone WMS](/manager-guide/wms-start).
