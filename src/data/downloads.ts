@@ -1,10 +1,10 @@
 /** Downloads page data (EN + AR). To publish a new version, change `version`, `file`, `size`, `date` and `url` below. */
 export const MANAGER_DESKTOP = {
-  version: '1.0.0',
-  file: 'MarkZone-Manager_1.0.0_x64-setup.exe',
+  version: '1.0.4',
+  file: 'MarkZone-Manager_1.0.4_x64-setup.exe',
   size: '4 MB',
-  date: '2026-12-07',
-  url: 'https://github.com/MarkZoneTech/markzone-manager-releases/releases/download/v1.0.0/MarkZone-Manager_1.0.0_x64-setup.exe',
+  date: '2026-12-23',
+  url: 'https://github.com/MarkZoneTech/markzone-manager-releases/releases/download/v1.0.4/MarkZone-Manager_1.0.4_x64-setup.exe',
   releases: 'https://github.com/MarkZoneTech/markzone-manager-releases/releases/latest',
 };
 
