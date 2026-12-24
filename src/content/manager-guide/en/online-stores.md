@@ -40,6 +40,7 @@ One store order can leave from two locations. You then get one sales order for e
 | Error | The sales order could not be made. The reason shows next to it |
 | Sales order made | The sales order is in MarkZone Manager |
 | Changed in the store | The order was changed or cancelled in the store after you started on it here. Check it before you deliver |
+| Needs a look | Something only you can settle, such as a refund in the store without a credit note here. The reason shows next to it |
 | Total differs | The sales orders do not add up to the total in the store |
 | Finished in the store | It was already sent, so nothing is made here |
 | Cancelled | Cancelled in the store |
@@ -49,6 +50,41 @@ One store order can leave from two locations. You then get one sales order for e
 Tap an order number to see the buyer, the delivery address, the items and a link to the sales order. Fix the reason in **Setup**, then tap **Try again**, or **Process now** for all of them.
 
 If you already entered the order yourself, open it and tap **Entered by hand**. No sales order is made, and the order no longer holds stock.
+
+## Tell the store about deliveries and returns
+
+In **Setup**, under **What Shopify is told** (or the name of your store), choose:
+
+| Setting | What it does |
+|---|---|
+| Send deliveries | A delivery note here marks the items as sent in the store |
+| Wait for the tracking number | The delivery is sent only once you enter its tracking number |
+| Shopify emails the buyer | The buyer gets the store's own message with the tracking details |
+| Send returns | Goods you take back here are recorded as a return in the store |
+
+To add the tracking details, open the store order or the delivery note. Fill in the **Courier**, the **Tracking number** and the **Tracking link**, then tap **Save**. You can correct them later, and the store gets the new ones.
+
+Next to each delivery you see whether the store knows about it. If it **Could not be sent**, read the reason, fix it, and tap **Send again**.
+
+Money is never paid back from here. Refund the buyer in the store itself.
+
+## Invoices and receipts
+
+MarkZone can make the invoice and the receipt of each store order. In **Setup**, under **Invoices and money**, choose:
+
+1. **Make the invoice**
+   - **Never, I make it myself**: you make invoices from the sales orders.
+   - **When paid or sent, whichever is first**: suits most stores. A cash on delivery order is invoiced for what each delivery note says.
+   - **When the goods leave**: one invoice for each delivery. If the customer paid in an earlier month, the order is marked so you can check the VAT period.
+2. **Orders placed from**: orders placed before this day are left to you.
+3. **Money goes to**: the bank or cash account the payments arrive in. Choose **Do not make receipts** to enter them yourself.
+4. Tap **Save**.
+
+The invoices, receipts, credit notes and refund payments of an order show in its window. If a paid order is cancelled in the store before you start on it, MarkZone makes the credit note, and the refund payment if it made a receipt.
+
+MarkZone leaves an order to you when you invoiced it by hand, when you deleted its automatic invoice or receipt, when only part of it is paid, or when its total is not the same as in the store.
+
+The payment company keeps a fee. Enter that fee yourself when it pays you.
 
 ## Stock to sell
 
@@ -77,4 +113,4 @@ Turn on **Send the stock** in **Setup** when these numbers are right. MarkZone t
 
 - To stop for a while, tap **Pause** in **Setup**. Tap **Resume** to continue.
 - **Remove store** stops new orders. The sales orders already made stay.
-- You need the **Online store setup** permission to change the setup, and permission for sales orders to see and process the orders.
+- You need the **Online store setup** permission to change the setup, and permission for sales orders to see and process the orders. To enter tracking details you need permission to change delivery notes. The person who processes the orders also needs permission to make sales invoices, receipts, payments and credit notes, if MarkZone makes them.
