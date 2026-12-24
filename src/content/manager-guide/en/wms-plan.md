@@ -41,7 +41,10 @@ If more than two free days are left, you pay when they end.
 
 - **Another plan:** press **Choose** on it. The price difference for the rest of the period is worked out at once. If your bank wants you to confirm, or refuses the card, Stripe's page opens: confirm there or use another card. Until it is paid, your plan stays as it is.
 - **Card, invoices or cancel:** press **Card and invoices**. A cancelled plan runs until the end of the time you paid for. After that the business is read-only until you choose a plan; your data stays.
-- **A payment did not go through:** a red note shows on this page. Check the card and pay the open invoice under **Card and invoices**.
+- **A payment did not go through:** owners and admins see a note at the top of the app with the last day everything still works. After that day the business is read-only until you pay. To fix it:
+  1. Press **Card and invoices**.
+  2. Add a card that works and make it the default one. The old card stays in use for the next months if you skip this.
+  3. Pay the open invoice. The plan is active again at once.
 
 ## Tips
 
