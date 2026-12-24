@@ -8,7 +8,7 @@ updated: 2026-12-24
 
 The **Online stores** page turns the orders of your online store into sales orders, ready to pick and deliver. It also works out how much of each product the store may sell. It is in the side menu under **Sales**, and shows only when online stores are switched on for your business.
 
-You can add Shopify, WooCommerce and Wix stores, and more than one of each. **Connecting to the store itself is not available yet.** You can already add the store and choose its settings. Locations and products appear once the store is connected.
+You can add Shopify, WooCommerce and Wix stores, and more than one of each. **Shopify** stores can be connected; WooCommerce and Wix cannot be connected yet. You can add any store and choose its settings first. Locations and products appear once the store is connected.
 
 ## Set it up
 
@@ -27,6 +27,30 @@ Open **Online stores**, choose your store type, and go to the **Setup** tab. The
 Locations and products save as soon as you choose them.
 
 Link each store location to its own location, and each item to one store product only. If two are linked to the same one, the setup box tells you and no stock is sent for it.
+
+## Connect Shopify
+
+You need to be the owner of the Shopify store, or have permission to install apps in it. Orders in Shopify must use the same currency as your business here.
+
+1. In your Shopify admin, open the **MarkZone WMS** app. If you do not have it, install it first.
+2. Shopify lists the access the app needs. Allow it.
+3. Shopify brings you to MarkZone. Sign in if you are asked to.
+4. Choose the **Business** the store belongs to. If you prepared the store here before, choose it under **Store settings**.
+5. Tap **Link the store**.
+
+The locations, products and open orders arrive in a minute or two. After that, new orders arrive by themselves. **Process now** fetches them at once.
+
+If **Setup** says that the live link is not available yet, ask MarkZone when it opens.
+
+| What you see | What to do |
+|---|---|
+| Shopify no longer accepts the connection | Tap **Connect again** in **Setup** |
+| The MarkZone app was removed in Shopify | Tap **Connect again**. Your settings and links are still here |
+| The store is closed or its plan has ended | Reopen the store in Shopify. Orders then arrive again by themselves |
+
+**When stock is sent:** if Shopify shows a quantity MarkZone does not expect, MarkZone reads the new orders first and only then corrects the number. A quantity you change by hand in Shopify is replaced within a day, so change stock in MarkZone.
+
+**When a buyer asks for their data:** the request shows in **Setup** with the order numbers. Open those orders, send the buyer what is shown, and tap **Done**. If a buyer asks to be forgotten, their name, address and note are removed from the store orders by themselves.
 
 ## Orders
 
@@ -112,5 +136,6 @@ Turn on **Send the stock** in **Setup** when these numbers are right. MarkZone t
 ## Tips
 
 - To stop for a while, tap **Pause** in **Setup**. Tap **Resume** to continue.
-- **Remove store** stops new orders. The sales orders already made stay.
+- **Remove store** stops new orders, and MarkZone forgets its access to the store. The sales orders already made stay. If you link the same Shopify store again, its orders come back and nothing is made twice.
+- Shopify takes whole quantities only. A delivery of 1.5 cannot be sent to it.
 - You need the **Online store setup** permission to change the setup, and permission for sales orders to see and process the orders. To enter tracking details you need permission to change delivery notes. The person who processes the orders also needs permission to make sales invoices, receipts, payments and credit notes, if MarkZone makes them.
