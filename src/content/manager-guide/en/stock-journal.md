@@ -25,7 +25,7 @@ Under each journal you see the stock value on its last day. It is the same figur
 1. Press **Connect Zoho Books**, sign in at Zoho and allow the access.
 2. If you have more than one company there, choose the right one. It must use the same currency as this business.
 3. Choose **one journal per month or per day**, and the first day to send. Zoho Books must already hold the stock value of the day before; the page shows it.
-4. Choose an account in Zoho Books for each line. For stock, make an asset account such as "Warehouse stock".
+4. Choose an account in Zoho Books for each line. For stock, first add an asset account in Zoho Books, such as "Warehouse stock" (type Other Current Asset). Its own "Inventory Asset" account does not accept journals, so it is not in the list.
 5. Switch on **Send the journals automatically**, or press **Send now**.
 
 Journals arrive as drafts, so your accountant can look at them first. Switch on **Post the journals at once** if you do not need that step.
