@@ -38,5 +38,5 @@ MarkZone WMS هو برنامج المستودع بروحه، بدون محاسب
 
 ## نصايح
 
-- تستخدم برنامج محاسبة ثاني؟ شوف [قيد المخزون و Zoho Books و Xero](/ar/manager-guide/stock-journal).
+- تستخدم برنامج محاسبة ثاني؟ شوف [قيد المخزون و Zoho Books و Xero و QuickBooks](/ar/manager-guide/stock-journal).
 - تبي المحاسبة بعد؟ اطلب من ماركزون ينقلونك إلى MarkZone Manager. مخزونك وسجلك يبقون مثل ما هم.
