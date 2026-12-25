@@ -31,7 +31,7 @@ Talk to it like a colleague who knows your books. For example: "How were sales t
 
 - It can see and do only what you can in the app: the same businesses, modules and permissions.
 - It asks you before it creates, changes or deletes anything, and every action is recorded in [History](/manager-guide/settings-history).
-- In Claude, open the + menu → MarkZone Manager for ready-made prompts: Morning brief, Enter supplier bills, Chase overdue invoices, Month review and Cash outlook.
+- In Claude, open the + menu → MarkZone Manager for ready-made prompts: Morning brief, Enter supplier bills, Enter customer orders, Chase overdue invoices, Month review and Cash outlook.
 
 ## Enter a supplier bill
 
@@ -42,6 +42,17 @@ Talk to it like a colleague who knows your books. For example: "How were sales t
 5. Attach the original bill at the bottom of the page, then tap **Post invoice**.
 
 A draft is not in your accounts until you post it in the app; the AI app can't post it. A bill that is already entered is refused.
+
+## Enter a customer's order
+
+1. In your AI app, paste the customer's email or WhatsApp message, or attach the order as a PDF or photo, and write "Make a draft sales order from this." If your AI app is connected to your mailbox, you can ask it to read the email there.
+2. MarkZone Manager finds the customer and the items. If something isn't clear, such as which item or how many, you are asked.
+3. Say yes, and it saves a **draft** sales order and gives you the link.
+4. Open the draft, read the box at the top, then tap **Confirm order**.
+
+- The prices are always yours: from your quote, the customer's price list or the item. If the message says another price, you see both.
+- You are warned when the email came from an address you don't have for this customer, or the delivery address is new. Call the customer before you confirm.
+- An order that is already entered is refused. A draft doesn't hold any stock.
 
 ## Disconnect
 
