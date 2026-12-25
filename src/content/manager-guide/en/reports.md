@@ -3,7 +3,7 @@ title: Reports
 description: Run financial reports in MarkZone Manager, from the balance sheet, profit and loss and cash flow to the general ledger, aged balances and VAT reports.
 section: reports
 order: 1
-updated: 2026-12-17
+updated: 2026-12-25
 ---
 
 The Reports page holds your financial reports. Each report is a tab. Every report can be printed, and most can be copied to Excel.
@@ -17,6 +17,7 @@ In the side menu, open **Reports**, then choose the tab.
 | **Balance sheet** | What you own and owe on a date, with **Total assets** and **Total liabilities & equity** |
 | **Profit & loss** | Income and expenses for a period, and the **Net profit** or **Net loss** |
 | **Cash flow statement** | Money in and out of bank and cash accounts, by the cash flow group on each account |
+| **Cash forecast** | The expected bank and cash balance for the next weeks. See below |
 | **Changes in equity** | How each equity account moved in the period |
 | **Cash summary** | **Money in** and **Money out** for each account, and the cash at the start and end |
 | **Unrealised exchange differences** | What open balances in other currencies would gain or lose at the latest rate |
@@ -35,6 +36,19 @@ In the side menu, open **Reports**, then choose the tab.
 2. To compare, choose **Compare with** (balance sheet) or **Compare from** and **Compare to** (profit and loss).
 3. Tap an account to open its general ledger.
 4. Tap **Print** to print, or **Copy to Excel** and paste it into a sheet.
+
+## Cash forecast
+
+The forecast starts from your bank and cash balance today and adds what your books already know, week by week: open invoices and bills, cheques, recurring documents, contracts, salaries and VAT. If you don't see this tab, ask MarkZone.
+
+1. Choose how far to **Look ahead**: 4 to 26 weeks.
+2. Look at **Lowest balance**. If it is below zero, tap that week to see what causes it.
+3. Type a number in **Customers pay later (days)** to see what happens if they are late.
+4. Turn **Add everyday sales and costs** on or off. This is the weekly average of what was paid at once in the last 13 weeks.
+
+- A customer with three or more paid invoices is expected as late as they usually pay.
+- Invoices more than 90 days late are not counted, and are shown below the table.
+- New sales on credit, drafts, loans and corporate tax are not in it. It is an estimate, not a promise.
 
 ## Useful options
 

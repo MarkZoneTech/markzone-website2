@@ -54,6 +54,12 @@ A draft is not in your accounts until you post it in the app; the AI app can't p
 - You are warned when the email came from an address you don't have for this customer, or the delivery address is new. Call the customer before you confirm.
 - An order that is already entered is refused. A draft doesn't hold any stock.
 
+## Ask about your cash
+
+Ask "Will we have enough cash for the next two months?" MarkZone Manager works out the forecast from your books, and the AI explains it: the lowest week, what causes it, and which amounts are only estimates.
+
+You can also try "What if customers pay 15 days late?" or "Can I buy a van for 60,000 in February?" Nothing is saved. The same forecast is in [Reports](/manager-guide/reports), if your business has it.
+
 ## Disconnect
 
 **My AI connections** lists your connected apps. Tap **Disconnect** to stop one at once. You can also disconnect from the AI app.
