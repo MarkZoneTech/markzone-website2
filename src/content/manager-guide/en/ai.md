@@ -8,6 +8,8 @@ updated: 2026-12-25
 
 The AI assistant connects MarkZone Manager to your own AI app: Claude, ChatGPT or Gemini. Then you can ask about the business, or ask it to do things, in chat or by voice.
 
+> **AI can make mistakes.** It can misread a document or explain something wrongly. Check figures and entries in MarkZone Manager before you rely on them. For tax and important accounting decisions, ask your accountant.
+
 ## Before you start
 
 - The AI assistant connector is an add-on. If the page says the business doesn't have it yet, ask MarkZone to turn it on.
@@ -21,7 +23,7 @@ The AI assistant connects MarkZone Manager to your own AI app: Claude, ChatGPT o
    - **Claude**: claude.ai or Claude Desktop → Settings → Connectors → Add custom connector. It then works in the Claude phone app too.
    - **ChatGPT**: chatgpt.com → Settings → Apps & Connectors → Advanced → Developer mode → Create. Your ChatGPT plan must allow custom connectors.
    - **Gemini**: gemini.google.com → Settings → Connected apps → Add custom app.
-4. The AI app opens a MarkZone page. Sign in with your MarkZone email and password, choose the businesses it can use, and tap **Allow**.
+4. The AI app opens a MarkZone page. Sign in with your MarkZone email and password, check the businesses listed, and tap **Allow**.
 
 No key is needed.
 
@@ -31,7 +33,16 @@ Talk to it like a colleague who knows your books. For example: "How were sales t
 
 - It can see and do only what you can in the app: the same businesses, modules and permissions.
 - It asks you before it creates, changes or deletes anything, and every action is recorded in [History](/manager-guide/settings-history).
-- In Claude, open the + menu → MarkZone Manager for ready-made prompts: Morning brief, Enter supplier bills, Enter customer orders, Chase overdue invoices, Month review, Cash outlook and Warehouse today.
+- In Claude, open the + menu → MarkZone Manager for ready-made prompts: Show me how to use it, Help me record something, Morning brief, Enter supplier bills, Enter customer orders, Chase overdue invoices, Month review, Cash outlook and Warehouse today.
+
+## Let it guide you
+
+**Using the app.** Ask "How do I make a credit note?" or "Show me how to use MarkZone Manager, step by step." The AI answers from this manual, names the exact buttons, and gives you a link to the screen. If the manual doesn't cover something, it says so.
+
+**Recording things correctly.** Tell it what happened, such as "The owner took 5,000 from the cash box" or "We bought a car." It asks for what is missing, explains what goes up and down in your books, and offers to prepare it. Nothing is saved before your yes.
+
+- It doesn't replace your accountant. It tells you when a decision is one for them.
+- For tax rules, it is told to use only the official UAE government websites, or to say that it can't confirm the answer.
 
 ## Enter a supplier bill
 
