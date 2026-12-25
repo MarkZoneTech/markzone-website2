@@ -60,6 +60,10 @@ Ask "Will we have enough cash for the next two months?" MarkZone Manager works o
 
 You can also try "What if customers pay 15 days late?" or "Can I buy a van for 60,000 in February?" Nothing is saved. The same forecast is in [Reports](/manager-guide/reports), if your business has it.
 
+## Ask for a check of your books
+
+Ask "Did we enter any supplier bill twice?" or "Is anything unusual this month?" MarkZone Manager looks for possible double entries and unusual amounts, and the AI tells you which documents to open. It changes nothing. You mark a finding as fine in [Reports](/manager-guide/reports) → **Things to check**, if your business has it.
+
 ## Disconnect
 
 **My AI connections** lists your connected apps. Tap **Disconnect** to stop one at once. You can also disconnect from the AI app.

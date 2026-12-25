@@ -18,6 +18,7 @@ In the side menu, open **Reports**, then choose the tab.
 | **Profit & loss** | Income and expenses for a period, and the **Net profit** or **Net loss** |
 | **Cash flow statement** | Money in and out of bank and cash accounts, by the cash flow group on each account |
 | **Cash forecast** | The expected bank and cash balance for the next weeks. See below |
+| **Things to check** | Possible double entries and unusual amounts. See below |
 | **Changes in equity** | How each equity account moved in the period |
 | **Cash summary** | **Money in** and **Money out** for each account, and the cash at the start and end |
 | **Unrealised exchange differences** | What open balances in other currencies would gain or lose at the latest rate |
@@ -49,6 +50,26 @@ The forecast starts from your bank and cash balance today and adds what your boo
 - A customer with three or more paid invoices is expected as late as they usually pay.
 - Invoices more than 90 days late are not counted, and are shown below the table.
 - New sales on credit, drafts, loans and corporate tax are not in it. It is an estimate, not a promise.
+
+## Things to check
+
+MarkZone Manager looks through your documents for things a person should look at. A finding is a question, not a mistake. If you don't see this tab, ask MarkZone.
+
+| Finding | When you see it |
+|---|---|
+| **Bill entered twice?** | Same supplier and the same bill number, or the same total within 10 days |
+| **Paid twice?** | The same amount to the same supplier or person within 7 days |
+| **Unusually large bill** | More than 3 times the usual bill from this supplier |
+| **Unusually large cost** | More than 4 times the usual amount in the account |
+| **Purchase price changed a lot** | The unit price is far from your last purchases of the item |
+| **Sold below cost** | The price without VAT is less than the cost of the goods |
+| **Dated far ahead** | The date is more than a month from now |
+
+1. Choose how far to **Look back**.
+2. Tap a document number to open it, and correct it if it is wrong.
+3. If it is right, tap **It is fine**, and it leaves the list. You find it again under **Marked as fine**.
+
+Unusual bills and costs need some history first: at least 5 earlier bills from the supplier, or 8 earlier amounts in the account.
 
 ## Useful options
 
