@@ -54,6 +54,12 @@ Talk to it like a colleague who knows your books. For example: "How were sales t
 
 A draft is not in your accounts until you post it in the app; the AI app can't post it. A bill that is already entered is refused.
 
+### The bill is already paid
+
+Say so: "This is an expense, paid by card from the Emirates NBD account." The AI saves it as a draft **payment** with expense lines instead of a purchase invoice, and the shop doesn't have to be in your supplier list. Open the draft, check the account it was paid from, then tap **Post expense**. If the AI saved it the wrong way, tell it, and it replaces the draft.
+
+Use an invoice, not an expense, when you still owe part of the bill or when the goods go into your stock.
+
 ## Enter a customer's order
 
 1. In your AI app, paste the customer's email or WhatsApp message, or attach the order as a PDF or photo, and write "Make a draft sales order from this." If your AI app is connected to your mailbox, you can ask it to read the email there.
