@@ -31,7 +31,7 @@ Talk to it like a colleague who knows your books. For example: "How were sales t
 
 - It can see and do only what you can in the app: the same businesses, modules and permissions.
 - It asks you before it creates, changes or deletes anything, and every action is recorded in [History](/manager-guide/settings-history).
-- In Claude, open the + menu → MarkZone Manager for ready-made prompts: Morning brief, Enter supplier bills, Enter customer orders, Chase overdue invoices, Month review and Cash outlook.
+- In Claude, open the + menu → MarkZone Manager for ready-made prompts: Morning brief, Enter supplier bills, Enter customer orders, Chase overdue invoices, Month review, Cash outlook and Warehouse today.
 
 ## Enter a supplier bill
 
@@ -63,6 +63,16 @@ You can also try "What if customers pay 15 days late?" or "Can I buy a van for 6
 ## Ask for a check of your books
 
 Ask "Did we enter any supplier bill twice?" or "Is anything unusual this month?" MarkZone Manager looks for possible double entries and unusual amounts, and the AI tells you which documents to open. It changes nothing. You mark a finding as fine in [Reports](/manager-guide/reports) → **Things to check**, if your business has it.
+
+## Ask about the warehouse
+
+This needs the [warehouse](/manager-guide/warehouse) module.
+
+- **What expires next month?** You get the lots, quantities and places, earliest first. It needs lot numbers and expiry dates switched on, and it tells you when some stock has no date.
+- **Where is this item?** You get every location and bin with its quantity. You can ask by name, code or barcode.
+- **Make a pick list for today.** It takes the orders whose **Ship by** date is today or earlier. For orders without a date, it asks you which to pick. You see the lists first, and they are saved after your yes.
+
+A pick list doesn't move any stock. Your team picks and scans it in **Warehouse mode → Pick** as usual.
 
 ## Disconnect
 
