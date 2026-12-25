@@ -25,6 +25,7 @@ The **Warehouse (WMS)** page is for businesses that run a real warehouse. It sho
 - **Waves and couriers**: pick many orders in one walk (see **Waves** below). Part of the larger warehouse plans.
 - **Packing station and packages**: scan goods into boxes with their own number, and move whole boxes or pallets (see **Packing station** below). Part of the larger warehouse plans.
 - **Courier handover and cash on delivery**: scan parcels out to a courier, follow each delivery, and match the cash they collected (see **Hand parcels to a courier** below). Part of the larger warehouse plans.
+- **Tasks, top-up and sets**: give each person their work, keep the pick bins filled, make sets, and pick kits by their parts (see **Tasks: who does what** below). Part of the larger warehouse plans.
 - **Which bin to empty first**: when an item sits in more than one bin, choose the first one on the walk, the oldest stock, the newest stock, the fullest bin (fewer stops) or the bin with the least (to empty it).
 
 ## Make bins in one step
@@ -99,7 +100,7 @@ Open **Inventory → Lots and stock age**. It has these tabs:
 
 ## Warehouse mode (phone screens)
 
-Turn on **Warehouse mode** in the settings. A new menu item **Warehouse mode** opens big buttons for staff on a phone: **Receive**, **Pick**, **Waves**, **Packing**, **Boxes and pallets**, **Handover**, **Deliveries** and **Cash on delivery** (when switched on), **Transfer**, **Returns**, **Count**, **Bins**, **Stock**, **Log** and **Offline**.
+Turn on **Warehouse mode** in the settings. A new menu item **Warehouse mode** opens big buttons for staff on a phone: **Tasks** and **Top up** (when switched on), **Receive**, **Pick**, **Waves**, **Packing**, **Boxes and pallets**, **Handover**, **Deliveries** and **Cash on delivery** (when switched on), **Transfer**, **Returns**, **Count**, **Bins**, **Stock**, **Log** and **Offline**.
 
 ### Receive goods against a purchase order
 
@@ -201,6 +202,40 @@ The app records a receipt from each customer on the delivery day, moves the rest
 
 Customers in another currency must be recorded by hand. These screens need the internet.
 
+### Tasks: who does what
+
+Switch on **Tasks, top-up and sets**. Then **Warehouse mode → Tasks** shows each person their own work first, then the urgent work.
+
+- Pick lists and waves come into the list by themselves. To give one to somebody, open it and choose a name under **For**. Or tick several tasks in the list and press **Give**.
+- **New task** adds other work: **Make a set**, **Change labels**, **Put stickers** (for example Arabic stickers on imported goods), **Put away** or **Other work**. Choose who does it, the day, and whether it is urgent.
+- Staff press **Start**, do the work, and press **Finish**. A pick task closes when the pick list is finished.
+
+Staff who may not plan tasks see their own tasks and the ones not given to anybody.
+
+**Bin groups:** press **Bin groups** and tick the groups each person picks from, for example only zone A. They then see only the lines in those bins, so two people can pick one order together. Each one saves their part. The order can be finished when all parts are picked. Bins with no group are for everybody. The group of a bin is the zone you typed in **Make bins**, for example A. A bin added by its code alone has no group.
+
+### Top up: fill the pick bins from reserve
+
+A pick bin is the easy bin your staff pick from. The rest of the stock stays in reserve bins.
+
+1. Open **Warehouse mode → Top up**. Choose the item and its pick bin, and type the **Least** and the **Most** it should hold.
+2. When a pick bin falls below its least, it shows under **To bring now**, with how many to bring to reach the most.
+3. Press **Make the tasks**. Staff scan the bin they take from, the item and the pick bin, then press **Finish**. The stock moves between the bins.
+
+### Make a set
+
+A set is several items sold as one item that you keep in stock, for example a gift box.
+
+1. **Tasks → New task → Make a set**. Choose the item, the quantity, and the parts of one set.
+2. The person who makes it sees which bin to take each part from. They can change the bin or the quantity, and choose the bin for the finished sets.
+3. **Finish** takes the parts out of stock and puts the sets in, at the cost of the parts. It is saved as a [production order](/manager-guide/production-orders). Delete that production order to undo it.
+
+Tick **Remember these parts for next time** to keep the parts. With **Ask for it by itself** on, picking an order that needs more sets than you have opens a task to make the rest.
+
+### Kits: pick the parts
+
+With **Tasks, top-up and sets** on, an order with a kit shows the parts of the kit on the pick list, each with its bin. The delivery note and the invoice still show the kit. Only whole kits can be delivered. Kits and sets with items that have lot numbers are not included yet: pick those by hand.
+
 ### Transfers on the road
 
 **Transfer** shows the goods on their way between your locations. Tap **Ship goods**, choose **From** and **To**, scan the items, and tap **Ship**. The goods leave the first location at once and wait in a location called **In transit** (Manager makes it for you). When the truck arrives, open the transfer and tap **Everything arrived** with the arrival date. If something is missing, receive it and record the shortage with a stock adjustment.
@@ -285,8 +320,9 @@ In **Settings → Users**, each user's **Permissions** has a **Warehouse (WMS)**
 - **Move stock between bins**
 - **Print labels and shipping labels**
 - **Hand over parcels and mark deliveries**: enough for a driver, who then sees no accounts
+- **Plan warehouse tasks: give out work, bin groups, sets**
 
-Each one is **As before**, **Allowed** or **Not allowed**. "As before" follows the older rights: set-up and labels follow **Items**, put away and move follow **Stock transfers**, deliveries follow **Delivery notes**. So a storekeeper can put stock away without being allowed to move it around, or move stock without editing items. Owners and admins can always do everything.
+Each one is **As before**, **Allowed** or **Not allowed**. "As before" follows the older rights: set-up and labels follow **Items**, put away and move follow **Stock transfers**, deliveries follow **Delivery notes**, and planning tasks follows the right to change **Items**. So a storekeeper can put stock away without being allowed to move it around, or move stock without editing items. Owners and admins can always do everything.
 
 ## Tips
 
