@@ -26,6 +26,7 @@ The **Warehouse (WMS)** page is for businesses that run a real warehouse. It sho
 - **Packing station and packages**: scan goods into boxes with their own number, and move whole boxes or pallets (see **Packing station** below). Part of the larger warehouse plans.
 - **Courier handover and cash on delivery**: scan parcels out to a courier, follow each delivery, and match the cash they collected (see **Hand parcels to a courier** below). Part of the larger warehouse plans.
 - **Tasks, top-up and sets**: give each person their work, keep the pick bins filled, make sets, and pick kits by their parts (see **Tasks: who does what** below). Part of the larger warehouse plans.
+- **Order planning and figures**: see which place each order should ship from, what orders wait for, goods the supplier sends straight to the customer, and how the warehouse is doing (see **Order planning** below). Part of the larger warehouse plans.
 - **Which bin to empty first**: when an item sits in more than one bin, choose the first one on the walk, the oldest stock, the newest stock, the fullest bin (fewer stops) or the bin with the least (to empty it).
 
 ## Make bins in one step
@@ -100,7 +101,7 @@ Open **Inventory → Lots and stock age**. It has these tabs:
 
 ## Warehouse mode (phone screens)
 
-Turn on **Warehouse mode** in the settings. A new menu item **Warehouse mode** opens big buttons for staff on a phone: **Tasks** and **Top up** (when switched on), **Receive**, **Pick**, **Waves**, **Packing**, **Boxes and pallets**, **Handover**, **Deliveries** and **Cash on delivery** (when switched on), **Transfer**, **Returns**, **Count**, **Bins**, **Stock**, **Log** and **Offline**.
+Turn on **Warehouse mode** in the settings. A new menu item **Warehouse mode** opens big buttons for staff on a phone: **Tasks**, **Top up**, **Order planning** and **Warehouse figures** (when switched on), **Receive**, **Pick**, **Waves**, **Packing**, **Boxes and pallets**, **Handover**, **Deliveries** and **Cash on delivery** (when switched on), **Transfer**, **Returns**, **Count**, **Bins**, **Stock**, **Log** and **Offline**.
 
 ### Receive goods against a purchase order
 
@@ -235,6 +236,40 @@ Tick **Remember these parts for next time** to keep the parts. With **Ask for it
 ### Kits: pick the parts
 
 With **Tasks, top-up and sets** on, an order with a kit shows the parts of the kit on the pick list, each with its bin. The delivery note and the invoice still show the kit. Only whole kits can be delivered. Kits and sets with items that have lot numbers are not included yet: pick those by hand.
+
+### Order planning: which place ships the order
+
+Switch on **Order planning and figures**. In the warehouse settings, give each place its **emirate** and its number in your list, and switch off **Orders ship from here** for places that never send orders, such as a van.
+
+**Warehouse mode → Order planning → Ship from** shows the orders that nobody is picking yet. For each one the app looks for:
+
+1. a place that has everything,
+2. then a place in the customer's emirate,
+3. then the first place in your list.
+
+Press **Use the suggested places** to move all of them, or choose another place on one order. The app never splits an order between two places. An order from an online store keeps the place that the store gave it.
+
+### Orders that wait for stock
+
+The tab **Waiting for stock** adds up what is missing in all open orders. It shows what is on its way, what is free in another place, and how many to buy. Check the supplier and the quantity, then press **Purchase order to …**.
+
+### Drop-ship: the supplier sends it to your customer
+
+This needs **Receipts add stock** and **Deliveries take stock out**.
+
+1. On an order with missing items press **Send straight from the supplier**. Check the supplier, the quantities and the address, then press **Make the purchase order**. Your warehouse no longer picks these goods.
+2. When the supplier has sent them, open the tab **Drop-ship** and press **The supplier sent it**. If only part was sent, change the quantity.
+3. The app makes the receipt and the delivery note together, so your stock stays the same. Enter the supplier's invoice and make the sales invoice as usual.
+
+Items with lot numbers cannot be sent this way.
+
+### Warehouse figures
+
+**Warehouse mode → Warehouse figures** has three tabs:
+
+- **Figures**: orders sent, how much went out the first time, the time from order to delivery note, on time, stock accuracy from your counts, and stock that does not move. Each figure shows the period before next to it.
+- **People**: orders, lines and units that each person picked and packed, with minutes per order. The clock starts when they open the work and stops at the last line they save. Staff who may not plan tasks see only their own work.
+- **Forecast**: what you will need in the next 14 to 90 days, from your own sales. It shows how many days your stock lasts and how much to order, and makes the purchase order. It is an estimate, so check it before a holiday, a season or an offer.
 
 ### Transfers on the road
 
