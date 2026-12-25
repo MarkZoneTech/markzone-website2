@@ -3,7 +3,7 @@ title: Contracts
 description: Write, approve, sign and bill customer and supplier contracts in MarkZone Manager, with milestones, recurring fees, time billing and a final settlement.
 section: contracts
 order: 1
-updated: 2026-12-17
+updated: 2026-12-25
 ---
 
 A contract holds the agreement with one customer or supplier: the period, the value, the scope of work and the clauses. It prints in full English and then full Arabic. Its invoices are normal sales or purchase invoices.
@@ -81,6 +81,23 @@ On the **Money** tab, set the **Money terms**:
 When a milestone is finished, tap **Mark done**, then **Make invoice**, or **Link invoice** to link one you made yourself. The summary shows the contract value, what is invoiced and paid, the advance not yet recovered and the retention held.
 
 The **Money** tab also has the **Cost budget** by category, compared with the costs booked on the contract's project, and **Guarantees and deposits** (guarantee cheques, bank guarantees and cash deposits).
+
+## Bill of quantities and progress claims
+
+Use the **Progress** tab when you are paid for the work done each month, not by fixed milestones. It works for customer contracts with a fixed value and for subcontractor contracts. It is part of **Business extras**. If you don't see it, ask MarkZone to switch it on.
+
+1. Under **Bill of quantities**, tap **Add lines** and write each line with its unit, quantity and rate. You can also tap **Paste from Excel**. The lines should add up to the contract value.
+2. After the contract is signed, tap **New claim**. Choose the date the work was done up to, then enter the total done from the start for each line, as a % or a quantity.
+3. Tap **Submit claim**, then **Print** it for the client or consultant.
+4. When they answer, change the lines to what they accepted, write who certified it and tap **Certify**. The print is now a payment certificate, with boxes to sign.
+5. Tap **Make invoice**. The advance is recovered bit by bit and the retention is held on the invoice.
+
+Good to know:
+
+- The payment certificate is not a tax invoice. The VAT is on the invoice.
+- Only one claim can be open at a time. To correct the last certified claim, tap **Reopen** before you make its invoice.
+- After claims start, extra work needs a signed variation. Add its line and choose the variation.
+- You cannot claim more than the contract quantity of a line.
 
 ## Recurring fees and time
 
