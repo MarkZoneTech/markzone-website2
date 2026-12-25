@@ -53,3 +53,4 @@ The new document copies the customer and every line, and stays linked to the quo
 
 - To make a similar quote for another customer, open the quote and tap **Copy**.
 - Set the usual validity once in **Settings**, **Form defaults** (**Valid for (days)**), so every new quote gets it automatically.
+- To follow up people before and after the quote, see [Leads](/manager-guide/leads).
