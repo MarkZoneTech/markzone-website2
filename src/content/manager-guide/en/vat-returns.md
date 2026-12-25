@@ -60,3 +60,4 @@ If you are an admin, **Lock transactions up to the end of this period** is ticke
 - Only a draft return can be deleted.
 - Before filing, compare the boxes with the VAT reports in Reports.
 - If the FTA asks for an audit file, see [FTA audit file](/manager-guide/audit-file).
+- For the tax on your yearly profit, see [Corporate tax](/manager-guide/corporate-tax).
