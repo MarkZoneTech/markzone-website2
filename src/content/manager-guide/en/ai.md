@@ -3,7 +3,7 @@ title: AI assistant
 description: Connect Claude, ChatGPT or Gemini to MarkZone Manager and ask about your business, make invoices or check overdue payments by chat or voice.
 section: settings
 order: 20
-updated: 2026-12-17
+updated: 2026-12-25
 ---
 
 The AI assistant connects MarkZone Manager to your own AI app: Claude, ChatGPT or Gemini. Then you can ask about the business, or ask it to do things, in chat or by voice.
@@ -31,7 +31,17 @@ Talk to it like a colleague who knows your books. For example: "How were sales t
 
 - It can see and do only what you can in the app: the same businesses, modules and permissions.
 - It asks you before it creates, changes or deletes anything, and every action is recorded in [History](/manager-guide/settings-history).
-- In Claude, open the + menu → MarkZone Manager for ready-made prompts: Morning brief, Chase overdue invoices, Month review and Cash outlook.
+- In Claude, open the + menu → MarkZone Manager for ready-made prompts: Morning brief, Enter supplier bills, Chase overdue invoices, Month review and Cash outlook.
+
+## Enter a supplier bill
+
+1. In your AI app, attach the bill as a PDF or a clear photo and write "Enter this supplier bill." You can attach several.
+2. The AI reads the bill. MarkZone Manager finds the supplier, items, accounts and VAT codes, and tells you what doesn't fit. If the supplier is new, it asks you to add it first.
+3. Say yes, and it saves a **draft** purchase invoice and gives you the link.
+4. Open the draft. The box at the top compares the totals on the bill with the draft and lists what to check.
+5. Attach the original bill at the bottom of the page, then tap **Post invoice**.
+
+A draft is not in your accounts until you post it in the app; the AI app can't post it. A bill that is already entered is refused.
 
 ## Disconnect
 
