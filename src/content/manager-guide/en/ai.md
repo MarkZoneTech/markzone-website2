@@ -92,6 +92,33 @@ If a feature is switched off for your business, the AI tells you.
 
 Ask "Show me the file attached to this bill." You get a link that works for 5 minutes. To attach a new file, open the document in the app.
 
+## Enter a bank statement
+
+Attach the bank statement as a PDF, a photo or an Excel file and say "Enter this statement."
+
+1. The AI reads every line. MarkZone Manager checks that the lines explain the opening and closing balance. If they don't, a line is missing or misread, and nothing is imported.
+2. It shows which lines are already in your books, and matches them after your yes.
+3. For the rest, it uses your [bank rules](/manager-guide/bank-rules), or asks you what each line is. Then it makes the receipt or payment.
+4. Ask "Is the bank reconciled?" You see what is on one side only.
+
+A line you imported before is skipped. Check the entries in [Bank accounts](/manager-guide/bank-accounts).
+
+## Bank, accounts and assets
+
+- **[Bank accounts](/manager-guide/bank-accounts) and [rules](/manager-guide/bank-rules)**: "Every month SALIK goes to motor vehicle expenses." You see only the last 4 digits of an account number or IBAN.
+- **Cheques**: "The cheque of Al Noor Trading was cleared today." It can also be deposited or bounced.
+- **[Cash closing](/manager-guide/cash-closing)**: say how much cash you counted, or how many notes and coins. It shows the difference before it closes the day.
+- **[Chart of accounts](/manager-guide/settings-chart-of-accounts), [tax codes](/manager-guide/settings-tax-codes) and [exchange rates](/manager-guide/settings-currencies)**: add one or change one. A tax code that is already on documents keeps its rate.
+- **[Fixed assets](/manager-guide/fixed-assets)**: add an asset, record the depreciation up to a date, or take a sold asset out. Depreciation is for all assets together.
+- **[Investments](/manager-guide/investments)**: save a price and record the gain or loss.
+
+## VAT return and corporate tax
+
+- **[VAT return](/manager-guide/vat-returns)**: "Save the VAT return for the last quarter." It shows every box and what you pay or get back.
+- **[Corporate tax paper](/manager-guide/corporate-tax)**: "How much corporate tax will we pay for this year?" MarkZone Manager works out the figures, not the AI. The AI asks you what the books don't show, such as losses from earlier years. This needs Business extras.
+
+Nothing is sent to the Federal Tax Authority. You file and pay in EmaraTax yourself, then tell the AI "I filed it" with the reference. Ask your tax adviser to check the figures first.
+
 ## Ask about your cash
 
 Ask "Will we have enough cash for the next two months?" MarkZone Manager works out the forecast from your books, and the AI explains it: the lowest week, what causes it, and which amounts are only estimates.
@@ -100,7 +127,7 @@ You can also try "What if customers pay 15 days late?" or "Can I buy a van for 6
 
 ## Ask for a check of your books
 
-Ask "Did we enter any supplier bill twice?" or "Is anything unusual this month?" MarkZone Manager looks for possible double entries and unusual amounts, and the AI tells you which documents to open. It changes nothing. You mark a finding as fine in [Reports](/manager-guide/reports) → **Things to check**, if your business has it.
+Ask "Did we enter any supplier bill twice?" or "Is anything unusual this month?" MarkZone Manager looks for possible double entries and unusual amounts, and the AI tells you which documents to open. It changes nothing. If you looked at a finding and it is fine, tell the AI, or mark it in [Reports](/manager-guide/reports) → **Things to check**, if your business has it.
 
 ## Ask about the warehouse
 
