@@ -33,7 +33,7 @@ Talk to it like a colleague who knows your books. For example: "How were sales t
 
 - It can see and do only what you can in the app: the same businesses, modules and permissions.
 - It asks you before it creates, changes or deletes anything, and every action is recorded in [History](/manager-guide/settings-history).
-- In Claude, open the + menu → MarkZone Manager for ready-made prompts: Show me how to use it, Help me record something, Morning brief, Enter supplier bills, Enter customer orders, Chase overdue invoices, Month review, Cash outlook and Warehouse today.
+- In Claude, open the + menu → MarkZone Manager for ready-made prompts: Show me how to use it, Help me record something, Morning brief, Enter supplier bills, Enter customer orders, Chase overdue invoices, Contracts review, Month review, Cash outlook and Warehouse today.
 
 ## Let it guide you
 
@@ -130,6 +130,18 @@ Nothing is sent to the Federal Tax Authority. You file and pay in EmaraTax yours
 - **[Employee documents](/manager-guide/employee-documents)**: "Which visas expire soon?"
 
 Making payslips pays nobody. Pay from your bank, then say "I paid the November salaries" to record it. Leave and employee documents need Business extras.
+
+## Contracts, visits and projects
+
+- **[Contracts](/manager-guide/contracts)**: "Make a one-year maintenance contract for Al Noor, 1,000 a month, from 1 January." It starts from your [template](/manager-guide/contract-templates) or from a quote. You see the draft before it is saved.
+- **Moving a contract on**: "Al Noor signed today." You can also approve, hold, renew or end a contract. Before you end one, ask what is left to settle.
+- **Invoices**: "The first stage is finished, make the invoice." It is saved as a draft unless you ask to post it. The same works for a monthly period, hours worked and progress claims.
+- **Variations and guarantees**: "Add 5,000 for extra lighting" or "Which security cheques expire soon?"
+- **[Visits and requests](/manager-guide/field-service)**: "The AC at Al Noor is not cooling, send Ahmed tomorrow." A technician sees only their own visits.
+- **[Projects](/manager-guide/projects)**: "Which project makes the most profit?" You can also add a project, its budget and [hours to invoice](/manager-guide/billable-time).
+- **[Alerts](/manager-guide/contract-alerts)**: "What needs my attention in contracts?"
+
+Drawn signatures stay in the app: your approver signs there, and the customer signs on the technician's screen. The AI can help you write a clause, but ask a lawyer to review it before you use it. Progress claims and project budgets need Business extras.
 
 ## Ask about your cash
 
