@@ -3,7 +3,7 @@ title: AI assistant
 description: Connect Claude, ChatGPT or Gemini to MarkZone Manager and ask about your business, make invoices or check overdue payments by chat or voice.
 section: settings
 order: 20
-updated: 2026-12-25
+updated: 2026-12-27
 ---
 
 The AI assistant connects MarkZone Manager to your own AI app: Claude, ChatGPT or Gemini. Then you can ask about the business, or ask it to do things, in chat or by voice.
@@ -70,6 +70,27 @@ Use an invoice, not an expense, when you still owe part of the bill or when the 
 - The prices are always yours: from your quote, the customer's price list or the item. If the message says another price, you see both.
 - You are warned when the email came from an address you don't have for this customer, or the delivery address is new. Call the customer before you confirm.
 - An order that is already entered is refused. A draft doesn't hold any stock.
+
+## Items, stock and orders
+
+Ask in your own words. You see the result first, and it is saved after your yes.
+
+- **Items**: "A box of this item holds 12, and this is its barcode." You can also set reorder levels, add sizes and colours, or merge two items that are the same. Merging can't be undone.
+- **[Price lists](/manager-guide/price-lists)**: "Make a wholesale list 10% below our prices, and put Al Noor Trading on it."
+- **[Reorder](/manager-guide/reorder)**: "What is running low?" and then "Make the purchase order for this supplier." The order is not sent to the supplier; you share it.
+- **[Sales orders](/manager-guide/sales-orders)**: hold or release the stock of an order, or make the invoice for an advance. Say whether the amount includes VAT.
+- **[Purchase requests](/manager-guide/purchase-requests)**: write a request, approve or refuse it if you are an approver, then ask for quotes or make the order.
+
+If a feature is switched off for your business, the AI tells you.
+
+## Remind customers and charge late fees
+
+- **[Payment reminder](/manager-guide/payment-reminders)**: ask "Remind Al Noor Trading about their overdue invoices." You get a WhatsApp link with the message ready, and you press send yourself. If you ask for email, it goes out from your business mailbox right after your yes.
+- **[Late fees](/manager-guide/late-fees)**: you say the fee. It makes an invoice for every customer who is late, not just one, so read the list before you say yes.
+
+## Open an attached file
+
+Ask "Show me the file attached to this bill." You get a link that works for 5 minutes. To attach a new file, open the document in the app.
 
 ## Ask about your cash
 
