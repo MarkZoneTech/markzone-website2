@@ -22,5 +22,5 @@ Tap **Undo** on the row and confirm. The change is reversed, and the row shows f
 ## Tips
 
 - Check the document after an undo, especially if other changes came after it.
-- A deleted document that comes back can get a new number. Check it if your customer already has the old paper.
+- A deleted document comes back with its old number. It gets a new one only if another document has taken that number since.
 - See [Users and permissions](/manager-guide/users-and-permissions) to control who can change what.
