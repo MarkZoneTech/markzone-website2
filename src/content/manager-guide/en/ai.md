@@ -163,6 +163,19 @@ This needs the [warehouse](/manager-guide/warehouse) module.
 
 A pick list doesn't move any stock. Your team picks and scans it in **Warehouse mode → Pick** as usual.
 
+You can also hand over the desk work, a part at a time:
+
+- **Goods that arrive**: "8 of the 10 laptops on PO-0012 came today." It records what your team counted, never simply what you ordered. Moving stock between [bins](/manager-guide/warehouse) and [locations](/manager-guide/stock-transfers) works the same way.
+- **[Counts](/manager-guide/stock-counts)**: "Start a count of the main store" and later "we counted 14 laptops." You see the difference before the stock changes.
+- **[Goods on hold and quality](/manager-guide/quality)**: "Put lot A12 on hold, the boxes are wet." A person decides if held goods can be sold.
+- **Orders and deliveries**: "Which orders go out today?", "DN-0031 was delivered to Ali", or "nobody answered, try again tomorrow."
+- **Cash from couriers**: give it the courier's statement. It matches the deliveries and tells you what is missing before anything is booked.
+- **Returns**: "Al Noor sent back 2 phones from INV-0104, one is faulty." It prepares the return and the credit note.
+- **Tasks and records**: tasks for your team, [temperature readings](/manager-guide/temperature), [customs details](/manager-guide/customs), [tools](/manager-guide/tools) and [goods you keep for others](/manager-guide/owner-stock).
+- **Reports**: "What runs out in the next 30 days?" or "Who bought lot A12?"
+
+People still do the physical work. Scanning, packing, handing parcels over with a signature, photos and finishing tasks stay in the app.
+
 ## Disconnect
 
 **My AI connections** lists your connected apps. Tap **Disconnect** to stop one at once. You can also disconnect from the AI app.
