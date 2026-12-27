@@ -119,6 +119,18 @@ A line you imported before is skipped. Check the entries in [Bank accounts](/man
 
 Nothing is sent to the Federal Tax Authority. You file and pay in EmaraTax yourself, then tell the AI "I filed it" with the reference. Ask your tax adviser to check the figures first.
 
+## Employees and payroll
+
+- **[Employees](/manager-guide/employees)**: "Add Sara, cook, basic 3,000 and housing 1,000, from 1 October." You can attach a photo of the Emirates ID or contract. You see only the last 4 digits of long numbers.
+- **[Payslips](/manager-guide/payslips)**: "Make this month's payslips." You see the total and every employee before you say yes. Then ask for a change, such as "Add 300 overtime for Ahmed."
+- **[WPS file](/manager-guide/payroll-reports)**: "Is the WPS file ready?" It lists what is missing or wrong. You download the file in the app, because it holds full account numbers.
+- **[Advances](/manager-guide/employee-advances)**: say how much, the monthly installment and where it was paid from.
+- **[Leave](/manager-guide/leave)**: ask for leave, approve it or cancel it. "How many days does Ahmed have left?"
+- **[Attendance](/manager-guide/attendance)**: add a punch someone forgot.
+- **[Employee documents](/manager-guide/employee-documents)**: "Which visas expire soon?"
+
+Making payslips pays nobody. Pay from your bank, then say "I paid the November salaries" to record it. Leave and employee documents need Business extras.
+
 ## Ask about your cash
 
 Ask "Will we have enough cash for the next two months?" MarkZone Manager works out the forecast from your books, and the AI explains it: the lowest week, what causes it, and which amounts are only estimates.
