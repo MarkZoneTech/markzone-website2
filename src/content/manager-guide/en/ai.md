@@ -176,6 +176,26 @@ You can also hand over the desk work, a part at a time:
 
 People still do the physical work. Scanning, packing, handing parcels over with a signature, photos and finishing tasks stay in the app.
 
+## Leads, till sales and online orders
+
+Your AI app can keep your [leads](/manager-guide/leads) up to date while you drive or after a call:
+
+- "Who should I call today?" or "Which leads have no next step?"
+- "Gulf Kitchen wants a demo on Sunday at 10." It adds the follow-up.
+- "We lost the Al Reef job, too expensive." It closes the lead and keeps the reason for your results.
+- "New lead from Instagram, Sara, 050 123 4567." If the number is already a customer or a lead, it tells you first.
+
+It can write a message for you, but you send it yourself.
+
+For a till or an online store that is already connected:
+
+- "Why are yesterday's till sales on hold?" It counts the reasons, for example an item that has no match here.
+- "Match this one to our Banana Milkshake, then process." It matches [till items](/manager-guide/pos) and [store products](/manager-guide/online-stores), then books what was waiting.
+- "Do the till totals agree with MarkZone this week?"
+- "Add the Aramex number to order 1001."
+
+Some settings reach your real online store, such as sending it your stock. Read the preview carefully before you say yes. Connecting a shop, connecting it again or removing it is done only on screen.
+
 ## Disconnect
 
 **My AI connections** lists your connected apps. Tap **Disconnect** to stop one at once. You can also disconnect from the AI app.
