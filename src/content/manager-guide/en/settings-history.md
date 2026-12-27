@@ -3,7 +3,7 @@ title: History
 description: See who changed what and when in MarkZone Manager, including changes made through an AI app, and undo a change.
 section: settings
 order: 16
-updated: 2026-12-17
+updated: 2026-12-27
 ---
 
 The History page records every change in the business: who made it, when, and what changed.
@@ -22,4 +22,5 @@ Tap **Undo** on the row and confirm. The change is reversed, and the row shows f
 ## Tips
 
 - Check the document after an undo, especially if other changes came after it.
+- A deleted document that comes back can get a new number. Check it if your customer already has the old paper.
 - See [Users and permissions](/manager-guide/users-and-permissions) to control who can change what.

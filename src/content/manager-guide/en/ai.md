@@ -196,6 +196,23 @@ For a till or an online store that is already connected:
 
 Some settings reach your real online store, such as sending it your stock. Read the preview carefully before you say yes. Connecting a shop, connecting it again or removing it is done only on screen.
 
+## Settings and History
+
+Owners and admins can change how the business is set up without looking for the page:
+
+- **[Business details](/manager-guide/business-details)**: "Our phone number changes from 1 January." Documents dated earlier keep the old details.
+- **[Numbering](/manager-guide/settings-numbering)**: "Start invoice numbers with the year." You see the next number before you say yes.
+- **[Mandatory fields](/manager-guide/settings-required-fields)**: "Nobody may save a customer without a mobile number."
+- **[Printing](/manager-guide/settings-print) and [message texts](/manager-guide/settings-message-templates)**: footer, colours, the bank details on your invoices, and the text sent by WhatsApp or email.
+- **[Lock date](/manager-guide/start-and-lock-dates)**: "Lock the books up to the end of November." It counts the drafts still waiting in that period.
+- **Locations and [branches](/manager-guide/divisions)**: add, rename or delete one.
+
+Compare a TRN or bank details with your own official paper, digit by digit, before you say yes. Customers pay to what is printed there.
+
+Something went wrong? Ask "Who changed invoice INV-0104?" or "Bring back the customer we deleted yesterday." It finds the line in [History](/manager-guide/settings-history) and undoes it after your yes. If the record was changed again since then, it tells you what else would be lost.
+
+The logo, stamp, email password, API keys, backup and restore stay on screen.
+
 ## Disconnect
 
 **My AI connections** lists your connected apps. Tap **Disconnect** to stop one at once. You can also disconnect from the AI app.
