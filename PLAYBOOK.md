@@ -74,6 +74,8 @@ The single reference for updating markzonetech.com: adding a product or service,
   - MarkZone Manager (page `/markzone-manager`, approved Dec 2026): plans start at 2,000 AED for the first year, then 500 AED/year. Copy in `src/data/manager.ts`.
     - Plans and add-ons: `src/data/manager-plans.ts`. Every feature explained: `src/data/manager-features.ts`. MarkZone WMS page `/markzone-wms`: `src/data/wms.ts`. Published 24 Dec 2026 on Fadi's decision.
   - OxPOS and ZainaApp: 1,500 AED including first-year maintenance, then 500 AED/year.
+    - ZainaApp features, "What's new" and desktop app text: `src/data/zaina-features.ts` (EN + AR together). Customer messages go out from the salon's **own** WhatsApp / SMS / email accounts: always say so, never "automatic on WhatsApp" alone.
+    - ZainaApp screenshots (`public/img/screens/zaina-*.webp`, Arabic ones end in `-ar`) are the real app with made-up salon data.
   - TexPOS: 1,000 AED first year, then 500 AED/year.
   - Websites: "From 1,000 AED" / «من 1,000 درهم» (approved 11 Oct 2026). Prices are not standard: the final price depends on requirements and website type, quoted on WhatsApp. A .com domain is included at normal domain rates (3 suggested names; custom domains extra). Yearly fee 500 AED covers hosting and maintenance; domain renewal is separate. Free consultation before building.
   - Custom software and mobile apps: "Quote on request" / «عرض الأسعار». No starting-from price; priced per project after a free consultation.
@@ -129,6 +131,11 @@ The single reference for updating markzonetech.com: adding a product or service,
 ## 6b. Landing pages (business-type and city pages)
 
 Copy for these lives in `src/data/landing.ts` (EN + AR side by side), rendered by `src/components/LandingPage.astro`. Routes: `src/pages/[group]/[slug].astro` (and `ar/`), plus `madapos.astro`. To add one, add an entry to `LANDINGS` using only Master File facts (reuse the shared answers at the top), then build and run the audit. Current pages: OxPOS for supermarkets, garment & fashion stores, cosmetics shops, consignment stores; ZainaApp for salons & barbershops; MadaPOS Coming Soon (no price or date announced); Websites for Dubai, Sharjah & Ras Al Khaimah (copy also covers all 7 emirates, including Al Ain). Product-page audience chips link to them.
+
+## 6c. Downloads page
+
+- MarkZone Manager: change version, file, size, date and link in `src/data/downloads.ts`.
+- ZainaApp desktop: nothing to change by hand. The page asks `/downloads/zainaapp.json` (in `worker/index.ts`), which reads `https://updates.zainaapp.com/desktop/latest.json`. Until that file exists the page shows "coming soon"; once it does, the Windows button (and Mac, when published) appears with the version within a few minutes.
 
 ## 7. Adding a new service
 

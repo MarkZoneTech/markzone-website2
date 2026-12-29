@@ -2,6 +2,7 @@
 import Base from '../layouts/Base.astro';
 import PageHero from './PageHero.astro';
 import Faq from './Faq.astro';
+import ZainaDownload from './ZainaDownload.astro';
 import { SITE } from '../data/site';
 import { DOWNLOADS, DRIVERS, MANAGER_DESKTOP as M } from '../data/downloads';
 interface Props { lang: 'en' | 'ar' }
@@ -25,6 +26,7 @@ const schema = [
   <PageHero lang={lang} eyebrow={c.eyebrow} title={c.h1} lead={c.lead} crumb={[{ href: `${pre}/downloads`, label: c.crumb }]} />
   <section class="section">
     <div class="wrap dl">
+      <nav class="jump" aria-label={c.crumb}><a href={`#${item.id}`}>{item.name}</a><a href="#zainaapp">ZainaApp</a><a href="#printer-drivers">{c.drvH}</a></nav>
       <article class="card" id={item.id}>
         <p class="card__kind">{item.kind}</p>
         <h2>{item.name}</h2>
@@ -46,6 +48,19 @@ const schema = [
         <ol>{c.steps.map((s) => <li>{s}</li>)}</ol>
         <p>{c.noAcct}</p>
         <p><a class="btn btn--cta" href={waHref} rel="noopener">{c.waBtn}</a></p>
+      </div>
+
+      <article class="card card--gap" id="zainaapp">
+        <p class="card__kind">{c.zaina.kind}</p>
+        <h2>ZainaApp</h2>
+        <p>{c.zaina.desc}</p>
+        <ZainaDownload lang={lang} second={{ href: `${pre}/zainaapp`, label: c.zaina.page }} />
+      </article>
+
+      <div class="how">
+        <h2>{c.zaina.stepsH}</h2>
+        <ol>{c.zaina.steps.map((s) => <li>{s}</li>)}</ol>
+        <p>{c.zaina.note}</p>
       </div>
 
       <div class="drv" id="printer-drivers">
@@ -72,6 +87,10 @@ const schema = [
 <style>
   .dl { max-width: 800px; }
   .card { border: 1px solid var(--line, #d9e0ea); border-radius: 16px; padding: 28px; box-shadow: var(--shadow-lg); background: #fff; }
+  .card--gap { margin-top: 56px; }
+  .jump { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 28px; }
+  .jump a { border: 1px solid var(--border); border-radius: 999px; padding: 9px 16px; font-size: 15px; font-weight: 600; text-decoration: none; }
+  .jump a:hover { background: var(--primary); color: #fff; }
   .card__kind { font-weight: 700; font-size: 14px; color: var(--teal-deep, var(--primary)); margin: 0 0 6px; }
   .card h2 { color: var(--primary); font-size: 30px; margin: 0 0 10px; }
   .card p { font-size: 17px; line-height: 1.7; }

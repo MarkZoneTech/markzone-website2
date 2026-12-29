@@ -5,7 +5,7 @@
 ## Business apps
 
 - [OxPOS](https://markzonetech.com/oxpos): Retail management for supermarkets, fashion and garment stores, cosmetics shops and consignment stores. POS, inventory, purchases, expenses, salaries, VAT reports, each branch added as a new shop managed from the same platform. 1,500 AED including first-year maintenance, then 500 AED per year.
-- [ZainaApp](https://markzonetech.com/zainaapp): Salon and spa management for ladies' salons, barbershops, spas and beauty lounges. Appointments, online booking page, WhatsApp booking notifications, staff commissions. 1,500 AED including first-year maintenance, then 500 AED per year.
+- [ZainaApp](https://markzonetech.com/zainaapp): Salon and spa management for ladies' salons, barbershops, spas and beauty lounges. Calendar by employee, sales and VAT invoices, an own booking website for each salon (group bookings and home visits), booking messages and reminders from the salon's own accounts, client ratings by QR code, stock, staff commissions and payroll, reports. English and Arabic. 1,500 AED including first-year maintenance, then 500 AED per year.
 - [TexPOS](https://markzonetech.com/texpos): Tailoring shop management for custom tailoring, ready-made items and alterations. Saved measurements including shaila and ghutra, job orders sent to the tailor on WhatsApp, deposits, fabric stock. Works on any device. 1,000 AED for the first year, then 500 AED per year.
 - [MarkZone Manager](https://markzonetech.com/markzone-manager): Accounting and business management software for UAE companies, in Arabic and English. Sales, purchases, banking, post-dated cheques, inventory, VAT201 report, payroll with WPS file, contracts and field service, CRM, AI assistant, cashier and online store connections. Plans (first year, then yearly renewal): Basic 2,000 then 500 AED; Business 3,500 then 1,200; Pro 6,000 then 2,500; Enterprise from 10,000. E-invoicing (PINT-AE), through an accredited service provider, is an add-on: 500 AED a year plus 0.40 AED per e-invoice, first 100 a year free. Prices exclude 5% VAT.
 - [MarkZone WMS](https://markzonetech.com/markzone-wms): Warehouse management system for UAE businesses, in Arabic and English. Bins, barcode scanning on phones, receiving, batches and expiry, stock counts, picking and packing, couriers and cash on delivery, online stores, customs and free zone records, 3PL. Works alone or with MarkZone Manager. Monthly: Free 0, Starter 99, Growth 279, Pro 699, Scale 1,399 AED; Enterprise by quote. Prices exclude 5% VAT.
@@ -44,7 +44,7 @@ Free trial: a free 1-hour trial of any ready-made app on a Zoom call. Websites, 
 
 ## Downloads
 
-- [Downloads](https://markzonetech.com/downloads): Download MarkZone apps. MarkZone Manager desktop app for Windows (64-bit) is available now, direct link, no form. Also E-POS and EasyPOS printer drivers for Windows. Arabic: https://markzonetech.com/ar/downloads
+- [Downloads](https://markzonetech.com/downloads): Download MarkZone apps. MarkZone Manager desktop app for Windows (64-bit) is available now, direct link, no form. The page also has the place for the ZainaApp desktop app for Windows and shows when a version is ready. Also E-POS and EasyPOS printer drivers for Windows. Arabic: https://markzonetech.com/ar/downloads
 
 ## Free community for new business owners
 
@@ -71,7 +71,7 @@ Free trial: a free 1-hour trial of any ready-made app on a Zoom call. Websites, 
 ماركزون تكنولوجي شركة برمجة في دبي تخدم الإمارات السبع من 2019.
 
 - [نظام نقاط البيع وبرنامج كاشير للمحلات OxPOS](https://markzonetech.com/ar/oxpos): مبيعات ومخازن ومشتريات ورواتب. 1,500 درهم مع السنة الأولى، وبعدها 500 درهم في السنة.
-- [برنامج إدارة الصالونات والسبا ZainaApp](https://markzonetech.com/ar/zainaapp): حجز مواعيد وعمولات الموظفين. 1,500 درهم مع السنة الأولى، وبعدها 500 درهم في السنة.
+- [برنامج إدارة الصالونات والسبا ZainaApp](https://markzonetech.com/ar/zainaapp): تقويم مواعيد وموقع حجز أونلاين ونقطة بيع وتقييم العملاء وعمولات الموظفين. 1,500 درهم مع السنة الأولى، وبعدها 500 درهم في السنة.
 - [برنامج خياطة TexPOS](https://markzonetech.com/ar/texpos): المقاسات وأوامر الشغل والقماش. 1,000 درهم للسنة الأولى، وبعدها 500 درهم في السنة.
 - [برنامج محاسبة لشركات الإمارات MarkZone Manager](https://markzonetech.com/ar/markzone-manager): الضريبة والفوترة الإلكترونية ورواتب WPS والمخازن والعقود. من 2,000 درهم لأول سنة، وبعدها 500 درهم في السنة.
 - [نظام إدارة المستودعات MarkZone WMS](https://markzonetech.com/ar/markzone-wms): الرفوف والباركود والجرد والصلاحية وتجهيز الطلبات والشحن. باقة مجانية، وبعدها من 99 درهم في الشهر.

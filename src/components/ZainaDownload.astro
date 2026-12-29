@@ -1,0 +1,46 @@
+---
+// ZainaApp desktop buttons. They stay on "coming soon" until /downloads/zainaapp.json (worker) says a version is published.
+import { ZAINA_DESKTOP } from '../data/zaina-features';
+interface Props { lang: 'en' | 'ar'; second: { href: string; label: string } }
+const { lang, second } = Astro.props;
+const t = ZAINA_DESKTOP[lang];
+---
+<div class="zdl" data-zaina-dl>
+  <div class="zdl__wait" data-wait>
+    <p><strong>{t.waitH}</strong><br />{t.wait}</p>
+    <p class="zdl__btns">
+      <a class="btn btn--cta" href="https://zainaapp.com" rel="noopener">{t.web}</a>
+      <a class="btn btn--primary" href={second.href}>{second.label}</a>
+    </p>
+  </div>
+  <div data-ready hidden>
+    <p class="zdl__meta"><bdi dir="ltr">v<span data-version></span> · Windows 64-bit</bdi></p>
+    <p class="zdl__btns">
+      <a class="btn btn--cta" data-win rel="noopener">{t.get}</a>
+      <a class="btn btn--primary" data-mac rel="noopener" hidden>{t.mac}</a>
+      <a class="btn btn--primary" href={second.href}>{second.label}</a>
+    </p>
+  </div>
+</div>
+<style>
+  .zdl__wait > p:first-child { background: var(--teal-tint); border-radius: 14px; padding: 16px 20px; margin: 18px 0; }
+  .zdl__btns { display: flex; flex-wrap: wrap; gap: 12px; margin: 8px 0 0; }
+  .zdl__btns [hidden] { display: none; }
+  .zdl__meta { color: var(--ink-muted); font-size: 15px; }
+</style>
+<script>
+  const boxes = document.querySelectorAll<HTMLElement>('[data-zaina-dl]');
+  if (boxes.length) {
+    fetch('/downloads/zainaapp.json').then((r) => (r.ok ? r.json() : null)).then((d) => {
+      if (!d?.ready) return;
+      boxes.forEach((box) => {
+        box.querySelector('[data-version]')!.textContent = d.version;
+        box.querySelector<HTMLAnchorElement>('[data-win]')!.href = d.windows;
+        const mac = box.querySelector<HTMLAnchorElement>('[data-mac]')!;
+        if (d.mac) { mac.href = d.mac; mac.hidden = false; }
+        box.querySelector<HTMLElement>('[data-wait]')!.hidden = true;
+        box.querySelector<HTMLElement>('[data-ready]')!.hidden = false;
+      });
+    }).catch(() => {});
+  }
+</script>

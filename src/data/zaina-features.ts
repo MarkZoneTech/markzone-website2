@@ -1,0 +1,238 @@
+// ZainaApp: what is new, every feature explained, and the desktop app text (EN + AR).
+// Shown on /zainaapp. Keep EN and AR in step.
+// Never add: offline mode, app-store apps, online card payments (PLAYBOOK §4).
+import type { FeatureGroup } from './manager-features';
+
+export const ZAINA_NEW: Record<'en' | 'ar', { e: string; h: string; p: string; items: [string, string, string][] }> = {
+  en: {
+    e: 'New · December 2026', h: 'What’s new in ZainaApp',
+    p: 'A new design for the whole app, and a lot more your clients can do by themselves. Included for every salon, at the same price.',
+    items: [
+      ['A new Today page', 'Who is in the salon, who is coming next, who is late, what is left to collect and which employee is free.', 'today'],
+      ['Calendar by employee', 'One column for each employee. Tap an empty time to book, and see the state of every visit by its colour.', 'calendar'],
+      ['One screen for every sale', 'Services and products on the same bill, for a walk-in now or a booking later.', 'sale'],
+      ['Your own booking website', 'Your colours, photos and services on a page clients open from Instagram, WhatsApp or a QR code.', 'online'],
+      ['Group and home bookings', 'A bride with her sisters at the same time, or a visit to the client’s home with your own fee per area.', 'online'],
+      ['Client ratings by QR code', 'Clients rate the employee, the service and the cleanliness in less than a minute, from their own phone.', 'ratings'],
+    ],
+  },
+  ar: {
+    e: 'جديد · ديسمبر 2026', h: 'شو الجديد في ZainaApp؟',
+    p: 'تصميم جديد للتطبيق كله، وأشياء وايد صار العميل يسويها بروحه. مشمولة لكل صالون وبنفس السعر.',
+    items: [
+      ['صفحة «اليوم» الجديدة', 'منو في الصالون الحين، ومنو ياي عقبه، ومنو متأخر، وكم باجي تحصّل، وأي موظفة فاضية.', 'today'],
+      ['تقويم لكل موظفة', 'عمود لكل موظفة. اضغط على وقت فاضي وتحجز، ولون كل زيارة يقول لك وين وصلت.', 'calendar'],
+      ['شاشة وحدة لكل بيعة', 'الخدمات والمنتجات في فاتورة وحدة، لزبون ياي الحين أو حجز لوقت ثاني.', 'sale'],
+      ['موقع حجز خاص فيك', 'ألوانك وصورك وخدماتك في صفحة يفتحها العميل من الإنستغرام أو الواتساب أو رمز QR.', 'online'],
+      ['حجز جماعي وخدمة منزلية', 'عروس وخواتها في نفس الوقت، أو زيارة لبيت العميلة برسوم تحددها إنت لكل منطقة.', 'online'],
+      ['تقييم العملاء برمز QR', 'العميل يقيّم الموظفة والخدمة والنظافة في أقل من دقيقة ومن تلفونه.', 'ratings'],
+    ],
+  },
+};
+
+export const ZAINA_FEATURES: Record<'en' | 'ar', FeatureGroup[]> = {
+  en: [
+    { id: 'today', icon: 'dashboard', h: 'Today', p: 'The first page you see. Reception runs the whole day from it without opening anything else.', items: [
+      ['Three numbers on top', 'Sales today, bookings left and money still to collect, updated through the day.'],
+      ['In the salon now', 'Every client who has arrived or is being served, with the service, the employee and one button for the next step: start the service or collect the payment.'],
+      ['Coming next', 'The rest of today’s bookings in order. Check a client in with one tap. Anyone more than 10 minutes late is marked, so you can call them.'],
+      ['Who is free', 'Each employee shows as free or busy until a certain time, so you can answer a walk-in straight away.'],
+      ['Online bookings waiting', 'New online bookings appear on top. Accept or decline them there. A pop-up tells you about every new, changed or cancelled booking.'],
+    ] },
+    { id: 'calendar', icon: 'calendar', h: 'Calendar and appointments', p: 'The paper appointment book, without the crossing out and the double bookings.', items: [
+      ['One column per employee', 'See the whole day side by side, and spot the empty hours you can still fill.'],
+      ['Book in a few taps', 'Tap an empty time, choose the client and the service, and the length of the visit is worked out for you.'],
+      ['Every step is recorded', 'Booked, arrived, in service, completed, cancelled or no-show. Each has its own colour and everyone in the team sees the same.'],
+      ['Several services, several employees', 'One visit can hold a haircut with Mariam and a manicure with Noor. Two employees can also share one service.'],
+      ['List view and search', 'Look for a client or a status over a day, a week or any period you choose.'],
+      ['Walk-ins', 'Serve a client who came without a booking in the same screen, with or without saving their details.'],
+    ] },
+    { id: 'sale', icon: 'sales', h: 'Sales and invoices', p: 'From “I’ll have the hair oil too” to a printed VAT invoice, on one screen.', items: [
+      ['Services and products together', 'Tap what the client had, choose who did it, and add shampoo or cream to the same bill.'],
+      ['Serve now, book later, pay later', 'Start a visit and take the payment when it ends, or turn the same bill into a booking for another day.'],
+      ['Discounts, coupons and gift cards', 'Take off a percentage or an amount, or enter a coupon or gift card code. The app checks that it is still valid.'],
+      ['Cash, card and tips', 'Type the cash received and the change is worked out. Tips are recorded for the employee who earned them.'],
+      ['Refunds with a receipt', 'Return the money for a service or product, and the client’s record and your reports are corrected.'],
+      ['80 mm or A4 invoice', 'VAT invoice with your logo and invoice numbers in order. Print it, save it as PDF or send it on WhatsApp as a link that opens in Arabic or English.'],
+    ] },
+    { id: 'online', icon: 'phone', h: 'Online booking website', p: 'Your salon takes bookings at midnight, while nobody is answering the phone.', items: [
+      ['A page with your name', 'A page for your salon only, at booking.zainaapp.com/your-salon-name. Put it in your Instagram bio, send it on WhatsApp or print it as a QR code. MarkZone switches it on for you.'],
+      ['Easy for the client', 'Choose the services, choose an employee or “Anyone”, pick a free time and confirm. No account is needed.'],
+      ['Only real free times', 'The page shows times that fit your opening hours, each employee’s hours and the bookings you already have.'],
+      ['Group bookings', 'Friends or a bride with her family book together. They get the same time, or the nearest times if it is not free.'],
+      ['Home visits', 'Offer services at the client’s home, with one fee or a fee for each area, and travel time kept free in the calendar.'],
+      ['You keep control', 'Accept bookings automatically or approve each one. Decide how early people can book, and until when they can change or cancel.'],
+      ['Your look', 'Three designs, your colours, fonts, logo and photos, services with prices, gallery, reviews, map and opening hours. In Arabic, English or both.'],
+    ] },
+    { id: 'messages', icon: 'notification', h: 'Messages and reminders', p: 'Fewer empty chairs, because nobody forgets the appointment.', items: [
+      ['Booking messages', 'The client gets a message when a booking is received, confirmed, changed or cancelled.'],
+      ['Reminders', 'A reminder one day before and another two hours before the visit.'],
+      ['A thank-you after the visit', 'Ask for a review once the client has left, while the visit is fresh.'],
+      ['Your own accounts', 'Messages go out by WhatsApp, SMS or email from your salon’s own accounts. We help you connect them. You choose which channels to use.'],
+      ['Quiet hours', 'Choose the hours when no reminder goes out, so nobody is woken up.'],
+      ['One-tap WhatsApp', 'Open a WhatsApp chat with any client from their card or from the Today page.'],
+    ] },
+    { id: 'clients', icon: 'customers', h: 'Clients', p: 'Know the client who walks in, even if the employee is new.', items: [
+      ['Everything on one card', 'Every visit and what was done in it, how many times they came, how much they spent and when you last saw them.'],
+      ['Find anyone in seconds', 'Search by name or phone number. The app warns you when the number is already saved, so nobody is saved twice.'],
+      ['Notes', 'Colour formula, allergy or the way she likes her coffee. Write it once and the whole team sees it.'],
+      ['Book from the card', 'Start a sale or a booking with the client already chosen, or open WhatsApp with one tap.'],
+      ['Gift cards and coupons', 'See which gift cards a client has and what is left on them.'],
+    ] },
+    { id: 'ratings', icon: 'check', h: 'Client ratings', p: 'Hear about a bad visit from the client, not from Google.', items: [
+      ['QR code in the salon', 'Print the poster and put it at reception. The code can also be printed on every receipt.'],
+      ['Less than a minute', 'The client taps who served them and rates the manner, the cleanliness and the service, then the salon itself. In Arabic or English.'],
+      ['Honest answers', 'Ratings are anonymous, unless the client chooses to leave a phone number.'],
+      ['Score for each employee', 'See who your clients love and who needs help, over any period, and export it to Excel.'],
+      ['Follow up unhappy clients', 'Low ratings are put in front of you until you mark them as handled.'],
+    ] },
+    { id: 'services', icon: 'items', h: 'Services and offers', p: 'Set up your menu the way you really sell it.', items: [
+      ['Options with their own price', 'Short, medium or long hair, with a different price and time for each, under one service.'],
+      ['Categories and two languages', 'Group services by hair, nails, skin or henna, and write each name in Arabic and English.'],
+      ['Packages', 'Sell a set of services at one price, with an end date and the number of times it can be used.'],
+      ['Gift cards', 'Sell a gift card with a message, an expiry date and a bonus amount if you want.'],
+      ['Coupons', 'A code for a season or an opening, with a start and end date, a minimum bill and a limit on uses.'],
+    ] },
+    { id: 'stock', icon: 'inventory', h: 'Products and stock', p: 'Know what is on the shelf, and what the team is using in the back.', items: [
+      ['Products for sale', 'Prices, barcode or QR, photo and quantity. The stock goes down with every sale.'],
+      ['Products used in services', 'Keep colour, creams and tools apart from what you sell, and record what each service uses.'],
+      ['Purchases and suppliers', 'Record what you bought, from whom and at what cost, and the stock goes up.'],
+      ['Reorder level', 'Set the lowest quantity you want to keep for each product.'],
+      ['Barcode labels', 'Print labels for products that have no barcode, then scan them at the sale.'],
+    ] },
+    { id: 'team', icon: 'payroll', h: 'Team, commissions and payroll', p: 'Commissions nobody argues about at the end of the month.', items: [
+      ['Commission on services and products', 'Set two rates for each employee, one for services and one for products. It is worked out from the actual sales.'],
+      ['Payroll in one run', 'Salary, commission, allowances, overtime and tips, less advances and deductions, with a PDF payslip for each employee.'],
+      ['Attendance', 'Employees clock in and out, and you see the hours and overtime of each one.'],
+      ['Leave and working hours', 'Leave requests and balances, weekly hours and days off. The booking page follows each employee’s hours and days off, so nobody is booked while away.'],
+      ['Documents that expire', 'Keep visa, passport, Emirates ID and labour card dates in one place and get an alert before they end.'],
+      ['Warnings and advances', 'Write a warning, have it signed on the screen, and follow what each employee still owes.'],
+    ] },
+    { id: 'reports', icon: 'reports', h: 'Reports', p: 'Close the day in a few minutes and know if the month is good.', items: [
+      ['End of day', 'Cash, card, refunds and tips for the day, on an 80 mm or A4 page.'],
+      ['Shifts', 'Each cashier opens and closes a shift, so a difference in the drawer has a name and a time.'],
+      ['Sales by service, product and employee', 'See what sells and who sells it, today, last 7 days or any period.'],
+      ['Profit and loss', 'Sales less purchases, salaries, rent and other expenses.'],
+      ['VAT report', 'The VAT you collected and paid for the period, ready for your return.'],
+      ['Best clients and packages', 'Who visits most, who spends most, and which packages are being used.'],
+      ['Export', 'Take reports out as PDF or Excel for your accountant.'],
+    ] },
+    { id: 'access', icon: 'lock', h: 'Access, languages and devices', p: 'Everyone sees what they need for their work, and nothing more.', items: [
+      ['Roles you decide', 'Choose for each role what it can view, add, change or delete, section by section. A stylist can see bookings without seeing sales.'],
+      ['Arabic and English', 'Change the language with one tap. Each employee can use their own.'],
+      ['Phone, tablet and computer', 'The same app and the same data on every screen. On a phone the menu moves to the bottom, under your thumb.'],
+      ['Everything easy to find', 'Five main pages for daily work, and one “More” page with a search box for the rest.'],
+    ] },
+  ],
+  ar: [
+    { id: 'today', icon: 'dashboard', h: 'اليوم', p: 'أول صفحة تشوفها. الاستقبال يمشّي اليوم كله منها بدون ما يفتح شي ثاني.', items: [
+      ['ثلاث أرقام فوق', 'مبيعات اليوم، والحجوزات الباقية، والمبالغ اللي للحين ما تحصّلت، وتتحدث طول اليوم.'],
+      ['في الصالون الحين', 'كل عميل وصل أو قاعد ينخدم، مع الخدمة والموظفة وزر واحد للخطوة الياية: تبدأ الخدمة أو تحصّل المبلغ.'],
+      ['القادم', 'باقي حجوزات اليوم بالترتيب. تسجل وصول العميل بضغطة. واللي يتأخر أكثر من 10 دقايق يبين لك عسب تتصل فيه.'],
+      ['منو فاضي', 'كل موظفة يبين إذا هي فاضية أو مشغولة لين أي وقت، فترد على اللي ياي بدون موعد على طول.'],
+      ['حجوزات أونلاين تنتظرك', 'الحجوزات اليديدة تطلع فوق، تقبلها أو ترفضها من مكانها. ويطلع لك تنبيه لكل حجز يديد أو تغيّر أو انلغى.'],
+    ] },
+    { id: 'calendar', icon: 'calendar', h: 'التقويم والمواعيد', p: 'دفتر المواعيد، بس بدون شطب وبدون حجزين في نفس الوقت.', items: [
+      ['عمود لكل موظفة', 'تشوف اليوم كله جنب بعض، وتعرف الساعات الفاضية اللي تقدر تعبيها.'],
+      ['تحجز بكم ضغطة', 'اضغط على وقت فاضي، واختار العميل والخدمة، ومدة الزيارة تنحسب عنك.'],
+      ['كل خطوة مسجلة', 'محجوز، وصل، قيد الخدمة، مكتمل، ملغي أو ما حضر. كل حالة لها لون، والفريق كله يشوف نفس الشي.'],
+      ['أكثر من خدمة وأكثر من موظفة', 'زيارة وحدة فيها قص مع مريم ومناكير مع نور. وتقدر موظفتين تتشاركن في نفس الخدمة.'],
+      ['عرض قائمة وبحث', 'دوّر على عميل أو حالة في يوم أو أسبوع أو أي فترة تختارها.'],
+      ['زبون بدون موعد', 'تخدم اللي ياي بدون حجز من نفس الشاشة، سواء حفظت بياناته ولا لا.'],
+    ] },
+    { id: 'sale', icon: 'sales', h: 'البيع والفواتير', p: 'من «زيدي لي زيت الشعر بعد» لين فاتورة ضريبية مطبوعة، في شاشة وحدة.', items: [
+      ['الخدمات والمنتجات مع بعض', 'اضغط على اللي سواه العميل، واختار منو خدمته، وزيد الشامبو أو الكريم في نفس الفاتورة.'],
+      ['اخدم الحين، احجز لعقب، أو حصّل عقب', 'ابدأ الزيارة وحصّل المبلغ يوم تخلص، أو حوّل نفس الفاتورة إلى حجز ليوم ثاني.'],
+      ['خصومات وكوبونات وبطاقات هدايا', 'خصم بالنسبة أو بالمبلغ، أو اكتب رمز الكوبون أو بطاقة الهدية. والتطبيق يتأكد إنه للحين صالح.'],
+      ['كاش وبطاقة وإكراميات', 'اكتب المبلغ اللي استلمته والباقي ينحسب عنك. والإكرامية تتسجل للموظفة اللي تستاهلها.'],
+      ['ترجيع مع إيصال', 'رجّع مبلغ خدمة أو منتج، وسجل العميل وتقاريرك يتعدلون.'],
+      ['فاتورة 80 mm أو A4', 'فاتورة ضريبية بشعارك وبأرقام متسلسلة. اطبعها أو احفظها PDF أو طرشها على الواتساب كرابط ينفتح بالعربي أو الإنجليزي.'],
+    ] },
+    { id: 'online', icon: 'phone', h: 'موقع الحجز أونلاين', p: 'صالونك يستقبل حجوزات نص الليل، ومحد يرد على التلفون.', items: [
+      ['صفحة باسم صالونك', 'صفحة لصالونك بس، على booking.zainaapp.com وعليها اسم صالونك. حطها في بايو الإنستغرام أو طرشها على الواتساب أو اطبعها رمز QR. وماركزون تشغلها لك.'],
+      ['سهلة على العميل', 'يختار الخدمات، ويختار موظفة معينة أو «أي موظفة»، ويختار وقت فاضي ويأكد. بدون ما يسوي حساب.'],
+      ['أوقات فاضية صدق', 'الصفحة تعرض بس الأوقات اللي تناسب ساعات عملك ودوام كل موظفة والحجوزات اللي عندك.'],
+      ['حجز جماعي', 'الربيعات أو العروس وأهلها يحجزون مع بعض. في نفس الوقت، أو أقرب أوقات إذا ما كان فاضي.'],
+      ['خدمة منزلية', 'قدّم خدماتك في بيت العميلة، برسوم وحدة أو رسوم لكل منطقة، ووقت الطريق ينحجز في التقويم.'],
+      ['القرار عندك', 'اقبل الحجوزات تلقائياً أو وافق على كل واحد. وحدد جم يوم قبل يقدرون يحجزون، ولين متى يقدرون يغيرون أو يلغون.'],
+      ['على ذوقك', 'ثلاث تصاميم، بألوانك وخطوطك وشعارك وصورك، والخدمات بأسعارها، ومعرض صور وتقييمات وخريطة وساعات العمل. بالعربي أو الإنجليزي أو الاثنين.'],
+    ] },
+    { id: 'messages', icon: 'notification', h: 'الرسائل والتذكير', p: 'كراسي فاضية أقل، لأن محد ينسى موعده.', items: [
+      ['رسائل الحجز', 'العميل توصله رسالة يوم يوصلك حجزه، ويوم يتأكد أو يتغير أو ينلغى.'],
+      ['تذكير', 'تذكير قبل الموعد بيوم، وتذكير ثاني قبله بساعتين.'],
+      ['شكراً عقب الزيارة', 'اطلب من العميل تقييم عقب ما يظهر، والزيارة للحينها في باله.'],
+      ['من حساباتك إنت', 'الرسائل تنرسل بالواتساب أو SMS أو الإيميل من حسابات صالونك. نساعدك نربطها، وإنت تختار أي طريقة تستخدم.'],
+      ['ساعات هدوء', 'حدد الساعات اللي ما ينرسل فيها تذكير، عسب ما تزعج حد.'],
+      ['واتساب بضغطة', 'افتح محادثة واتساب مع أي عميل من بطاقته أو من صفحة «اليوم».'],
+    ] },
+    { id: 'clients', icon: 'customers', h: 'العملاء', p: 'تعرف العميل اللي داخل عليك، حتى لو الموظفة يديدة.', items: [
+      ['كل شي في بطاقة وحدة', 'كل زيارة وشو سوى فيها، وكم مرة زارك، وكم صرف، ومتى آخر مرة شفته.'],
+      ['تلقى أي حد في ثواني', 'دوّر بالاسم أو رقم التلفون. وإذا الرقم محفوظ من قبل التطبيق ينبهك، فما يتكرر حد.'],
+      ['ملاحظات', 'خلطة الصبغة، أو حساسية، أو كيف تحب قهوتها. اكتبها مرة والفريق كله يشوفها.'],
+      ['احجز من البطاقة', 'ابدأ بيعة أو حجز والعميل مختار من قبل، أو افتح الواتساب بضغطة.'],
+      ['بطاقات الهدايا والكوبونات', 'شوف بطاقات الهدايا اللي عند العميل وكم باجي فيها.'],
+    ] },
+    { id: 'ratings', icon: 'check', h: 'تقييم العملاء', p: 'اسمع عن الزيارة اللي ما عيبتهم من العميل، مب من قوقل.', items: [
+      ['رمز QR في الصالون', 'اطبع البوستر وحطه عند الاستقبال. وتقدر تطبع الرمز بعد على كل إيصال.'],
+      ['أقل من دقيقة', 'العميل يختار منو خدمه ويقيّم التعامل والنظافة والخدمة، وعقبها الصالون. بالعربي أو الإنجليزي.'],
+      ['ردود صريحة', 'التقييم بدون اسم، إلا إذا العميل بغى يخلي رقمه.'],
+      ['نتيجة لكل موظفة', 'اعرف منو يحبونها عملاءك ومنو تحتاج مساعدة، في أي فترة، وطلّعها Excel.'],
+      ['تابع اللي مب راضي', 'التقييم الضعيف يتم جدامك لين تعلّم عليه إنه انحل.'],
+    ] },
+    { id: 'services', icon: 'items', h: 'الخدمات والعروض', p: 'رتّب قائمة خدماتك بنفس الطريقة اللي تبيع فيها.', items: [
+      ['خيارات بأسعارها', 'شعر قصير أو وسط أو طويل، كل واحد بسعره ووقته، تحت خدمة وحدة.'],
+      ['تصنيفات ولغتين', 'رتّب الخدمات شعر وأظافر وبشرة وحناء، واكتب كل اسم بالعربي والإنجليزي.'],
+      ['باقات', 'بيع مجموعة خدمات بسعر واحد، بتاريخ انتهاء وعدد مرات استخدام.'],
+      ['بطاقات هدايا', 'بيع بطاقة هدية فيها رسالة وتاريخ انتهاء، ومبلغ زيادة إذا تبا.'],
+      ['كوبونات', 'رمز لموسم أو افتتاح، بتاريخ بداية ونهاية وأقل مبلغ للفاتورة وحد لعدد المرات.'],
+    ] },
+    { id: 'stock', icon: 'inventory', h: 'المنتجات والمخزون', p: 'اعرف شو على الرف، وشو الفريق يستخدم داخل.', items: [
+      ['منتجات للبيع', 'السعر والباركود أو QR والصورة والكمية. والمخزون ينقص مع كل بيعة.'],
+      ['منتجات تستخدمها في الخدمة', 'افصل الصبغات والكريمات والأدوات عن اللي تبيعه، وسجّل كل خدمة شو تستهلك.'],
+      ['المشتريات والموردين', 'سجّل شو شريت ومن منو وبكم، والمخزون يزيد.'],
+      ['حد إعادة الطلب', 'حدد أقل كمية تبا تخليها من كل منتج.'],
+      ['ملصقات باركود', 'اطبع ملصق للمنتج اللي ما عليه باركود، وامسحه وقت البيع.'],
+    ] },
+    { id: 'team', icon: 'payroll', h: 'الفريق والعمولات والرواتب', p: 'عمولات محد يتناقش فيها آخر الشهر.', items: [
+      ['عمولة على الخدمات والمنتجات', 'حدد لكل موظفة نسبة على الخدمات ونسبة على المنتجات، وتنحسب من المبيعات الفعلية.'],
+      ['الرواتب مرة وحدة', 'الراتب والعمولة والبدلات والأوفرتايم والإكراميات، ناقص السلف والخصومات، مع قسيمة راتب PDF لكل موظفة.'],
+      ['الحضور', 'الموظفين يسجلون دخول وخروج، وتشوف ساعات كل واحد والأوفرتايم.'],
+      ['الإجازات والدوام', 'طلبات الإجازة والرصيد، وساعات الأسبوع وأيام الراحة. وصفحة الحجز تمشي على دوام كل موظف وأيام راحته، فمحد ينحجز وهو مب موجود.'],
+      ['مستندات تنتهي', 'تواريخ الإقامة والجواز والهوية وبطاقة العمل في مكان واحد، ويوصلك تنبيه قبل ما تنتهي.'],
+      ['إنذارات وسلف', 'اكتب الإنذار ويتوقع على الشاشة، وتابع كم باجي على كل موظف.'],
+    ] },
+    { id: 'reports', icon: 'reports', h: 'التقارير', p: 'سكّر يومك في كم دقيقة، واعرف إذا الشهر زين.', items: [
+      ['نهاية اليوم', 'الكاش والبطاقة والمرتجع والإكراميات لليوم، على ورقة 80 mm أو A4.'],
+      ['الورديات', 'كل كاشير يفتح ورديته ويسكرها، فأي فرق في الدرج تعرف منو ومتى.'],
+      ['المبيعات حسب الخدمة والمنتج والموظفة', 'شوف شو ينباع ومنو يبيعه، اليوم أو آخر 7 أيام أو أي فترة.'],
+      ['الأرباح والخسائر', 'المبيعات ناقص المشتريات والرواتب والإيجار وباقي المصاريف.'],
+      ['تقرير الضريبة', 'الضريبة اللي حصّلتها واللي دفعتها في الفترة، جاهزة للإقرار.'],
+      ['أفضل العملاء والباقات', 'منو يزورك أكثر، ومنو يصرف أكثر، وأي باقات تنستخدم.'],
+      ['تصدير', 'طلّع التقارير PDF أو Excel للمحاسب.'],
+    ] },
+    { id: 'access', icon: 'lock', h: 'الصلاحيات واللغات والأجهزة', p: 'كل واحد يشوف اللي يحتاجه لشغله وبس.', items: [
+      ['أدوار تحددها إنت', 'اختار لكل دور شو يشوف ويضيف ويعدّل ويمسح، قسم قسم. الموظفة تشوف الحجوزات بدون ما تشوف المبيعات.'],
+      ['عربي وإنجليزي', 'غيّر اللغة بضغطة، وكل موظف يستخدم لغته.'],
+      ['تلفون وتابلت وكمبيوتر', 'نفس التطبيق ونفس البيانات على كل شاشة. وعلى التلفون القائمة تصير تحت، قريبة من إيدك.'],
+      ['كل شي تلقاه بسرعة', 'خمس صفحات للشغل اليومي، وصفحة «المزيد» فيها بحث عن الباقي.'],
+    ] },
+  ],
+};
+
+/** Desktop app. The buttons switch on by themselves when the installer is published (see worker/index.ts). */
+export const ZAINA_DESKTOP = {
+  en: {
+    e: 'Desktop app', h: 'ZainaApp on your reception computer',
+    p: 'The same ZainaApp in its own window, opened from an icon on the desktop. Sign in with your usual email and password and find the same bookings, clients and sales. New versions arrive by themselves.',
+    get: 'Download for Windows', mac: 'Download for Mac',
+    waitH: 'The desktop app is coming soon', wait: 'The download button will appear here as soon as the first version is published. Until then, ZainaApp works in full in your browser, on any computer.',
+    web: 'Open ZainaApp in the browser', all: 'All downloads', hero: 'Desktop app',
+  },
+  ar: {
+    e: 'تطبيق سطح المكتب', h: 'ZainaApp على كمبيوتر الاستقبال',
+    p: 'نفس ZainaApp بس في نافذة بروحه، تفتحه من أيقونة على سطح المكتب. سجّل دخولك بنفس الإيميل وكلمة السر وتلقى نفس الحجوزات والعملاء والمبيعات. والإصدارات اليديدة توصلك بروحها.',
+    get: 'حمّل لويندوز', mac: 'حمّل للماك',
+    waitH: 'تطبيق سطح المكتب قريباً', wait: 'زر التحميل بيظهر هني أول ما ينزل الإصدار الأول. ولين ذاك الوقت، ZainaApp يشتغل كامل من المتصفح على أي كمبيوتر.',
+    web: 'افتح ZainaApp من المتصفح', all: 'كل التحميلات', hero: 'تطبيق سطح المكتب',
+  },
+};

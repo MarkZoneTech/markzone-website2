@@ -68,7 +68,7 @@ const tick = '<svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" /></svg>
       <div class="apps">
         {APPS.map((a) => { const c = t.apps[a.slug]; return (
           <article class={`app app--${a.tone}`} style={`--accent:${a.accent}`}>
-            <div class={`app__shot ${a.slug === 'texpos' ? 'app__shot--phone' : ''}`}><Img src={a.shot} alt={c.shotAlt} sizes={a.slug === 'texpos' ? "(max-width: 1020px) 46vw, 170px" : "(max-width: 600px) calc(100vw - 40px), (max-width: 1020px) 560px, 380px"} /></div>
+            <div class={`app__shot ${a.slug === 'texpos' ? 'app__shot--phone' : ''}`}><Img src={(lang === 'ar' && 'shotAr' in a && a.shotAr) || a.shot} alt={c.shotAlt} sizes={a.slug === 'texpos' ? "(max-width: 1020px) 46vw, 170px" : "(max-width: 600px) calc(100vw - 40px), (max-width: 1020px) 560px, 380px"} /></div>
             <div class="app__top">
               <Img class="app__logo" src={a.logo} alt={`${a.name} logo`} sizes={a.slug === 'texpos' ? '150px' : '64px'} />
               <span class="app__for">{c.for}</span>

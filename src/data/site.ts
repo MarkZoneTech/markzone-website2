@@ -31,11 +31,11 @@ export const APPS = [
     price: '1,500', priceNote: 'Includes first-year maintenance', renewal: 'then 500 AED / year',
   },
   {
-    slug: 'zainaapp', name: 'ZainaApp', logo: '/img/zaina-logo.webp', icon: '/img/zaina-icon.webp', shot: '/img/screens/zaina-appointments.webp', shotAlt: 'ZainaApp appointments calendar', accent: '#B8862F', tone: 'zaina',
+    slug: 'zainaapp', name: 'ZainaApp', logo: '/img/zaina-logo.webp', icon: '/img/zaina-icon.webp', shot: '/img/screens/zaina-today.webp', shotAr: '/img/screens/zaina-today-ar.webp', shotAlt: 'ZainaApp Today page with sales, clients in the salon and coming bookings', accent: '#B8862F', tone: 'zaina',
     for: 'Salons & spas',
     who: "Ladies' salons, barbershops, spas and beauty lounges.",
     problem: 'Messy appointment books and staff commissions nobody can track. ZainaApp organizes both.',
-    features: ['Appointments calendar with walk-ins and live booking alerts', 'Online booking page for every salon', 'Automatic WhatsApp booking notifications', 'Staff commissions, attendance and performance'],
+    features: ['Calendar by employee, walk-ins and one screen for every sale', 'Your own online booking website, with group and home bookings', 'Client ratings by QR code, with a score for each employee', 'Commissions, attendance and payroll worked out for you'],
     platform: 'Works on any device.',
     price: '1,500', priceNote: 'Includes first-year maintenance', renewal: 'then 500 AED / year',
   },

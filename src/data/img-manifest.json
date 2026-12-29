@@ -308,6 +308,70 @@
    1000
   ]
  },
+ "/img/screens/zaina-booking-m-ar.webp": {
+  "w": 420,
+  "h": 909,
+  "stem": "img-screens-zaina-booking-m-ar",
+  "variants": [
+   80,
+   120,
+   160,
+   240,
+   320,
+   400,
+   420
+  ]
+ },
+ "/img/screens/zaina-booking-m.webp": {
+  "w": 420,
+  "h": 909,
+  "stem": "img-screens-zaina-booking-m",
+  "variants": [
+   80,
+   120,
+   160,
+   240,
+   320,
+   400,
+   420
+  ]
+ },
+ "/img/screens/zaina-calendar-ar.webp": {
+  "w": 1200,
+  "h": 750,
+  "stem": "img-screens-zaina-calendar-ar",
+  "variants": [
+   80,
+   120,
+   160,
+   240,
+   320,
+   400,
+   480,
+   640,
+   800,
+   1000,
+   1200
+  ]
+ },
+ "/img/screens/zaina-calendar.webp": {
+  "w": 1200,
+  "h": 750,
+  "stem": "img-screens-zaina-calendar",
+  "variants": [
+   80,
+   120,
+   160,
+   240,
+   320,
+   400,
+   480,
+   640,
+   800,
+   1000,
+   1200
+  ]
+ },
  "/img/screens/zaina-eod-report.webp": {
   "w": 1000,
   "h": 516,
@@ -325,6 +389,106 @@
    1000
   ]
  },
+ "/img/screens/zaina-rate-m-ar.webp": {
+  "w": 420,
+  "h": 909,
+  "stem": "img-screens-zaina-rate-m-ar",
+  "variants": [
+   80,
+   120,
+   160,
+   240,
+   320,
+   400,
+   420
+  ]
+ },
+ "/img/screens/zaina-rate-m.webp": {
+  "w": 420,
+  "h": 909,
+  "stem": "img-screens-zaina-rate-m",
+  "variants": [
+   80,
+   120,
+   160,
+   240,
+   320,
+   400,
+   420
+  ]
+ },
+ "/img/screens/zaina-ratings-ar.webp": {
+  "w": 1200,
+  "h": 750,
+  "stem": "img-screens-zaina-ratings-ar",
+  "variants": [
+   80,
+   120,
+   160,
+   240,
+   320,
+   400,
+   480,
+   640,
+   800,
+   1000,
+   1200
+  ]
+ },
+ "/img/screens/zaina-ratings.webp": {
+  "w": 1200,
+  "h": 750,
+  "stem": "img-screens-zaina-ratings",
+  "variants": [
+   80,
+   120,
+   160,
+   240,
+   320,
+   400,
+   480,
+   640,
+   800,
+   1000,
+   1200
+  ]
+ },
+ "/img/screens/zaina-sale-ar.webp": {
+  "w": 1200,
+  "h": 750,
+  "stem": "img-screens-zaina-sale-ar",
+  "variants": [
+   80,
+   120,
+   160,
+   240,
+   320,
+   400,
+   480,
+   640,
+   800,
+   1000,
+   1200
+  ]
+ },
+ "/img/screens/zaina-sale.webp": {
+  "w": 1200,
+  "h": 750,
+  "stem": "img-screens-zaina-sale",
+  "variants": [
+   80,
+   120,
+   160,
+   240,
+   320,
+   400,
+   480,
+   640,
+   800,
+   1000,
+   1200
+  ]
+ },
  "/img/screens/zaina-services.webp": {
   "w": 1000,
   "h": 516,
@@ -340,6 +504,70 @@
    640,
    800,
    1000
+  ]
+ },
+ "/img/screens/zaina-today-ar.webp": {
+  "w": 1200,
+  "h": 750,
+  "stem": "img-screens-zaina-today-ar",
+  "variants": [
+   80,
+   120,
+   160,
+   240,
+   320,
+   400,
+   480,
+   640,
+   800,
+   1000,
+   1200
+  ]
+ },
+ "/img/screens/zaina-today-m-ar.webp": {
+  "w": 420,
+  "h": 909,
+  "stem": "img-screens-zaina-today-m-ar",
+  "variants": [
+   80,
+   120,
+   160,
+   240,
+   320,
+   400,
+   420
+  ]
+ },
+ "/img/screens/zaina-today-m.webp": {
+  "w": 420,
+  "h": 909,
+  "stem": "img-screens-zaina-today-m",
+  "variants": [
+   80,
+   120,
+   160,
+   240,
+   320,
+   400,
+   420
+  ]
+ },
+ "/img/screens/zaina-today.webp": {
+  "w": 1200,
+  "h": 750,
+  "stem": "img-screens-zaina-today",
+  "variants": [
+   80,
+   120,
+   160,
+   240,
+   320,
+   400,
+   480,
+   640,
+   800,
+   1000,
+   1200
   ]
  },
  "/img/packages/business.webp": {
